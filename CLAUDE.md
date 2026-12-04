@@ -15,8 +15,11 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   Komik bir dille ANLATILAN kavga/dayak/olay hikâyeleri serbest. Sadece şunlar seçilmez:
   çocukların göründüğü/konuştuğu videolar, gerçek kaza/yaralanma/şiddet GÖRÜNTÜSÜ, cinsel içerik.
 - Kalite ölçüsü `videolar/001-portakalci`: o özenin altına düşme.
-- **Kullanıcı onayı olmadan hiçbir şey yayınlanmaz.** Video yayın saatinden EN GEÇ 15 dk önce
-  kullanıcıya gönderilir; Instagram'a yükleme yalnızca `KULLANICI_ONAYI` dosyası varken olur.
+- **Kullanıcı onayı olmadan hiçbir şey yayınlanmaz.** İki yol var:
+  1) **Stok (asıl yol):** Bölüm üretilir, kullanıcıya gönderilir; "evet" derse klasöre `STOK_ONAYLI` eklenir.
+     GitHub Actions her gün 12:00, 15:00, 18:00, 20:00'de (İstanbul) stoktaki en eski onaylı bölümü
+     kendisi yayınlar — Claude'un o saatte çalışmasına gerek yok.
+  2) **Anında:** Kullanıcı "şimdi paylaş" derse `KULLANICI_ONAYI` eklenir, push anında yayınlar.
 
 ## Büyüme Kitabı
 Bu dosyadan sonra **`BUYUME.md`'yi oku**: kanca girişi, sessizlik kesme, ilerleme çubuğu, döngü sonu,
@@ -68,7 +71,10 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `src.mp4`'ü depoya **koyma**.
 
 ## 5. Onay ve Yayıncı
-- **Zamanlama:** Yayın saatleri (İstanbul): 12:00, 15:00, 18:00, 20:00 (günde 4 bölüm).
+- **Stok kontrolü (her çalışmanın İLK işi):** yayınlanmamış `STOK_ONAYLI` bölüm sayısı ≥ 4 ise yeni bölüm
+  üretme; kısa bir not yazıp bitir (kullanım limitini koru). Değilse 1 bölüm üret, kullanıcıya gönder,
+  "Stoğa ekleyeyim mi?" diye sor; "evet" → `STOK_ONAYLI` ekle + push (bu push yayın YAPMAZ).
+- **Eski zamanlama (yalnız stok boşsa ve kullanıcı anında yayın isterse):** Yayın saatleri (İstanbul): 12:00, 15:00, 18:00, 20:00 (günde 4 bölüm).
   Bu çalışmanın yayın saati, başladığı andan (`TZ=Europe/Istanbul date`) sonraki ilk
   yayın saatidir (~60 dk sonra). Video **yayın saatinden en geç 15 dk önce** kullanıcıya gitmiş olmalı.
 - **Önce onaysız kaydet:** bölüm klasörünü `KULLANICI_ONAYI` OLMADAN commit + push et (bu push yayın yapmaz).
