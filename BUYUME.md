@@ -39,6 +39,11 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   → Senkron: sahne geçişleri ve görsel şakalar kelime zaman damgasına oturur; konuşan kişinin ağzı oynar,
     diğerlerinin oynamaz; altyazı düzeltmeleri dikkatle yapılır.
 
+
+- **(2026-12-05) 010 ve 011 reddedildi; 009 onaylandı.** Kullanıcı: "halktan insanların anlattığı hikâyelerden kesitler bul; pro stand-upçılar olmasın." Sonuç:
+  - Asıl kaynak türü artık **sıradan insanların kendi başından geçeni anlattığı videolar** (sokak röportajında "başınıza gelen en komik olay", amca/teyze/taksici/esnaf anlatıları, kendi telefonuna anı anlatan normal insanlar).
+  - Profesyonel stand-up'çı, sahne komedyeni **yok**. Yayıncı kesiti ancak çok güçlüyse ve seyrek (009 gibi).
+
 ## Güncel dersler
 (Büyüme Şefi her sabah buraya en fazla 7 madde yazar: hangi tür/kanca/süre daha iyi gitti,
 bugün ne denenmeli. Ölçüsü olmayan tahmin yazmaz; veri azken "yeterli veri yok" der.)
