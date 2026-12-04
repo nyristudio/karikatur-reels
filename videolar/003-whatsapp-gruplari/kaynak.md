@@ -9,7 +9,7 @@
 | Süre | 0:36 (kırpılmadı; zaten kısa) |
 | Kanca yazısı | "Beyler yalnızken açın" dedikleri video neydi? (soru biçimi, ilk 3 sn) |
 | Açılış tekniği | Soru kartı + sahnede anlatıcı; ilerleme çubuğu; beyaz flaşla döngü sonu |
-| Durum | Ana sohbette üretildi, kullanıcı onayı bekliyor |
+| Durum | Kullanıcı onayladı, yayında |
 
 ## Viral Jürisi karnesi
 | Ölçüt | Puan |
