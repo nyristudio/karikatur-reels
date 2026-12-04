@@ -11,9 +11,9 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   Kick/Twitch yayıncı kesitleri (çoğu TikTok/Instagram'a düşer, oradan bul), sıradan insanların
   anlattığı komik hikâyeler, sokak röportajları, stand-up anıları. Türlerini dönüşümlü kullan.
 - **Asla** yapay/sentez ses (TTS), uydurma skeç, "kedi isimleri" tarzı kendi yazdığımız espriler yok.
-- Telif riski kabul edildi; küfür, ticari kayıt, sert mizah sorun değil. Sadece şunlar seçilmez:
-  çocukların göründüğü/konuştuğu videolar, gerçek bir kazayı/yaralanmayı/şiddeti eğlenceye çeviren
-  videolar, cinsel içerik.
+- Telif riski kabul edildi. Küfürlü içerik serbest (seste aynen kalır, altyazıda yıldızlanır).
+  Komik bir dille ANLATILAN kavga/dayak/olay hikâyeleri serbest. Sadece şunlar seçilmez:
+  çocukların göründüğü/konuştuğu videolar, gerçek kaza/yaralanma/şiddet GÖRÜNTÜSÜ, cinsel içerik.
 - Kalite ölçüsü `videolar/001-portakalci`: o özenin altına düşme.
 
 ## 0. Hazırlık
@@ -33,8 +33,8 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 
 ## 2. Viral Jürisi — puanla, eşik 40/60
 6 ölçüt × 10 puan: kanca, hikâye akışı, final vuruşu, karikatüre uygunluk, hedef kitle, risk
-(yüksek = düşük risk). Süre 25 sn–2 dk. **Reddet yalnızca:** çocuk içeren, gerçek kaza/yaralanma/şiddet,
-cinsel içerik. En yüksek puanlıyı seç; 40'ı geçen yoksa
+(yüksek = düşük risk). Süre 25 sn–2 dk. **Reddet yalnızca:** çocuk içeren, gerçek kaza/yaralanma/şiddet
+görüntüsü, cinsel içerik. Küfür ve anlatılan kavga hikâyeleri reddedilmez. En yüksek puanlıyı seç; 40'ı geçen yoksa
 aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçmek yasak).
 
 ## 3. Animatör — videoyu çiz
