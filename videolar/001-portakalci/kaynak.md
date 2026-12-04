@@ -6,7 +6,7 @@
 | Sahibi | @standupkomedi70 (sahne gösterisi kaydı) |
 | Kaynak istatistik (indirildiğinde) | ~47 bin izlenme, ~1.160 beğeni |
 | Süre | 1:54 |
-| Durum | ✅ Hazır — yüklenmeyi bekliyor |
+| Durum | 🚀 Yayına gönderildi (Instagram anahtarı eklendi) |
 
 ## Viral Jürisi karnesi
 
