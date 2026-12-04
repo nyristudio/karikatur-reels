@@ -1,9 +1,9 @@
 {
- "zaman": "2026-12-04 14:15 UTC",
+ "zaman": "2026-12-04 22:53 UTC",
  "hesap": {
   "id": "17841479805162580",
   "followers_count": 0,
-  "media_count": 2,
+  "media_count": 4,
   "username": "cizgikesitai"
  },
  "reels": [
@@ -11,15 +11,45 @@
    "bolum": "001-portakalci",
    "link": "https://www.instagram.com/reel/DghyghyJbBp/",
    "yayin": "2026-12-04 13:16 UTC",
-   "views": 1546,
-   "reach": 115,
-   "likes": 22,
+   "views": 1905,
+   "reach": 1415,
+   "likes": 26,
    "comments": 0,
-   "shares": 0,
-   "saved": 4,
-   "total_interactions": 26,
-   "ig_reels_avg_watch_time": 33388,
-   "ig_reels_video_view_total_time": 3706111,
+   "shares": 15,
+   "saved": 8,
+   "total_interactions": 49,
+   "ig_reels_avg_watch_time": 34221,
+   "ig_reels_video_view_total_time": 48012710,
+   "juri": "47/60"
+  },
+  {
+   "bolum": "002-evtasima",
+   "link": "https://www.instagram.com/reel/Dgh7lpXBUGA/",
+   "yayin": "2026-12-04 14:35 UTC",
+   "views": 1593,
+   "reach": 1262,
+   "likes": 25,
+   "comments": 0,
+   "shares": 4,
+   "saved": 5,
+   "total_interactions": 34,
+   "ig_reels_avg_watch_time": 15441,
+   "ig_reels_video_view_total_time": 19611243,
+   "juri": "47/60"
+  },
+  {
+   "bolum": "003-whatsapp-gruplari",
+   "link": "https://www.instagram.com/reel/DgiXI6Ssgq1/",
+   "yayin": "2026-12-04 18:36 UTC",
+   "views": 251,
+   "reach": 174,
+   "likes": 3,
+   "comments": 0,
+   "shares": 2,
+   "saved": 0,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 17980,
+   "ig_reels_video_view_total_time": 3182532,
    "juri": "47/60"
   }
  ]
