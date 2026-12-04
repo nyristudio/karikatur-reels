@@ -15,6 +15,8 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   Komik bir dille ANLATILAN kavga/dayak/olay hikâyeleri serbest. Sadece şunlar seçilmez:
   çocukların göründüğü/konuştuğu videolar, gerçek kaza/yaralanma/şiddet GÖRÜNTÜSÜ, cinsel içerik.
 - Kalite ölçüsü `videolar/001-portakalci`: o özenin altına düşme.
+- **Kullanıcı onayı olmadan hiçbir şey yayınlanmaz.** Video yayın saatinden EN GEÇ 15 dk önce
+  kullanıcıya gönderilir; Instagram'a yükleme yalnızca `KULLANICI_ONAYI` dosyası varken olur.
 
 ## Büyüme Kitabı
 Bu dosyadan sonra **`BUYUME.md`'yi oku**: kanca girişi, sessizlik kesme, ilerleme çubuğu, döngü sonu,
@@ -65,11 +67,19 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `ONAYLANDI` dosyası: `Viral Jürisi: <puan>/60 — onaylandı (<tarih>)`.
 - `src.mp4`'ü depoya **koyma**.
 
-## 5. Yayıncı
+## 5. Onay ve Yayıncı
 - **Zamanlama:** Yayın saati = çalışmanın başladığı an + 40 dk (İstanbul saati; çalışma başında
-  `TZ=Europe/Istanbul date` ile not et). Bölüm erken hazırsa o saate kadar `sleep` ile bekle
-  (tek komutta en fazla ~9 dk, gerekirse tekrarla), sonra push et. Geç kaldıysan hemen push et.
-- `git add` + commit (sonuna Co-Authored-By satırı) + `git push origin main`.
+  `TZ=Europe/Istanbul date` ile not et). Video **yayın saatinden en geç 15 dk önce** hazır olmalı.
+- **Önce onaysız kaydet:** bölüm klasörünü `KULLANICI_ONAYI` OLMADAN commit + push et (bu push yayın yapmaz).
+- **Kullanıcıya gönder:** `SendUserFile` ile `video.mp4` ve `kapak.jpg`'yi `status: "proactive"` olarak gönder
+  (PushNotification aracı varsa onu da kullan). Mesajda: bölüm adı, kaynak, jüri puanı, açıklama metni,
+  yayın saati ve "Yayınlayayım mı? (evet / hayır / şunu değiştir)" sorusu.
+- **Cevabı bekle.** "Evet" → yayın saatine kadar `sleep` ile bekle (saat geçtiyse hemen), sonra
+  `KULLANICI_ONAYI` dosyasını (`Kullanıcı onayı: <tarih saat>`) ekle, commit + push → Actions yükler.
+  "Şunu değiştir" → düzelt, yeniden gönder, tekrar sor. "Hayır" → `REDDEDILDI` dosyası ekle, push et, yayınlama.
+  Cevap gelmezse **asla kendi kendine yayınlama**; bölüm onay bekler halde kalır (kullanıcı sonra
+  ana sohbette "00X'i yayınla" diyebilir).
+- Commit mesajlarının sonuna Co-Authored-By satırı ekle; `git push origin main`.
 - Push sonrası `.github/workflows/yayinla.yml` bölümü Instagram'a yükler ve `yayin.json` yazar.
 - Doğrula: `gh api repos/nyristudio/karikatur-reels/actions/runs` ile son çalışmanın `success`
   olduğunu ve log'da "hikâye yayınlandı" satırını kontrol et (GH_TOKEN geçersizse `env -u GH_TOKEN gh api ...`). Başarısızsa log'u oku

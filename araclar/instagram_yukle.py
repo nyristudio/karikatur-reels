@@ -5,6 +5,7 @@ Gizli anahtar: IG_ACCESS_TOKEN (depo ayarlarında "secret" olarak durur, koda ya
 
 Bir bölüm şu durumda yayınlanır:
   videolar/<bölüm>/ONAYLANDI  var   (Viral Jürisi onayı)
+  videolar/<bölüm>/KULLANICI_ONAYI var (kullanıcı videoyu görüp "yayınla" dedi)
   videolar/<bölüm>/yayin.json yok   (daha önce yayınlanmamış)
 Video ve kapak, jsDelivr üzerinden herkese açık adresle Instagram'a verilir.
 """
@@ -97,7 +98,8 @@ def publish_story(folder, sha, uid):
 
 def main():
     todo = sorted(d for d in glob.glob("videolar/*")
-                  if os.path.exists(f"{d}/ONAYLANDI") and not os.path.exists(f"{d}/yayin.json"))
+                  if os.path.exists(f"{d}/ONAYLANDI") and os.path.exists(f"{d}/KULLANICI_ONAYI")
+                  and not os.path.exists(f"{d}/yayin.json"))
     stories = sorted(d for d in glob.glob("videolar/*")
                      if os.path.exists(f"{d}/yayin.json") and os.path.exists(f"{d}/hikaye.mp4")
                      and not os.path.exists(f"{d}/hikaye.json"))
