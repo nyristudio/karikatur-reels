@@ -4,6 +4,15 @@ Bu depo @cizgikesitai Instagram hesabının Reels hattıdır. Her zamanlanmış 
 **tam olarak 1 yeni bölüm** üretir, `main`'e iter; GitHub Actions onu Instagram'a yükler.
 Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kısaca yaz.
 
+## Değişmez kurallar (kullanıcı isteği)
+- **Her çalışma mutlaka 1 video yayınlar. Boş geçmek yok.** Jüri eşiğini (40) geçen aday yoksa
+  aramayı genişlet; yine yoksa güvenlik kurallarına uyan en yüksek puanlıyı seç.
+- İçerik **her zaman gerçek, viral bir videonun orijinal sesi** üzerine çizilmiş karikatürdür:
+  Kick/Twitch yayıncı kesitleri (çoğu TikTok/Instagram'a düşer, oradan bul), sıradan insanların
+  anlattığı komik hikâyeler, sokak röportajları, stand-up anıları. Türlerini dönüşümlü kullan.
+- **Asla** yapay/sentez ses (TTS), uydurma skeç, "kedi isimleri" tarzı kendi yazdığımız espriler yok.
+- Kalite ölçüsü `videolar/001-portakalci`: o özenin altına düşme.
+
 ## 0. Hazırlık
 - `pip install --break-system-packages -q faster-whisper yt-dlp pycairo` ; `ffmpeg` var.
 - Yazıya dökme modeli: `large-v3` (int8, CPU). İlk indirme birkaç dakika sürer; normaldir.
@@ -17,12 +26,13 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - Twitch klip listesi: `yt-dlp --flat-playlist "https://www.twitch.tv/<kanal>/clips?filter=clips&range=7d"`.
 - Kick'i otomatik tarama; Kick API'sine erişim izinli değil.
 - İndir: `yt-dlp -f "b[ext=mp4]/b" -o src.mp4 <url>` (tek, herkese açık URL).
+  Instagram linki girişsiz inmezse aynı içeriğin TikTok/YouTube Shorts kopyasını ara.
 
 ## 2. Viral Jürisi — puanla, eşik 40/60
 6 ölçüt × 10 puan: kanca, hikâye akışı, final vuruşu, karikatüre uygunluk, hedef kitle, risk
 (yüksek = düşük risk). Süre 25 sn–2 dk. **Reddet:** çocuk içeren, kaza/şiddet, birini aşağılayan,
-siyasi/dini kavga, cinsel içerik, ağır küfür yoğunluğu. En yüksek puanlıyı seç; hiçbiri 40'ı
-geçmezse bölüm üretme, çalışmayı "uygun aday yok" diye bitir (zorla düşük kaliteli video atma).
+siyasi/dini kavga, cinsel içerik, ağır küfür yoğunluğu. En yüksek puanlıyı seç; 40'ı geçen yoksa
+aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçmek yasak).
 
 ## 3. Animatör — videoyu çiz
 - `python3 araclar/yaziya_dok.py src.mp4 altyazi.json "<ipucu kelimeler>"`; çıktıyı oku,
@@ -45,6 +55,9 @@ geçmezse bölüm üretme, çalışmayı "uygun aday yok" diye bitir (zorla dü�
 - `src.mp4`'ü depoya **koyma**.
 
 ## 5. Yayıncı
+- **Zamanlama:** Yayın saati = çalışmanın başladığı an + 40 dk (İstanbul saati; çalışma başında
+  `TZ=Europe/Istanbul date` ile not et). Bölüm erken hazırsa o saate kadar `sleep` ile bekle
+  (tek komutta en fazla ~9 dk, gerekirse tekrarla), sonra push et. Geç kaldıysan hemen push et.
 - `git add` + commit (sonuna Co-Authored-By satırı) + `git push origin main`.
 - Push sonrası `.github/workflows/yayinla.yml` bölümü Instagram'a yükler ve `yayin.json` yazar.
 - Doğrula: `gh api repos/nyristudio/karikatur-reels/actions/runs` ile son çalışmanın `success`
