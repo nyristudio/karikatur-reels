@@ -1,0 +1,35 @@
+name: İstatistik topla
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"   # 4 saatte bir
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: istatistik
+  cancel-in-progress: true
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reels istatistiklerini çek
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 araclar/istatistik_topla.py
+      - name: Depoya yaz
+        run: |
+          if [ -n "$(git status --porcelain istatistik)" ]; then
+            git config user.name "buyume-sefi"
+            git config user.email "buyume-sefi@users.noreply.github.com"
+            git add istatistik
+            git commit -m "Büyüme Şefi: istatistik güncellendi [skip ci]"
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push && break
+              sleep 5
+            done
+          fi

@@ -16,6 +16,12 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   çocukların göründüğü/konuştuğu videolar, gerçek kaza/yaralanma/şiddet GÖRÜNTÜSÜ, cinsel içerik.
 - Kalite ölçüsü `videolar/001-portakalci`: o özenin altına düşme.
 
+## Büyüme Kitabı
+Bu dosyadan sonra **`BUYUME.md`'yi oku**: kanca girişi, sessizlik kesme, ilerleme çubuğu, döngü sonu,
+kapak ve açıklama kuralları ile "Güncel dersler" her bölümde **zorunludur**. `kaynak.md`'ye
+kullandığın kanca yazısını ve açılış tekniğini yaz (Büyüme Şefi karşılaştırır).
+Son durum: `istatistik/ozet.md`.
+
 ## 0. Hazırlık
 - `pip install --break-system-packages -q faster-whisper yt-dlp pycairo` ; `ffmpeg` var.
 - Yazıya dökme modeli: `large-v3` (int8, CPU). İlk indirme birkaç dakika sürer; normaldir.

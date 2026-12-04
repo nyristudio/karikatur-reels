@@ -22,6 +22,7 @@ videolar/001-portakalci/
 | 2 | **Viral Jürisi** | Her adayı 6 ölçütte 10 üzerinden puanlar (kanca, hikâye, final, karikatüre uygunluk, kitle, risk). **40/60 altı reddedilir** | `kaynak.md` karnesi |
 | 3 | **Animatör** | Sesi yazıya döker (`araclar/yaziya_dok.py`), sahneleri planlar, karakterleri çizer, ağızları sese oynatır, kelime kelime altyazı basar | `video.mp4` |
 | 4 | **Paketçi** | Kapak fotoğrafını çizer, açıklama + etiketleri yazar, kaynağı belirtir | `kapak.png`, `aciklama.txt` |
+| 0 | **Büyüme Şefi** (baş) | Her sabah `istatistik/ozet.md`'yi inceler, neyin tuttuğunu bulur, `BUYUME.md`'deki dersleri günceller; diğer NPC'ler her videoda bu kitaba uyar | `BUYUME.md` |
 | 5 | **Yayıncı** | Hepsini Instagram'a Reels olarak yükler (`araclar/instagram_yukle.py`) | `yayin.json` |
 
 ### Viral Jürisi ölçütleri
