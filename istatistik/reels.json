@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-04 13:38 UTC",
+ "zaman": "2026-12-04 14:15 UTC",
  "hesap": {
   "id": "17841479805162580",
   "followers_count": 0,
@@ -11,17 +11,15 @@
    "bolum": "001-portakalci",
    "link": "https://www.instagram.com/reel/DghyghyJbBp/",
    "yayin": "2026-12-04 13:16 UTC",
-   "hatalar": {
-    "views": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aei2U6h_bK9ZaTdmVobeWqf\"}}",
-    "reach": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoR9UYmFys587yjCEWM4XZo\"}}",
-    "likes": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhRzFzDnCjfBgXIct9kWTT8\"}}",
-    "comments": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A72_TsfQYaxnRlJgT_uzbkP\"}}",
-    "shares": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYtELLPYSFRB27epUpwhj4K\"}}",
-    "saved": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A73oTzfglOKaEFxEDjUzzcy\"}}",
-    "total_interactions": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWch6jklFYsggF0w4gQ6hN6\"}}",
-    "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVHJ4e6Lmwozxwx7woV4MbZ\"}}",
-    "ig_reels_video_view_total_time": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_jtTSUlsll0gatsBG0O6mR\"}}"
-   },
+   "views": 1546,
+   "reach": 115,
+   "likes": 22,
+   "comments": 0,
+   "shares": 0,
+   "saved": 4,
+   "total_interactions": 26,
+   "ig_reels_avg_watch_time": 33388,
+   "ig_reels_video_view_total_time": 3706111,
    "juri": "47/60"
   }
  ]
