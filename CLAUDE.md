@@ -11,6 +11,9 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   Kick/Twitch yayıncı kesitleri (çoğu TikTok/Instagram'a düşer, oradan bul), sıradan insanların
   anlattığı komik hikâyeler, sokak röportajları, stand-up anıları. Türlerini dönüşümlü kullan.
 - **Asla** yapay/sentez ses (TTS), uydurma skeç, "kedi isimleri" tarzı kendi yazdığımız espriler yok.
+- Telif riski kabul edildi; küfür, ticari kayıt, sert mizah sorun değil. Sadece şunlar seçilmez:
+  çocukların göründüğü/konuştuğu videolar, gerçek bir kazayı/yaralanmayı/şiddeti eğlenceye çeviren
+  videolar, cinsel içerik.
 - Kalite ölçüsü `videolar/001-portakalci`: o özenin altına düşme.
 
 ## 0. Hazırlık
@@ -30,8 +33,8 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 
 ## 2. Viral Jürisi — puanla, eşik 40/60
 6 ölçüt × 10 puan: kanca, hikâye akışı, final vuruşu, karikatüre uygunluk, hedef kitle, risk
-(yüksek = düşük risk). Süre 25 sn–2 dk. **Reddet:** çocuk içeren, kaza/şiddet, birini aşağılayan,
-siyasi/dini kavga, cinsel içerik, ağır küfür yoğunluğu. En yüksek puanlıyı seç; 40'ı geçen yoksa
+(yüksek = düşük risk). Süre 25 sn–2 dk. **Reddet yalnızca:** çocuk içeren, gerçek kaza/yaralanma/şiddet,
+cinsel içerik. En yüksek puanlıyı seç; 40'ı geçen yoksa
 aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçmek yasak).
 
 ## 3. Animatör — videoyu çiz
@@ -51,6 +54,8 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `aciklama.txt`: kanca cümlesi + 1 satır özet + yorum sorusu + **"🎙️ Ses: @<orijinal hesap>"** +
   8–12 etiket.
 - `kaynak.md`: kaynak URL, sahibi, jüri karnesi tablosu, sahne listesi (001 formatı).
+- `hikaye.mp4`: videonun ilk ≤58 sn'si, üstte kırmızı "Tamamı profilde ▶" bandıyla
+  (001'deki ffmpeg drawbox+drawtext komutu; font DejaVuSans-Bold). Yayıncı bunu hikâyeye atar.
 - `ONAYLANDI` dosyası: `Viral Jürisi: <puan>/60 — onaylandı (<tarih>)`.
 - `src.mp4`'ü depoya **koyma**.
 
@@ -61,5 +66,5 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `git add` + commit (sonuna Co-Authored-By satırı) + `git push origin main`.
 - Push sonrası `.github/workflows/yayinla.yml` bölümü Instagram'a yükler ve `yayin.json` yazar.
 - Doğrula: `gh api repos/nyristudio/karikatur-reels/actions/runs` ile son çalışmanın `success`
-  olduğunu kontrol et (GH_TOKEN geçersizse `env -u GH_TOKEN gh api ...`). Başarısızsa log'u oku
+  olduğunu ve log'da "hikâye yayınlandı" satırını kontrol et (GH_TOKEN geçersizse `env -u GH_TOKEN gh api ...`). Başarısızsa log'u oku
   (`.../actions/jobs/<id>/logs`), düzeltilebiliyorsa düzelt.

@@ -20,7 +20,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "nyristudio/karikatur-reels")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 
 
-def call(method, path, **params):
+def call(method, path, soft=False, **params):
     params["access_token"] = TOKEN
     q = urllib.parse.urlencode(params)
     if method == "GET":
@@ -31,7 +31,10 @@ def call(method, path, **params):
         with urllib.request.urlopen(req, timeout=90) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
-        sys.exit(f"Instagram hatası ({path}): {e.read().decode()[:500]}")
+        msg = e.read().decode()[:500]
+        if soft:
+            return {"error": msg}
+        sys.exit(f"Instagram hatası ({path}): {msg}")
 
 
 def public_url(path, sha):
@@ -62,10 +65,43 @@ def publish(folder, sha, uid):
                    "zaman": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}, f, ensure_ascii=False, indent=1)
 
 
+def wait_ready(cid, label):
+    for _ in range(90):
+        st = call("GET", cid, fields="status_code").get("status_code")
+        print(f"  {label} durum:", st)
+        if st == "FINISHED":
+            return True
+        if st in ("ERROR", "EXPIRED"):
+            return False
+        time.sleep(10)
+    return False
+
+
+def publish_story(folder, sha, uid):
+    """Reels'in 58 sn'lik hikâye sürümünü (hikaye.mp4) hikâyeye atar. Hata yayını durdurmaz."""
+    try:
+        box = call("POST", f"{uid}/media", media_type="STORIES",
+                   video_url=public_url(f"{folder}/hikaye.mp4", sha), soft=True)
+        if "id" not in box:
+            print("  hikâye atılamadı:", box); return
+        if not wait_ready(box["id"], "hikâye"):
+            print("  hikâye işlenemedi"); return
+        res = call("POST", f"{uid}/media_publish", creation_id=box["id"], soft=True)
+        print("  hikâye yayınlandı:", res)
+        if "id" in res:
+            with open(os.path.join(folder, "hikaye.json"), "w") as f:
+                json.dump({"media_id": res["id"], "zaman": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}, f)
+    except Exception as e:  # noqa
+        print("  hikâye hatası:", e)
+
+
 def main():
     todo = sorted(d for d in glob.glob("videolar/*")
                   if os.path.exists(f"{d}/ONAYLANDI") and not os.path.exists(f"{d}/yayin.json"))
-    if not todo:
+    stories = sorted(d for d in glob.glob("videolar/*")
+                     if os.path.exists(f"{d}/yayin.json") and os.path.exists(f"{d}/hikaye.mp4")
+                     and not os.path.exists(f"{d}/hikaye.json"))
+    if not todo and not stories:
         print("Yayınlanacak yeni bölüm yok."); return
     if not TOKEN:
         print("IG_ACCESS_TOKEN tanımlı değil; yayın atlandı. Bekleyen:", todo); return
@@ -74,6 +110,10 @@ def main():
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     for d in todo[:1]:  # her çalışmada en fazla 1 Reels
         publish(d, sha, IG_USER_ID)
+        if os.path.exists(f"{d}/hikaye.mp4"):
+            publish_story(d, sha, IG_USER_ID)
+    for d in stories[:1]:  # Reels'i olup hikâyesi atılmamış bölüm
+        publish_story(d, sha, IG_USER_ID)
 
 
 if __name__ == "__main__":
