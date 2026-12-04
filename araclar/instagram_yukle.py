@@ -1,51 +1,74 @@
-"""Bir bölümü Instagram Reels olarak yayınlar (resmi Instagram Graph API).
+"""Onaylı ve henüz yayınlanmamış bölümleri Instagram'a Reels olarak gönderir.
 
-Gerekenler (bir kez kurulur):
-  IG_USER_ID       Instagram profesyonel hesabının kimliği
-  IG_ACCESS_TOKEN  uzun ömürlü erişim anahtarı (instagram_content_publish izni)
-Video ve kapak, Instagram'ın indirebileceği herkese açık bir adreste olmalı
-(VIDEO_URL / COVER_URL). Depo gizliyse GitHub Releases yerine bu adresler
-başka bir herkese açık depolamadan verilmeli.
+GitHub Actions içinde çalışır (bkz. .github/workflows/yayinla.yml).
+Gizli anahtar: IG_ACCESS_TOKEN (depo ayarlarında "secret" olarak durur, koda yazılmaz).
 
-Kullanım:
-  python3 instagram_yukle.py videolar/001-portakalci VIDEO_URL COVER_URL
+Bir bölüm şu durumda yayınlanır:
+  videolar/<bölüm>/ONAYLANDI  var   (Viral Jürisi onayı)
+  videolar/<bölüm>/yayin.json yok   (daha önce yayınlanmamış)
+Video ve kapak, jsDelivr üzerinden herkese açık adresle Instagram'a verilir.
 """
-import os, sys, time, json, urllib.parse, urllib.request
+import glob, json, os, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
 
 API = "https://graph.instagram.com/v21.0"
+REPO = os.environ.get("GITHUB_REPOSITORY", "nyristudio/karikatur-reels")
+TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 
 
 def call(method, path, **params):
-    params["access_token"] = os.environ["IG_ACCESS_TOKEN"]
-    data = urllib.parse.urlencode(params).encode()
+    params["access_token"] = TOKEN
+    q = urllib.parse.urlencode(params)
     if method == "GET":
-        req = urllib.request.Request(f"{API}/{path}?{data.decode()}")
+        req = urllib.request.Request(f"{API}/{path}?{q}")
     else:
-        req = urllib.request.Request(f"{API}/{path}", data=data, method="POST")
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+        req = urllib.request.Request(f"{API}/{path}", data=q.encode(), method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Instagram hatası ({path}): {e.read().decode()[:500]}")
+
+
+def public_url(path, sha):
+    return f"https://cdn.jsdelivr.net/gh/{REPO}@{sha}/{path}"
+
+
+def publish(folder, sha, uid):
+    caption = open(os.path.join(folder, "aciklama.txt"), encoding="utf-8").read().strip()
+    box = call("POST", f"{uid}/media", media_type="REELS",
+               video_url=public_url(f"{folder}/video.mp4", sha),
+               cover_url=public_url(f"{folder}/kapak.jpg", sha),
+               caption=caption, share_to_feed="true")
+    cid = box["id"]
+    print(folder, "→ kapsayıcı", cid)
+    for _ in range(90):
+        st = call("GET", cid, fields="status_code,status").get("status_code")
+        print("  durum:", st)
+        if st == "FINISHED":
+            break
+        if st in ("ERROR", "EXPIRED"):
+            sys.exit(f"Instagram videoyu işleyemedi: {folder}")
+        time.sleep(10)
+    res = call("POST", f"{uid}/media_publish", creation_id=cid)
+    link = call("GET", res["id"], fields="permalink").get("permalink")
+    print("  yayınlandı:", link)
+    with open(os.path.join(folder, "yayin.json"), "w") as f:
+        json.dump({"media_id": res["id"], "link": link,
+                   "zaman": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}, f, ensure_ascii=False, indent=1)
 
 
 def main():
-    folder, video_url, cover_url = sys.argv[1:4]
-    caption = open(os.path.join(folder, "aciklama.txt"), encoding="utf-8").read().strip()
-    uid = os.environ["IG_USER_ID"]
-    box = call("POST", f"{uid}/media", media_type="REELS", video_url=video_url,
-               cover_url=cover_url, caption=caption, share_to_feed="true")
-    cid = box["id"]
-    print("kapsayıcı:", cid)
-    for _ in range(60):  # video işlenene kadar bekle (en fazla ~10 dk)
-        st = call("GET", cid, fields="status_code")["status_code"]
-        print("durum:", st)
-        if st == "FINISHED":
-            break
-        if st == "ERROR":
-            sys.exit("Instagram videoyu işleyemedi")
-        time.sleep(10)
-    res = call("POST", f"{uid}/media_publish", creation_id=cid)
-    print("yayınlandı:", res["id"])
-    with open(os.path.join(folder, "yayin.json"), "w") as f:
-        json.dump({"media_id": res["id"], "zaman": time.strftime("%Y-%m-%d %H:%M")}, f)
+    todo = sorted(d for d in glob.glob("videolar/*")
+                  if os.path.exists(f"{d}/ONAYLANDI") and not os.path.exists(f"{d}/yayin.json"))
+    if not todo:
+        print("Yayınlanacak yeni bölüm yok."); return
+    if not TOKEN:
+        print("IG_ACCESS_TOKEN tanımlı değil; yayın atlandı. Bekleyen:", todo); return
+    me = call("GET", "me", fields="user_id,username")
+    print("Hesap:", me.get("username"))
+    sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+    for d in todo[:1]:  # her çalışmada en fazla 1 Reels
+        publish(d, sha, me["user_id"])
 
 
 if __name__ == "__main__":

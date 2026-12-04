@@ -1,0 +1,33 @@
+name: Instagram'a yayınla
+
+on:
+  push:
+    branches: [main]
+    paths: ["videolar/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-yayin
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bekleyen bölümleri yayınla
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 araclar/instagram_yukle.py
+      - name: Yayın kaydını depoya yaz
+        run: |
+          if [ -n "$(git status --porcelain videolar)" ]; then
+            git config user.name "yayinci-npc"
+            git config user.email "yayinci-npc@users.noreply.github.com"
+            git add videolar/*/yayin.json
+            git commit -m "Yayıncı: Instagram'a gönderildi [skip ci]"
+            git push
+          fi

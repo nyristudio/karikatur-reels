@@ -39,8 +39,10 @@ videolar/001-portakalci/
 - Çocuklar, kaza/şiddet, birini küçük düşüren içerik seçilmez.
 
 ## Instagram'a otomatik yükleme
-`araclar/instagram_yukle.py` resmi Instagram API'sini kullanır. Bir kez kurulması gerekenler:
-1. Instagram hesabı **Profesyonel** (İçerik Üreticisi veya İşletme) olmalı.
-2. developers.facebook.com'da bir uygulama + `instagram_business_content_publish` izni.
-3. Uzun ömürlü erişim anahtarı → `IG_ACCESS_TOKEN`, hesap kimliği → `IG_USER_ID`.
-4. Video ve kapak Instagram'ın indirebileceği herkese açık bir adreste olmalı.
+`.github/workflows/yayinla.yml` her yeni bölüm depoya geldiğinde çalışır:
+`ONAYLANDI` dosyası olan ve `yayin.json`'u olmayan bölümü (her seferinde en fazla 1 tane)
+`araclar/instagram_yukle.py` ile Reels olarak yayınlar, sonra linki `yayin.json`'a yazar.
+
+- Erişim anahtarı **depoya yazılmaz**: Settings → Secrets and variables → Actions → `IG_ACCESS_TOKEN`.
+- Anahtar 60 gün geçerlidir; süresi dolmadan yenisi alınıp aynı yere yapıştırılır.
+- Elle tetiklemek için: Actions → "Instagram'a yayınla" → Run workflow.
