@@ -68,7 +68,7 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `src.mp4`'ü depoya **koyma**.
 
 ## 5. Onay ve Yayıncı
-- **Zamanlama:** Yayın saatleri (İstanbul): 12:00, 15:00, 18:00, 21:00 (günde 4 bölüm).
+- **Zamanlama:** Yayın saatleri (İstanbul): 12:00, 15:00, 18:00, 20:00 (günde 4 bölüm).
   Bu çalışmanın yayın saati, başladığı andan (`TZ=Europe/Istanbul date`) sonraki ilk
   yayın saatidir (~60 dk sonra). Video **yayın saatinden en geç 15 dk önce** kullanıcıya gitmiş olmalı.
 - **Önce onaysız kaydet:** bölüm klasörünü `KULLANICI_ONAYI` OLMADAN commit + push et (bu push yayın yapmaz).
