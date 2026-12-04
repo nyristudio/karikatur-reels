@@ -36,6 +36,9 @@ def main():
             d = get(f"{meta['media_id']}/insights", metric=m)
             if "data" in d and d["data"]:
                 row[m] = d["data"][0]["values"][0]["value"]
+            elif "error" in d:
+                row.setdefault("hatalar", {})[m] = d["error"][:160]
+                print("metrik hatası", m, d["error"][:160])
         jury = open(f"{folder}/ONAYLANDI").read().strip() if os.path.exists(f"{folder}/ONAYLANDI") else ""
         row["juri"] = jury.split(":")[1].split("—")[0].strip() if ":" in jury else ""
         rows.append(row)
