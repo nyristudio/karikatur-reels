@@ -10,7 +10,12 @@ Video ve kapak, jsDelivr üzerinden herkese açık adresle Instagram'a verilir.
 """
 import glob, json, os, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
 
-API = "https://graph.instagram.com/v21.0"
+# Birleşik girişten (system-user) alınan anahtar graph.facebook.com ile çalışır;
+# Instagram girişi anahtarı (IG... ile başlar) graph.instagram.com ile.
+TOKEN_PEEK = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+API = ("https://graph.instagram.com/v21.0" if TOKEN_PEEK.startswith("IG")
+       else "https://graph.facebook.com/v21.0")
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841479805162580")  # @cizgikesitai
 REPO = os.environ.get("GITHUB_REPOSITORY", "nyristudio/karikatur-reels")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 
@@ -64,11 +69,11 @@ def main():
         print("Yayınlanacak yeni bölüm yok."); return
     if not TOKEN:
         print("IG_ACCESS_TOKEN tanımlı değil; yayın atlandı. Bekleyen:", todo); return
-    me = call("GET", "me", fields="user_id,username")
-    print("Hesap:", me.get("username"))
+    me = call("GET", IG_USER_ID, fields="username")
+    print("Hesap:", me.get("username"), "| API:", API)
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     for d in todo[:1]:  # her çalışmada en fazla 1 Reels
-        publish(d, sha, me["user_id"])
+        publish(d, sha, IG_USER_ID)
 
 
 if __name__ == "__main__":

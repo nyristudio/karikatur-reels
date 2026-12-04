@@ -44,5 +44,5 @@ videolar/001-portakalci/
 `araclar/instagram_yukle.py` ile Reels olarak yayınlar, sonra linki `yayin.json`'a yazar.
 
 - Erişim anahtarı **depoya yazılmaz**: Settings → Secrets and variables → Actions → `IG_ACCESS_TOKEN`.
-- Anahtar 60 gün geçerlidir; süresi dolmadan yenisi alınıp aynı yere yapıştırılır.
+- Birleşik girişten alınan system-user anahtarının süresi dolmaz. Instagram hesabı: @cizgikesitai (17841479805162580).
 - Elle tetiklemek için: Actions → "Instagram'a yayınla" → Run workflow.
