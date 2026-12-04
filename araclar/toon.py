@@ -91,7 +91,7 @@ def head(ctx, x, y, s, skin="#f2c29b", m=0.0, look=(0, 0), closed=False, angry=0
             ell(ctx, sg * 92, 8, 18, 26); fs(ctx, skin, 5)
     ell(ctx, 0, 0, 92, 100); fs(ctx, skin, 6)
     if hair == "short":
-        ctx.move_to(-92, -10); ctx.curve_to(-95, -110, 95, -110, 92, -10)
+        ctx.move_to(-92, -10); ctx.curve_to(-100, -138, 100, -138, 92, -10)
         ctx.curve_to(60, -55, -40, -70, -92, -10); fs(ctx, "#3a2a22", 5)
     if hair == "bald":
         ctx.set_source_rgba(1, 1, 1, 0.35); ell(ctx, -30, -60, 22, 12); ctx.fill()
