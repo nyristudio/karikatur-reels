@@ -9,4 +9,4 @@
 | Süre | 58 sn |
 | Kanca yazısı | Stadyumda koltuğunu isteyen adama ne yaptılar? |
 | Açılış tekniği | Soru kartı (ilk 3 sn) + ilerleme çubuğu + beyaz flaşla döngü sonu |
-| Durum | Stok — kullanıcı onayı bekliyor |
+| Durum | REDDEDİLDİ |

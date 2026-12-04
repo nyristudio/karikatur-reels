@@ -9,4 +9,4 @@
 | Süre | 85 sn |
 | Kanca yazısı | Dört Köfte'de önüne 3 köfte gelirse ne yaparsın? |
 | Açılış tekniği | Soru kartı (ilk 3 sn) + ilerleme çubuğu + beyaz flaşla döngü sonu |
-| Durum | Stok — kullanıcı onayı bekliyor |
+| Durum | REDDEDİLDİ |

@@ -9,4 +9,4 @@
 | Süre | 65 sn |
 | Kanca yazısı | Fakire portakallı ördek versen ne yapar biliyor musun? |
 | Açılış tekniği | Soru kartı (ilk 3 sn) + ilerleme çubuğu + beyaz flaşla döngü sonu |
-| Durum | Stok — kullanıcı onayı bekliyor |
+| Durum | REDDEDİLDİ |

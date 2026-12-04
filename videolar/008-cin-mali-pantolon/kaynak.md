@@ -9,4 +9,4 @@
 | Süre | 51 sn |
 | Kanca yazısı | 5 liralık Çin malı pantolonla sahneye çıkarsan ne olur? |
 | Açılış tekniği | Soru kartı (ilk 3 sn) + ilerleme çubuğu + beyaz flaşla döngü sonu |
-| Durum | Stok — kullanıcı onayı bekliyor |
+| Durum | REDDEDİLDİ |

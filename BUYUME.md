@@ -31,6 +31,14 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
 - **Paylaşım ve kaydetme** — keşfete çıkmanın en güçlü sinyali.
 - **Erişim / takipçi** — keşfete çıkıp çıkmadığını gösterir.
 
+## Kullanıcı geri bildirimi (kalıcı)
+- 004-008 REDDEDİLDİ: hepsi aynı anlatıcıdan (@standupkomedi70), aynı tarz, senkron baştan savma.
+  → Aynı hesaptan art arda bölüm YOK (son 5 bölümde bir hesap en fazla 1 kez).
+  → Türleri gerçekten karıştır: yayıncı kesiti, sokak röportajı, sıradan insanın hikâyesi, iki kişilik diyalog.
+  → Jüri her adayı TEK TEK puanlar ve gerekçe yazar; toplu puan yasak.
+  → Senkron: sahne geçişleri ve görsel şakalar kelime zaman damgasına oturur; konuşan kişinin ağzı oynar,
+    diğerlerinin oynamaz; altyazı düzeltmeleri dikkatle yapılır.
+
 ## Güncel dersler
 (Büyüme Şefi her sabah buraya en fazla 7 madde yazar: hangi tür/kanca/süre daha iyi gitti,
 bugün ne denenmeli. Ölçüsü olmayan tahmin yazmaz; veri azken "yeterli veri yok" der.)

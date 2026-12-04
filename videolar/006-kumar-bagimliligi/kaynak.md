@@ -9,4 +9,4 @@
 | Süre | 38 sn |
 | Kanca yazısı | Psikoloğa 'kumarcıyım' dedi, cevabı efsane oldu! |
 | Açılış tekniği | Soru kartı (ilk 3 sn) + ilerleme çubuğu + beyaz flaşla döngü sonu |
-| Durum | Stok — kullanıcı onayı bekliyor |
+| Durum | REDDEDİLDİ |
