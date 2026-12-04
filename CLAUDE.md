@@ -68,8 +68,9 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `src.mp4`'ü depoya **koyma**.
 
 ## 5. Onay ve Yayıncı
-- **Zamanlama:** Yayın saati = çalışmanın başladığı an + 40 dk (İstanbul saati; çalışma başında
-  `TZ=Europe/Istanbul date` ile not et). Video **yayın saatinden en geç 15 dk önce** hazır olmalı.
+- **Zamanlama:** Yayın saatleri (İstanbul): 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30,
+  22:00, 23:00. Bu çalışmanın yayın saati, başladığı andan (`TZ=Europe/Istanbul date`) sonraki ilk
+  yayın saatidir (~60 dk sonra). Video **yayın saatinden en geç 15 dk önce** kullanıcıya gitmiş olmalı.
 - **Önce onaysız kaydet:** bölüm klasörünü `KULLANICI_ONAYI` OLMADAN commit + push et (bu push yayın yapmaz).
 - **Kullanıcıya gönder:** `SendUserFile` ile `video.mp4` ve `kapak.jpg`'yi `status: "proactive"` olarak gönder
   (PushNotification aracı varsa onu da kullan). Mesajda: bölüm adı, kaynak, jüri puanı, açıklama metni,
