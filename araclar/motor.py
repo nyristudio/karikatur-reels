@@ -163,7 +163,7 @@ def _grain():
             buf = np.ndarray((H // 4, surf.get_stride() // 4, 4), np.uint8, surf.get_data())
             buf[:, :W // 4, 0] = a; buf[:, :W // 4, 1] = a; buf[:, :W // 4, 2] = a; buf[:, :W // 4, 3] = 255
             surf.mark_dirty(); _GRAIN.append(surf)
-    return _GRAIN[int(toon.NOW * 12) % 3]
+    return _GRAIN[0]   # sabit doku (dönüşümlü doku dosyayı şişiriyordu)
 
 
 def transition(ctx, t, t0, kind):
@@ -202,10 +202,9 @@ def make_frame(ep, scenes, hook, handle="@cizgikesitai"):
             if t >= st:
                 fn, st0, idx = f, st, i
         # boil: bütün çizim saniyede 12 kez çok hafif kayar/döner (el çizimi titreşimi)
-        ctx.save()
-        ctx.translate(540, 960); ctx.rotate(0.0018 * boil(3)); ctx.translate(-540 + 1.2 * boil(5), -960 + 1.2 * boil(9))
+        # Not: bütün kareyi kaydıran "boil" dosya boyutunu 5-10 kat şişirdiği için kaldırıldı
+        # (jsDelivr 20 MB sınırı); titreşim yalnız çizgi kalınlığında (toon.fs) kalır.
         fn(ctx, t, ep)
-        ctx.restore()
         if idx > 0:
             transition(ctx, t, st0, idx % 3)
         ctx.save(); ctx.scale(4, 4); ctx.set_source_surface(_grain(), 0, 0)
