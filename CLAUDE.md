@@ -19,7 +19,8 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   1) **Stok (asıl yol):** Bölüm üretilir, kullanıcıya gönderilir; "evet" derse klasöre `STOK_ONAYLI` eklenir.
      GitHub Actions her gün 12:00, 15:00, 18:00, 20:00'de (İstanbul) stoktaki en eski onaylı bölümü
      kendisi yayınlar — Claude'un o saatte çalışmasına gerek yok.
-  2) **Anında:** Kullanıcı "şimdi paylaş" derse `KULLANICI_ONAYI` eklenir, push anında yayınlar.
+  2) **Anında:** Yalnızca kullanıcı açıkça "şimdi/hemen yayınla" derse `KULLANICI_ONAYI` eklenir, push anında yayınlar.
+  - **"Paylaş", "evet", "olur" vb. = stoğa ekle** (`STOK_ONAYLI`); bölüm sırasını bekler, anında yayınlanmaz (kullanıcı isteği, 2026-12-05).
 
 ## Büyüme Kitabı
 Bu dosyadan sonra **`BUYUME.md`'yi oku**: kanca girişi, sessizlik kesme, ilerleme çubuğu, döngü sonu,
