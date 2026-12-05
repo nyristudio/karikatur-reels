@@ -45,9 +45,33 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   - Profesyonel stand-up'çı, sahne komedyeni **yok**. Yayıncı kesiti ancak çok güçlüyse ve seyrek (009 gibi).
 
 ## Güncel dersler
-(Büyüme Şefi her sabah buraya en fazla 7 madde yazar: hangi tür/kanca/süre daha iyi gitti,
-bugün ne denenmeli. Ölçüsü olmayan tahmin yazmaz; veri azken "yeterli veri yok" der.)
+_(Büyüme Şefi, 2026-12-05 sabah — veri: 3 yayınlı Reels, ilk ~11–17 saat. **Veri çok az**; aşağıdakiler eğilim, kesin sonuç değil.)_
 
-- Henüz veri yok. İlk günlerde türleri dönüşümlü dene: yayıncı kesiti, hikâye anlatımı,
-  sokak röportajı, stand-up anısı. Her birine farklı kanca yazısı stili uygula ve
-  `kaynak.md`'ye hangi kancayı kullandığını yaz ki karşılaştırılabilsin.
+| Bölüm | Süre | Ort. izleme | Tutma | Erişim | Paylaşım+Kayıt / erişim | Yayın (İst.) |
+|---|---|---|---|---|---|---|
+| 001-portakalci | 114 sn | 34,0 sn | %30 | 1425 | %1,6 (15+8) | Per 16:16 |
+| 002-evtasima | 65 sn | 15,4 sn | %24 | 1262 | %0,7 (4+5) | Per 17:35 |
+| 003-whatsapp-gruplari | 36 sn | 18,0 sn | %50 | 174 | %1,1 (2+0) | Per 21:36 |
+
+1. **Kısa video tutuyor:** 36 sn'lik 003 %50 tutmayla tek iyi örnek; 65–114 sn'likler %24–30'da kaldı.
+   → Bugün hedef **30–50 sn**. 55 sn'yi geçen hikâyeyi en güçlü bölüme kırp (giriş en fazla 5 sn).
+2. **İzleyici ilk 15 sn'de kaçıyor:** 002'de ort. izleme 15 sn. "Soğuk açılış + geri sarma" orada tutmadı.
+   → Açılış: geri sarma YOK ya da en fazla 1 sn. Hikâyeye doğrudan merak kartıyla gir ve 8. saniyede ilk komik görseli göster.
+3. **Paylaşımı somut, kendini tanıtan an getiriyor:** En çok paylaşılan 001 (askerlik + kontür nostaljisi, %1,6).
+   → Ortak bir Türk anısı seç: askerlik, aile/anne, esnaf, düğün, okul sonrası iş hayatı. "Bunu arkadaşına at" duygusu ara.
+4. **Yorum 0, takipçi 0 (≈3.700 izlenmeye rağmen):** İnsanlar izliyor ama profile geçmiyor.
+   → Açıklamadaki soru somut olsun ("Senin anneni en çok ne kızdırır? 👇"). Seri başlığını kapakta ve videoda tut: "Anlatılan Çizildi #N".
+   Son 1 sn'deki @cizgikesitai imzası korunur.
+5. **Yayın saati:** 16:00–18:00 arası yayınlananlar 1.200+ erişime ulaştı; 21:36'daki 003 174'te kaldı (ama daha az süre geçti, karşılaştırma zayıf).
+   → Stok yayınında **15:00 ve 18:00** saatlerine en güçlü bölümü koy; 20:00'yi deneme için kullan.
+6. **Tür verisi yok:** Yayınlanan 3 bölümün üçü de aynı stand-up hesabından (artık bu tür kapalı). 009 (yayıncı kesiti) ve 012 (halktan anı) yayınlanınca ilk gerçek karşılaştırma gelecek.
+   → Bugün dengeli plan: **2 halktan anı/sokak röportajı : 1 iki kişilik diyalog/yayıncı kesiti**. kaynak.md'ye tür, kanca ve açılış tekniğini mutlaka yaz.
+7. **Kanca stili:** Soru biçimli kanca (003, %50) "olay cümlesi" kancalardan (001 %30) iyi tuttu, ama tek örnek.
+   → Bugün yarı yarıya dene: soru biçimi ("Annesi neden kapıyı kilitledi?") ve yarım kalan olay ("Kızı tırnaklarını boyadı… ertesi gün ASKERİ MUAYENE").
+
+### Bugünün av listesi (Trend Avcısı)
+- **Konuşanlar / seyirci anıları:** 012 gibi seyircinin kendi anısını anlattığı kesitler (TikTok'ta "konuşanlar seyirci", "konuşanlar komik anı"). Sunucu değil, anlatan seyirci ana karakter.
+- **Sokak röportajı "başına gelen en komik olay":** "sokak röportajı en utanç verici anın", "bana anlat sokak röportajı" (onedio'da akım olarak geçiyor), "röportaj amca askerlik".
+- **Esnaf/taksici/amca anlatıları:** "taksici başımdan geçen olay tiktok", "esnaf amca anlatıyor komik", "dedem askerlik anısı anlatıyor".
+- **Aile içi kısa telefon/diyalog:** "annemle telefon konuşması komik", "babamı aradım tepkisi" (bölünmüş ekran için ideal; çocuk görünmeyen/konuşmayan).
+- **Yayıncı kesiti yalnızca çok güçlüyse:** Twitch `range=7d` klip listesi; 009'dan farklı bir yayıncı seç (son 5 bölümde aynı hesap yok).
