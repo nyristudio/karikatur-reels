@@ -6,8 +6,9 @@ on:
     paths: ["videolar/**"]
   workflow_dispatch:
   schedule:
-    # Stoktan yayın: İstanbul 12:00, 15:00, 18:00, 20:00 (UTC 09, 12, 15, 17)
-    - cron: "0 9,12,15,17 * * *"
+    # Stoktan yayın: İstanbul 12:00, 15:00, 18:00, 20:00. GitHub zamanlayıcısı atlayabildiği için
+    # 09–19 UTC arası 20 dakikada bir kontrol; kaçan yuva telafi edilir (araclar/stok_sec.py).
+    - cron: "7,27,47 9-19 * * *"
 
 permissions:
   contents: write
@@ -22,15 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Stoktan sıradaki bölümü seç (zamanlı çalışma)
-        if: github.event_name == 'schedule'
-        run: |
-          for d in $(ls -d videolar/*/ | sort); do
-            if [ -f "$d/STOK_ONAYLI" ] && [ ! -f "$d/KULLANICI_ONAYI" ] && [ ! -f "$d/yayin.json" ]; then
-              echo "Kullanıcı onayı: stoktan otomatik ($(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M'))" > "$d/KULLANICI_ONAYI"
-              echo "Stoktan seçildi: $d"
-              break
-            fi
-          done
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 araclar/stok_sec.py
       - name: Bekleyen bölümleri yayınla
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
