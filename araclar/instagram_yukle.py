@@ -39,7 +39,8 @@ def call(method, path, soft=False, **params):
 
 
 def public_url(path, sha):
-    return f"https://cdn.jsdelivr.net/gh/{REPO}@{sha}/{path}"
+    # jsDelivr depo 50 MB'ı geçince dosya vermiyor (2026-12-05); GitHub'ın ham dosya adresi kullanılır.
+    return f"https://raw.githubusercontent.com/{REPO}/{sha}/{path}"
 
 
 def publish(folder, sha, uid):
