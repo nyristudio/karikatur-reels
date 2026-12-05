@@ -51,8 +51,9 @@ def publish(folder, sha, uid):
     cid = box["id"]
     print(folder, "→ kapsayıcı", cid)
     for _ in range(90):
-        st = call("GET", cid, fields="status_code,status").get("status_code")
-        print("  durum:", st)
+        info = call("GET", cid, fields="status_code,status")
+        st = info.get("status_code")
+        print("  durum:", st, info.get("status", ""))
         if st == "FINISHED":
             break
         if st in ("ERROR", "EXPIRED"):
