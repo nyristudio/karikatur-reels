@@ -3,6 +3,22 @@ import math
 import cairo
 
 W, H = 1080, 1920
+
+# "Canlılık" saati (ClaudeAnimationBase ilkeleri, MIT): motor her karede NOW'u ayarlar.
+# Nefes alma (idle) ve titreyen el çizimi çizgisi (boil, saniyede 12 kez) buradan beslenir.
+NOW = 0.0
+BOIL_HZ = 12
+
+
+def boil(seed=0):
+    """Saniyede 12 kez değişen, -1..1 arası kararlı sahte rastgele sayı."""
+    k = int(NOW * BOIL_HZ) * 7919 + seed * 104729
+    return ((k * 2654435761) % 1000) / 500.0 - 1.0
+
+
+def breath(x):
+    """Karakterin konumuna göre fazı kaymış hafif nefes (ikizlenmeyi önler)."""
+    return math.sin(NOW * 2 * math.pi * 0.45 + x * 0.013)
 INK = "#231a17"
 
 
@@ -21,6 +37,7 @@ def back_out(x):
 
 
 def fs(ctx, fill, lw=6, stroke=INK):
+    lw = lw * (1 + 0.12 * boil(int(lw * 10)))   # el çizimi kalınlık titreşimi
     ctx.set_source_rgb(*rgb(fill)); ctx.fill_preserve()
     ctx.set_source_rgb(*rgb(stroke)); ctx.set_line_width(lw); ctx.stroke()
 
@@ -82,7 +99,8 @@ def mouth(ctx, x, y, w, m, smile=0.0):
 
 def head(ctx, x, y, s, skin="#f2c29b", m=0.0, look=(0, 0), closed=False, angry=0.0, sleepy=0.0,
          hair=None, cap=False, scarf=None, moustache=False, beard=False, blush=False, smile=0.0, wide=1.0, tilt=0.0):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(tilt)
+    b = breath(x)
+    ctx.save(); ctx.translate(x, y - 3 * s * b); ctx.scale(s, s); ctx.rotate(tilt + 0.012 * b)
     if scarf:
         ell(ctx, 0, 10, 118, 128); fs(ctx, scarf, 6)
     # ears
@@ -122,7 +140,8 @@ def head(ctx, x, y, s, skin="#f2c29b", m=0.0, look=(0, 0), closed=False, angry=0
 
 def body(ctx, x, y, s, shirt, stripes=None, arm_up=0.0, phone_side=0, phone_col="#2f3640"):
     """Upper body; y = neck. phone_side: -1 left hand holds phone to ear, 1 right"""
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    b = breath(x)
+    ctx.save(); ctx.translate(x, y + 260 * s); ctx.scale(s * (1 - 0.006 * b), s * (1 + 0.014 * b)); ctx.translate(0, -260)
     ctx.move_to(-130, 260); ctx.curve_to(-140, 40, -90, 0, 0, 0); ctx.curve_to(90, 0, 140, 40, 130, 260); ctx.close_path()
     fs(ctx, shirt, 6)
     if stripes:

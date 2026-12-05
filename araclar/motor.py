@@ -8,6 +8,7 @@ import json, math, os, subprocess, sys, wave, random
 import numpy as np
 import cairo
 from toon import *
+import toon
 
 FPS = 30
 SKIN = "#f2c29b"
@@ -129,8 +130,11 @@ def bg_burst(ctx, c1, c2):
 def pop_text(ctx, t, t0, s, x, y, size, col="#ffffff", rot=-0.03):
     if t < t0:
         return
-    u = back_out((t - t0) / 0.3)
-    ctx.save(); ctx.translate(x, y); ctx.scale(u, u); ctx.rotate(rot)
+    k = min(1.0, (t - t0) / 0.3)
+    u = back_out(k)
+    sq = (1 - k) * 0.35                       # gerilip yerine oturma (squash & stretch)
+    wob = 0.02 * math.sin((t - t0) * 9) * max(0, 1 - (t - t0) / 1.2)
+    ctx.save(); ctx.translate(x, y); ctx.scale(u * (1 - sq), u * (1 + sq)); ctx.rotate(rot + wob)
     text(ctx, s, 0, 0, size, col, INK, max(8, size // 7))
     ctx.restore()
 
@@ -146,15 +150,67 @@ def card(ctx, t, t0, x, y, w, h, fill="#fff4d6"):
 
 
 # ------------------------------------------------------------------ çerçeve + render
+_GRAIN = []
+
+
+def _grain():
+    """Kâğıt dokusu: 3 hazır gürültü katmanı, saniyede 12 kez dönüşümlü (el yapımı his)."""
+    if not _GRAIN:
+        rng = np.random.default_rng(7)
+        for _ in range(3):
+            a = (rng.random((H // 4, W // 4)) * 255).astype(np.uint8)
+            surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W // 4, H // 4)
+            buf = np.ndarray((H // 4, surf.get_stride() // 4, 4), np.uint8, surf.get_data())
+            buf[:, :W // 4, 0] = a; buf[:, :W // 4, 1] = a; buf[:, :W // 4, 2] = a; buf[:, :W // 4, 3] = 255
+            surf.mark_dirty(); _GRAIN.append(surf)
+    return _GRAIN[int(toon.NOW * 12) % 3]
+
+
+def transition(ctx, t, t0, kind):
+    """Sahne geçişi (0,22 sn): iris açılışı, fırça silme ya da hızlı kaydırma."""
+    k = (t - t0) / 0.18
+    if not 0 <= k < 1:
+        return
+    e = ease(k)
+    ctx.save()
+    if kind == 0:      # iris: krem renk, büyüyen daire dışını örter
+        ctx.rectangle(0, 0, W, H); ctx.arc_negative(540, 860, 40 + 1300 * e, 0, -2 * math.pi)
+        ctx.set_source_rgb(*rgb("#fdf6e3")); ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); ctx.fill()
+    elif kind == 1:    # fırça silme: çapraz, tırtıklı kenarlı şerit soldan sağa çekilir
+        x0 = -300 + 1700 * e
+        ctx.move_to(x0, -50)
+        for i in range(0, 21):
+            y = -50 + i * 101
+            ctx.line_to(x0 + 260 + 40 * math.sin(i * 2.3) - y * 0.25, y)
+        ctx.line_to(W + 400, H + 50); ctx.line_to(W + 400, -50); ctx.close_path()
+        ctx.set_source_rgb(*rgb("#2b2233")); ctx.fill()
+    else:              # whip pan: yatay hız çizgileri
+        ctx.set_source_rgba(1, 1, 1, 0.85 * (1 - e))
+        for i in range(14):
+            y = (i * 137 + 40) % H
+            ctx.rectangle(-200 + e * 400 - (i % 3) * 80, y, W + 400, 26 + (i % 4) * 10); ctx.fill()
+    ctx.restore()
+
+
 def make_frame(ep, scenes, hook, handle="@cizgikesitai"):
     scenes = sorted(scenes, key=lambda s: s[0])
 
     def frame(ctx, t):
-        fn = scenes[0][1]
-        for st, f in scenes:
+        toon.NOW = t
+        fn, st0, idx = scenes[0][1], scenes[0][0], 0
+        for i, (st, f) in enumerate(scenes):
             if t >= st:
-                fn = f
+                fn, st0, idx = f, st, i
+        # boil: bütün çizim saniyede 12 kez çok hafif kayar/döner (el çizimi titreşimi)
+        ctx.save()
+        ctx.translate(540, 960); ctx.rotate(0.0018 * boil(3)); ctx.translate(-540 + 1.2 * boil(5), -960 + 1.2 * boil(9))
         fn(ctx, t, ep)
+        ctx.restore()
+        if idx > 0:
+            transition(ctx, t, st0, idx % 3)
+        ctx.save(); ctx.scale(4, 4); ctx.set_source_surface(_grain(), 0, 0)
+        ctx.get_source().set_filter(cairo.FILTER_NEAREST)
+        ctx.set_operator(cairo.OPERATOR_SOFT_LIGHT); ctx.paint_with_alpha(0.10); ctx.restore()
         if t < 3.0 and hook:
             a = 1 if t < 2.6 else (3.0 - t) / 0.4
             u = back_out(t / 0.35)

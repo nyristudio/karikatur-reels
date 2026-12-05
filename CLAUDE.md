@@ -57,6 +57,8 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - Kurallar: 1080x1920, 30 fps, **orijinal ses aynen**, ağız hareketi ses zarfıyla, konuşan karaktere
   göre (`SPK` listesi), kelime kelime karaoke altyazı, telefon konuşmalarında bölünmüş ekran,
   her 5–10 sn'de bir sahne/görsel şaka değişimi. Altyazı Reels arayüzüne denk gelmesin (y ≤ 1650).
+- Motor artık boil, nefes, sahne geçişi, squash&stretch ve kâğıt dokusunu kendisi ekler (`stiller/STILLER.md`).
+  Kullanıcının verdiği stil depoları orada listelenir; her bölümde zamanlamayı izleyiciye göre kur (tek okuma, sebep→tepki).
 - Tam render'dan önce 6–10 ön izleme karesi çiz ve **bak**: üst üste binen yazı, kırpılan yüz,
   boş sahne olmasın. Sonra tam render: `video.mp4`.
 
