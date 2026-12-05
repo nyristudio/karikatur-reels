@@ -20,6 +20,17 @@ for f in glob.glob("videolar/*/KULLANICI_ONAYI"):
         if m.group(1) == today:
             done += 1
 
+# Bugün başka yoldan (anında onay) yapılan yayınlar da yuvayı doldurur
+import json
+for f in glob.glob("videolar/*/yayin.json"):
+    try:
+        z = datetime.strptime(json.load(open(f))["zaman"], "%Y-%m-%d %H:%M UTC").replace(tzinfo=timezone.utc).astimezone(IST)
+    except Exception:
+        continue
+    if z.strftime("%Y-%m-%d") == today and "stoktan otomatik" not in open(os.path.dirname(f) + "/KULLANICI_ONAYI").read():
+        done += 1
+        last = z if last is None or z > last else last
+
 print(f"Saat {now:%H:%M}, saati gelen yuva {due}, bugün yayınlanan {done}, son {last}")
 if done >= due or now.hour >= 22:
     raise SystemExit(0)
