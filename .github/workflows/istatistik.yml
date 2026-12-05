@@ -2,11 +2,12 @@ name: İstatistik topla
 
 on:
   schedule:
-    - cron: "0 */4 * * *"   # 4 saatte bir
+    - cron: "23 * * * *"   # saatte bir (yayın için yedek tetik de buradan)
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: istatistik
@@ -17,6 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Yayın yedek tetiği (GitHub yayın zamanlayıcısını atlarsa)
+        # İstanbul 12:00–21:59 arası saatte bir yayın akışını çalıştırır; stok_sec.py saati gelmemişse hiçbir şey yapmaz.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          h=$(TZ=Europe/Istanbul date +%H)
+          if [ "$h" -ge 12 ] && [ "$h" -le 21 ]; then gh workflow run yayinla.yml -R "$GITHUB_REPOSITORY" || true; fi
       - name: Reels istatistiklerini çek
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
