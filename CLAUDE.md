@@ -22,6 +22,12 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   2) **Anında:** Yalnızca kullanıcı açıkça "şimdi/hemen yayınla" derse `KULLANICI_ONAYI` eklenir, push anında yayınlar.
   - **"Paylaş", "evet", "olur" vb. = stoğa ekle** (`STOK_ONAYLI`); bölüm sırasını bekler, anında yayınlanmaz (kullanıcı isteği, 2026-12-05).
 
+## YouTube Shorts (kullanıcı isteği, 2026-12-05)
+- Videolar YouTube'a **kullanıcı tarafından elle** yüklenir (API yüklemeleri denetimsiz projede gizliye kilitlenir).
+- Instagram'a çıkan her bölüm için `python3 araclar/youtube_metni.py videolar/<bölüm>` → `youtube.txt`; sonra
+  `video.mp4`'ü SendUserFile ile gönder ve `youtube.txt` içeriğini (başlık / açıklama / etiketler) mesajda kopyalanabilir ver.
+  Gönderince klasöre `YOUTUBE_GONDERILDI` dosyası ekle + push. Yayınlanmış ama bu dosyası olmayan bölümleri de gönder.
+
 ## Büyüme Kitabı
 Bu dosyadan sonra **`BUYUME.md`'yi oku**: kanca girişi, sessizlik kesme, ilerleme çubuğu, döngü sonu,
 kapak ve açıklama kuralları ile "Güncel dersler" her bölümde **zorunludur**. `kaynak.md`'ye
