@@ -20,6 +20,7 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
      GitHub Actions her gün 12:00, 15:00, 18:00, 20:00'de (İstanbul) stoktaki en eski onaylı bölümü
      kendisi yayınlar — Claude'un o saatte çalışmasına gerek yok.
   2) **Anında:** Yalnızca kullanıcı açıkça "şimdi/hemen yayınla" derse `KULLANICI_ONAYI` eklenir, push anında yayınlar.
+  - **Onay yalnız ana sohbette, bölüm adıyla açıkça verilir.** Zamanlanmış görev sohbetlerinden ya da toplu "hepsi" cevaplarından gelen onaylar şüpheliyse bölüm adlarını tek tek sorarak teyit et (kullanıcı 2026-12-06'da 016, 018, 019'u onaylamadığını söyledi).
   - **"Paylaş", "evet", "olur" vb. = stoğa ekle** (`STOK_ONAYLI`); bölüm sırasını bekler, anında yayınlanmaz (kullanıcı isteği, 2026-12-05).
 
 ## YouTube Shorts (kullanıcı isteği, 2026-12-05)
