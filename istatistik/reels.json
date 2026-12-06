@@ -1,8 +1,8 @@
 {
- "zaman": "2026-12-06 05:50 UTC",
+ "zaman": "2026-12-06 07:43 UTC",
  "hesap": {
   "id": "17841479805162580",
-  "followers_count": 5,
+  "followers_count": 4,
   "media_count": 7,
   "username": "cizgikesitai"
  },
@@ -71,30 +71,30 @@
    "bolum": "012-kirmizi-oje",
    "link": "https://www.instagram.com/reel/Dgk321eBJLY/",
    "yayin": "2026-12-05 18:00 UTC",
-   "views": 5886,
-   "reach": 4039,
+   "views": 5972,
+   "reach": 4068,
    "likes": 66,
    "comments": 0,
    "shares": 3,
    "saved": 4,
    "total_interactions": 75,
-   "ig_reels_avg_watch_time": 31087,
-   "ig_reels_video_view_total_time": 127706932,
+   "ig_reels_avg_watch_time": 31127,
+   "ig_reels_video_view_total_time": 129550926,
    "juri": "53/60"
   },
   {
    "bolum": "013-bayram-sekeri",
    "link": "https://www.instagram.com/reel/Dgj8YyKtw_V/",
    "yayin": "2026-12-05 09:21 UTC",
-   "views": 4567,
-   "reach": 3045,
+   "views": 4587,
+   "reach": 3054,
    "likes": 60,
    "comments": 0,
    "shares": 8,
    "saved": 3,
    "total_interactions": 72,
-   "ig_reels_avg_watch_time": 17931,
-   "ig_reels_video_view_total_time": 55193253,
+   "ig_reels_avg_watch_time": 17942,
+   "ig_reels_video_view_total_time": 55460725,
    "juri": "49/60"
   }
  ]
