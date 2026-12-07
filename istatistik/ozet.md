@@ -1,16 +1,16 @@
-# İstatistik (2026-12-07 08:27 UTC)
+# İstatistik (2026-12-07 22:58 UTC)
 
-@cizgikesitai — takipçi: 59, gönderi: 13
+@cizgikesitai — takipçi: 224, gönderi: 17
 
 | Bölüm | İzlenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme | Jüri |
 |---|---|---|---|---|---|---|---|---|
-| [016-agaca-selam](https://www.instagram.com/reel/DgmnrssByrY/) | 171990 | 113264 | 31.5 | 2867 | 34 | 2481 | 364 | 53/60 |
-| [020-ambulans-kahve](https://www.instagram.com/reel/DgnAF8kBC7T/) | 35601 | 21891 | 33.4 | 301 | 0 | 320 | 126 | 48/60 |
-| [012-kirmizi-oje](https://www.instagram.com/reel/Dgk321eBJLY/) | 6397 | 4408 | 31.0 | 69 | 0 | 3 | 4 | 53/60 |
-| [018-orijinal-egzoz](https://www.instagram.com/reel/DgnXdxvyODp/) | 5785 | 4371 | 19.9 | 54 | 0 | 9 | 4 | 46/60 |
-| [013-bayram-sekeri](https://www.instagram.com/reel/Dgj8YyKtw_V/) | 4890 | 3264 | 18.0 | 61 | 0 | 8 | 3 | 49/60 |
-| [017-aksam-aksam](https://www.instagram.com/reel/Dgmzn55h5-r/) | 3039 | 2104 | 19.3 | 17 | 0 | 1 | 1 | 47/60 |
-| [001-portakalci](https://www.instagram.com/reel/DghyghyJbBp/) | 2118 | 1564 | 36.1 | 27 | 0 | 15 | 8 | 47/60 |
-| [002-evtasima](https://www.instagram.com/reel/Dgh7lpXBUGA/) | 1796 | 1426 | 15.9 | 25 | 0 | 4 | 5 | 47/60 |
-| [003-whatsapp-gruplari](https://www.instagram.com/reel/DgiXI6Ssgq1/) | 496 | 330 | 24.7 | 5 | 0 | 4 | 0 | 47/60 |
-| [009-sahte-baba](https://www.instagram.com/reel/DgkRPYihPto/) | 253 | 191 | 16.5 | 4 | 0 | 0 | 1 | 48/60 |
+| [016-agaca-selam](https://www.instagram.com/reel/DgmnrssByrY/) | 436164 | 291341 | 31.5 | 7991 | 58 | 10915 | 972 | 53/60 |
+| [020-ambulans-kahve](https://www.instagram.com/reel/DgnAF8kBC7T/) | 52993 | 34049 | 33.3 | 426 | 4 | 821 | 244 | 48/60 |
+| [018-orijinal-egzoz](https://www.instagram.com/reel/DgnXdxvyODp/) | 12497 | 9481 | 21.5 | 109 | 4 | 27 | 8 | 46/60 |
+| [012-kirmizi-oje](https://www.instagram.com/reel/Dgk321eBJLY/) | 6922 | 4754 | 30.9 | 72 | 0 | 4 | 4 | 53/60 |
+| [013-bayram-sekeri](https://www.instagram.com/reel/Dgj8YyKtw_V/) | 5361 | 3532 | 18.2 | 65 | 0 | 9 | 3 | 49/60 |
+| [017-aksam-aksam](https://www.instagram.com/reel/Dgmzn55h5-r/) | 3905 | 2612 | 21.7 | 24 | 0 | 6 | 1 | 47/60 |
+| [001-portakalci](https://www.instagram.com/reel/DghyghyJbBp/) | 2443 | 1783 | 38.4 | 31 | 0 | 16 | 8 | 47/60 |
+| [002-evtasima](https://www.instagram.com/reel/Dgh7lpXBUGA/) | 2139 | 1667 | 17.7 | 29 | 0 | 8 | 5 | 47/60 |
+| [003-whatsapp-gruplari](https://www.instagram.com/reel/DgiXI6Ssgq1/) | 875 | 590 | 23.2 | 7 | 0 | 10 | 0 | 47/60 |
+| [009-sahte-baba](https://www.instagram.com/reel/DgkRPYihPto/) | 674 | 511 | 17.4 | 7 | 0 | 0 | 1 | 48/60 |
