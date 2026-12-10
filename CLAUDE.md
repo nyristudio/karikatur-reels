@@ -30,7 +30,9 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   Gönderince klasöre `YOUTUBE_GONDERILDI` dosyası ekle + push. Yayınlanmış ama bu dosyası olmayan bölümleri de gönder.
 
 ## Kaynak tercihi (kullanıcı isteği, 2026-12-10)
-- Sürekli Konuşanlar kesiti kullanma; karıştır. Uygun türler: sıradan birinin başından geçen komik olay anlatımı, askerlik anısı, telefon kaydı/konuşması.
+- **Konuşanlar kesiti artık hiç kullanma** (kullanıcı isteği 2026-12-10 20:03). Kaynak: stand-up gösterilerinden hikâye/anı bölümleri
+  (ör. TikTok @tuzbiberstandup "🎤" klipleri; gerçek kişiyi hedef alan, siyasi ya da cinsel bölümler hariç) ve halktan
+  insanların anlattığı komik hikâyeler (askerlik anısı, telefon kaydı/konuşması, başından geçen olay).
 - **Polis/memur ile vatandaş tartışması kullanma.**
 - Kullanıcı link gönderirse önce onları işle.
 
