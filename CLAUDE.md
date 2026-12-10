@@ -45,7 +45,7 @@ Son durum: `istatistik/ozet.md`.
 ## 0. Hazırlık
 - `pip install --break-system-packages -q faster-whisper yt-dlp pycairo` ; `ffmpeg` var.
 - Yazıya dökme modeli: `large-v3` (int8, CPU). İlk indirme birkaç dakika sürer; normaldir.
-- Daha önce kullanılan kaynaklar: `grep -h "^| Kaynak" videolar/*/kaynak.md`. **Aynı videoyu iki kez kullanma.**
+- Daha önce kullanılan kaynaklar: `grep -h "^| Kaynak" videolar/*/kaynak.md`. **Aynı videoyu iki kez kullanma.** Aynı HİKÂYE farklı kesit/ID ile de gelebilir: `grep -h "Kanca yazısı" videolar/*/kaynak.md` ile eski kancaları oku, aynı olayı (ör. 020↔045 112'ci-doktor, 014↔049 kahvaltı baskını) tekrar yapma.
 - Bölüm numarası: `videolar/` altındaki en büyük numara + 1 (`002-...`, `003-...`).
 
 ## 1. Trend Avcısı — 5 aday bul
