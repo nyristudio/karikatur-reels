@@ -29,6 +29,11 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   `video.mp4`'ü SendUserFile ile gönder ve `youtube.txt` içeriğini (başlık / açıklama / etiketler) mesajda kopyalanabilir ver.
   Gönderince klasöre `YOUTUBE_GONDERILDI` dosyası ekle + push. Yayınlanmış ama bu dosyası olmayan bölümleri de gönder.
 
+## Kaynak tercihi (kullanıcı isteği, 2026-12-10)
+- Sürekli Konuşanlar kesiti kullanma; karıştır. Uygun türler: sıradan birinin başından geçen komik olay anlatımı, askerlik anısı, telefon kaydı/konuşması.
+- **Polis/memur ile vatandaş tartışması kullanma.**
+- Kullanıcı link gönderirse önce onları işle.
+
 ## Büyüme Kitabı
 Bu dosyadan sonra **`BUYUME.md`'yi oku**: kanca girişi, sessizlik kesme, ilerleme çubuğu, döngü sonu,
 kapak ve açıklama kuralları ile "Güncel dersler" her bölümde **zorunludur**. `kaynak.md`'ye
@@ -81,7 +86,7 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `src.mp4`'ü depoya **koyma**.
 
 ## 5. Onay ve Yayıncı
-- **Stok kontrolü (her çalışmanın İLK işi):** yayınlanmamış `STOK_ONAYLI` bölüm sayısı ≥ 4 ise yeni bölüm
+- **Stok kontrolü (her çalışmanın İLK işi):** yayınlanmamış `STOK_ONAYLI` bölüm sayısı ≥ 40 ise (kullanıcı isteği 2026-12-10: stokta 40 bekleyen video olsun) yeni bölüm
   üretme; kısa bir not yazıp bitir (kullanım limitini koru). Değilse 1 bölüm üret, kullanıcıya gönder,
   "Stoğa ekleyeyim mi?" diye sor; "evet" → `STOK_ONAYLI` ekle + push (bu push yayın YAPMAZ).
 - **Eski zamanlama (yalnız stok boşsa ve kullanıcı anında yayın isterse):** Yayın saatleri (İstanbul): 12:00, 15:00, 18:00, 20:00 (günde 4 bölüm).
