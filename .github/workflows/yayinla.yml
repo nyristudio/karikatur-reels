@@ -29,6 +29,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Tetikleme anındaki eski SHA değil, çalışma anındaki güncel main (çift yayını önler, 2026-12-10)
+          ref: main
       - name: Stoktan sıradaki bölümü seç (zamanlı çalışma)
         # Her tetiklemede (push dahil) çalışır: GitHub zamanlayıcısı atlarsa kaçan yuva ilk push'ta telafi edilir.
         run: python3 araclar/stok_sec.py
