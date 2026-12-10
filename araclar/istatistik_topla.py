@@ -50,12 +50,23 @@ def main():
         return "-" if v is None else (f"{v / k:.1f}" if k != 1 else str(v))
     lines = [f"# İstatistik ({snap['zaman']})", "",
              f"@{acc.get('username')} — takipçi: {acc.get('followers_count')}, gönderi: {acc.get('media_count')}", "",
-             "| Bölüm | İzlenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme | Jüri |",
-             "|---|---|---|---|---|---|---|---|---|"]
+             "Kat = izlenme / hesabın medyan izlenmesi (3x üstü gerçek sıçrama, 1,5x altı normal gün). "
+             "P+K/Erişim = (paylaşım + kaydetme) / erişim; keşfete çıkmanın en güçlü sinyali.", "",
+             "| Bölüm | İzlenme | Kat | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme | P+K/Erişim | Jüri |",
+             "|---|---|---|---|---|---|---|---|---|---|---|"]
+    izl = sorted(r["views"] for r in rows if r.get("views"))
+    medyan = (izl[len(izl) // 2] if len(izl) % 2 else (izl[len(izl) // 2 - 1] + izl[len(izl) // 2]) / 2) if izl else 0
+    for r in rows:
+        r["kat"] = round(r["views"] / medyan, 1) if medyan and r.get("views") else None
+        pk = (r.get("shares") or 0) + (r.get("saved") or 0)
+        r["pk_erisim"] = round(pk * 100 / r["reach"], 2) if r.get("reach") else None
+    json.dump(snap, open("istatistik/reels.json", "w"), ensure_ascii=False, indent=1)
     for r in sorted(rows, key=lambda r: -(r.get("views") or 0)):
-        lines.append(f"| [{r['bolum']}]({r['link']}) | {f(r.get('views'))} | {f(r.get('reach'))} | "
+        kat = "-" if r["kat"] is None else f"{r['kat']}x"
+        pk = "-" if r["pk_erisim"] is None else f"%{r['pk_erisim']}"
+        lines.append(f"| [{r['bolum']}]({r['link']}) | {f(r.get('views'))} | {kat} | {f(r.get('reach'))} | "
                      f"{f(r.get('ig_reels_avg_watch_time'), 1000)} | {f(r.get('likes'))} | {f(r.get('comments'))} | "
-                     f"{f(r.get('shares'))} | {f(r.get('saved'))} | {r.get('juri')} |")
+                     f"{f(r.get('shares'))} | {f(r.get('saved'))} | {pk} | {r.get('juri')} |")
     open("istatistik/ozet.md", "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
 

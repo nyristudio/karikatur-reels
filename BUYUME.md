@@ -23,7 +23,8 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
    hikâyeyi en güçlü bölüme kırp; kahkaha/alkış aralarını kes (giriş+gelişme+final korunur).
 10. **Kapak:** kanca yazısıyla aynı cümle, büyük yazı, şaşkın yüz; ortadaki 3:4 alanda.
 11. **Açıklama:** ilk satır kanca (125 karakteri geçmesin), sonra yorum sorusu
-    ("Senin de böyle bir anın var mı?"), sonra ses kaynağı ve 8–12 etiket.
+    ("Senin de böyle bir anın var mı?"), sonra ses kaynağı ve **3–5 konu etiketi** (Instagram 18.12.2025'ten beri en fazla 5 sayıyor; #keşfet/#reels/#viral gibi genel
+    etiket yok, `#cizgikesitai` her zaman dahil). Paketlerken `python3 araclar/aciklama_kontrol.py videolar/<bölüm>` → HAZIR ya da BAK olmalı.
 12. **Seri hissi:** tekrar eden karakterler ve başlık formatı ("Anlatılan çizildi #12") takipçi kazandırır.
 
 ## Ölçüler (Büyüme Şefi takip eder)

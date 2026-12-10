@@ -80,7 +80,10 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `kapak_ciz.py` (001 şablon) → `kapak.png` + `kapak.jpg` (`ffmpeg -i kapak.png -q:v 2 kapak.jpg`).
   Büyük, okunur başlık; önemli kısım ortadaki 3:4 alanda.
 - `aciklama.txt`: kanca cümlesi + 1 satır özet + yorum sorusu + **"🎙️ Ses: @<orijinal hesap>"** +
-  8–12 etiket.
+  3–5 konu etiketi (`#cizgikesitai` dahil; genel #keşfet/#reels yok, Instagram 5'ten fazlasını saymıyor).
+  Sonra `python3 araclar/aciklama_kontrol.py videolar/<bölüm>` çalıştır: akışta görünen ilk 125 karakteri gösterir,
+  sonuç HAZIR ya da BAK olmalı (DÜZELT ise düzelt). Yükleyici de son güvence olarak fazla etiketi, görünmez
+  karakterleri ve em dash'i Instagram'a göndermeden temizler.
 - `kaynak.md`: kaynak URL, sahibi, jüri karnesi tablosu, sahne listesi (001 formatı).
 - `hikaye.mp4`: videonun ilk ≤58 sn'si, üstte kırmızı "Tamamı profilde ▶" bandıyla
   (001'deki ffmpeg drawbox+drawtext komutu; font DejaVuSans-Bold). Yayıncı bunu hikâyeye atar.
