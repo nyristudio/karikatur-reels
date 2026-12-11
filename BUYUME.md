@@ -45,7 +45,7 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   - Asıl kaynak türü artık **sıradan insanların kendi başından geçeni anlattığı videolar** (sokak röportajında "başınıza gelen en komik olay", amca/teyze/taksici/esnaf anlatıları, kendi telefonuna anı anlatan normal insanlar).
   - **Onaylanan örnek: 012-kirmizi-oje** ("Tam bu iyi"). Konuşanlar (@hasancankaya) seyircilerinin anlattığı anılar bu türün en iyi kaynağı; sunucu yalnız soru soruyorsa uygundur. YouTube indirme engelli → TikTok kopyalarını kullan.
   - **(2026-12-05) 014 ve 015 reddedildi:** "Konusu sıkıcıydı, komik gelmedi; çizimlerde sorun yok." Sonuç: seçim ölçütü **komiklik**. Olayı ilk cümlede söyleyip tahmin edilir biten anılar elenir; hazırlık → beklenmedik patlama yapısı aranır (012, 009 gibi). Adaylar seyirci kahkaha yoğunluğuyla (`araclar/kahkaha_olc.py`) ön elemeden geçer.
-  - Profesyonel stand-up'çı, sahne komedyeni **yok**. Yayıncı kesiti ancak çok güçlüyse ve seyrek (009 gibi).
+  - ~~Profesyonel stand-up'çı, sahne komedyeni yok.~~ **(2026-12-10 güncel: CLAUDE.md'ye göre stand-up gösterilerinin hikâye/anı bölümleri artık asıl kaynak; Konuşanlar kesiti kullanılmaz.)** Yayıncı kesiti ancak çok güçlüyse ve seyrek (009 gibi).
 
 
 ## Referans: @cizgiseleniste (kullanıcının "hikâyeler bu tarzda olacak" dediği sayfa, 2026-12-05)
@@ -57,57 +57,62 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
 - **Görsel:** sıcak retro palet, kâğıt/eski baskı dokusu; ayrıntılı Türk mekânları (kilim, berjer, duvar saati, çay bardağı, tabela);
   **tam boy**, abartılı karakterler (kızaran yüz, buhar, yumruk); telefon konuşmasında bölünmüş ekran; şakayı taşıyan
   nesneler (ceza makbuzu, tutar yazılıyor). Altyazı ortada, kalın beyaz, kontürlü; fazladan "BAŞLIK" pop yazısı neredeyse yok.
-- **Kaynak arama önceliği:** 1) çağrı merkezi / operatör kavgası ses kayıtları, 2) trafik/çevirme diyalogları, 3) anlatıcı hesapları
+- **Kaynak arama önceliği:** 1) çağrı merkezi / operatör kavgası ses kayıtları, 2) ~~trafik/çevirme diyalogları~~ (2026-12-10'dan beri polis/memur tartışması YOK), 3) anlatıcı hesapları
   (@anlatanadam gibi aile hikâyeleri), 4) tartışma içeren yayıncı/sokak anları.
 
 ## Güncel dersler
-_(Büyüme Şefi, 2026-12-10 sabah — veri: 10 yayınlı Reels, @cizgikesitai **458 takipçi** (06.12'de 5). İzin hatası yok, insights tam geliyor.
-Örnek hâlâ küçük (n=10, 2 viral); kesin yasa değil, güçlü eğilim. **06.12'den beri yeni yayın yok, stokta yalnız 019 var.**)_
+_(Büyüme Şefi, 2026-12-11 sabah — veri: 14 yayınlı Reels, @cizgikesitai **490 takipçi** (10.12'de 458, +32). İzin hatası yok, insights tam.
+**Dikkat:** 019/021/022/023 10.12'de (Per 12:03/15:03/18:05/20:02) çıktı, <24 saatlik; erişimleri büyüyebilir ama tutma ve paylaşım oranı
+ilk saatlerde zaten belli olur. Örnek hâlâ küçük (n=14, 2 viral): güçlü eğilim, kesin yasa değil.)_
 
-| Bölüm | Tür | Süre | Ort. izleme | Tutma | Erişim | Paylaşım+Kayıt / erişim | Yorum | Kanca / açılış | Yayın (İst.) |
+| Bölüm | Tür / konu | Süre | Ort. izleme | Tutma | Erişim | P+K / erişim | Yorum | Kanca yazısı | Yayın (İst.) |
 |---|---|---|---|---|---|---|---|---|---|
-| 016-agaca-selam | halktan askerlik anısı (TikTok) | 54,7 sn | 32,6 sn | %60 | **395.260** | **%4,7** (17.076+1.380) | **51** | yarım kalan olay + sayı ("3,5 SAAT AĞACA SELAM"); merak kartı + zoom | Cmt 13:18 |
-| 020-ambulans-kahve | halktan anı (Konuşanlar seyircisi) | 54,5 sn | 33,9 sn | %62 | **40.271** | **%3,3** (1.047+286) | 3 | soru ("NASIL SEVGİLİ OLDU?") + ters köşe final | Cmt 16:51 |
-| 018-orijinal-egzoz | polis çevirmesi diyaloğu | 46,4 sn | 22,8 sn | %49 | 10.257 | %0,35 | 4 | alıntı ("HİÇBİR MOTORUN…") | Cmt 20:15 |
-| 012-kirmizi-oje | halktan anı (Konuşanlar) | 51,5 sn | 31,7 sn | %62 | 5.160 | %0,17 | 0 | yarım kalan olay | Cum 21:00 |
-| 013-bayram-sekeri | halktan anı (Konuşanlar) | 33,1 sn | 18,5 sn | %56 | 4.046 | %0,30 | 0 | soru | Cum 12:21 |
-| 017-aksam-aksam | polis çevirmesi diyaloğu | 36,7 sn | 22,4 sn | %61 | 3.081 | %0,23 | 0 | olay cümlesi | Cmt 15:02 |
-| 001-portakalci | stand-up (askerlik) | 113,7 sn | 48,8 sn | %43 | 2.042 | %1,2 | 0 | olay cümlesi | Per 16:16 |
-| 002-evtasima | stand-up | 64,7 sn | 20,5 sn | %32 | 1.939 | %0,8 | 0 | soğuk açılış + geri sarma | Per 17:35 |
-| 003-whatsapp-gruplari | stand-up | 35,7 sn | 24,3 sn | **%68** | 880 | %1,1 | 0 | soru kartı | Per 21:36 |
-| 009-sahte-baba | yayıncı kesiti | 37,4 sn | 20,7 sn | %55 | 860 | %0,5 | 0 | olay cümlesi | Cum 15:23 |
+| 016-agaca-selam | halktan askerlik anısı | 54,7 | 32,5 | %59 | **410.224** | **%4,7** | **53** | "3,5 SAAT AĞACA SELAM" (sonuç + sebep saklı) | Cmt 13:18 |
+| 020-ambulans-kahve | Konuşanlar, meslek/112 | 54,5 | 33,8 | %62 | **41.924** | **%3,3** | 3 | "NASIL SEVGİLİ OLDU?" | Cmt 16:51 |
+| 018-orijinal-egzoz | polis diyaloğu (artık yasak) | 46,4 | 22,8 | %49 | 10.415 | %0,35 | 4 | alıntı | Cmt 20:15 |
+| 022-dugunde-tanisma | Konuşanlar, aşk | 48,1 | 27,8 | %58 | 6.225 | %0,53 | 0 | "ADAMIN KENDİ DÜĞÜNÜ!" | Per 18:05 |
+| 023-cam-komandosu | Konuşanlar, aşk/aldatılma | 32,5 | 22,4 | **%69** | 5.665 | %0,14 | 0 | "Nereden öğrendi? / KONUŞANLAR'DAN!" | Per 20:02 |
+| 012-kirmizi-oje | Konuşanlar, aile | 51,5 | 31,7 | %62 | 5.194 | %0,17 | 0 | yarım olay | Cum 21:00 |
+| 013-bayram-sekeri | Konuşanlar, aile | 33,1 | 18,6 | %56 | 4.123 | %0,29 | 0 | soru | Cum 12:21 |
+| 017-aksam-aksam | polis diyaloğu (artık yasak) | 36,7 | 22,4 | %61 | 3.131 | %0,22 | 0 | olay cümlesi | Cmt 15:02 |
+| 001-portakalci | stand-up, askerlik | 113,7 | 49,0 | %43 | 2.067 | **%1,2** | 0 | olay cümlesi | Per 16:16 |
+| 002-evtasima | stand-up | 64,7 | 20,6 | **%32** | 1.968 | %0,76 | 0 | soğuk açılış | Per 17:35 |
+| 019-dovme | Konuşanlar, aşk (25 sn deneyi) | 25,7 | 14,5 | %56 | 1.476 | %0,41 | 0 | "3 aylık sevgilisinin tarihini / DÖVME" | Per 12:03 |
+| 021-umre-bileti | Konuşanlar, aşk | 50,4 | 20,6 | **%41** | 1.460 | **%0,07** | 0 | "AMA KIZ YARIN UMREDE!" | Per 15:03 |
+| 003-whatsapp-gruplari | stand-up | 35,7 | 24,3 | %68 | 911 | %1,1 | 0 | soru kartı | Per 21:36 |
+| 009-sahte-baba | yayıncı kesiti | 37,4 | 20,8 | %56 | 893 | %0,45 | 0 | olay cümlesi | Cum 15:23 |
 
-1. **Patlamayı tutma değil PAYLAŞIM getiriyor.** 012, 016, 017, 020 hepsi ~%60 tutuyor; ama erişimi 3 bin → 395 bin ayıran tek fark
-   paylaşım+kayıt oranı (%0,2–0,4 → %3,3–4,7). → %55+ tutma "giriş bileti"; Jüri'de **"Kitle" ölçütünü "Arkadaşına/gruba atılır mı?"**
-   diye puanla ve 8'in altındaki adayı seçme. Paylaşılan iki videonun ortak noktası: herkesin bildiği kurum/rol (komutan, 112, acil doktoru)
-   + **iki vuruşlu ters köşe** (ağaca selam → bir de takım sorgusu; kahve teklifi → meğer herkese diyormuş).
-2. **Askerlik anısı = hesabın kimliği.** 458 takipçinin neredeyse tamamı 016'dan geldi (395 bin erişim, 17 bin paylaşım). 001 (askerlik, stand-up)
-   da paylaşımda ikinciydi (%1,2). → Önümüzdeki 5 bölümün **en az 2'si halktan askerlik anısı** olsun; başlık serisi "Askerlik anıları #2, #3…"
-   (yeni gelen takipçi aynı şeyi bekliyor). Diğerleri: halktan iş yeri/aşk ters köşesi (020 türü) ve aile/bayram.
-3. **Halktan anı > polis diyaloğu > stand-up/yayıncı.** Halktan anılar (012/013/016/020) ort. ~111 bin erişim; polis çevirmesi (017/018) ort. 6,7 bin,
-   018 tutması %49; stand-up/yayıncı 0,9–2 bin. → Polis/çevirme diyaloğu en fazla 5 bölümde 1; yayıncı kesiti ve sahne stand-up'ı üretme.
-   Not: 019 ve 020 ikisi de Konuşanlar kaynaklı → **sıradaki bölüm Konuşanlar/@hasancankaya/@konusanlarklip'ten OLMASIN** (son 5 bölüm kuralı).
-4. **Süre: 45–55 sn tatlı nokta.** İki viral video da 54–55 sn, tutma %60–62; 36 sn'likler de ~%60 ama hikâye bitmeden kesildiğinde paylaşılmıyor.
-   114 sn %43, 65 sn %32. → Hedef **40–55 sn**; finali ve ikinci vuruşu asla kırpma, kahkaha/boşlukları kırp. 019 (25 sn) yayınlanınca kısa deneyini ölç.
-5. **Kanca: somut sayı/abartılı sonuç + yarım bırak.** En iyi kanca "Askerde adını söyledi… / 3,5 SAAT AĞACA SELAM!" (sonucu söyler, sebebi saklar);
-   ikinci "NASIL SEVGİLİ OLDU?" (soru). Alıntı kancası (018 "Hiçbir motorun…") en düşük tutan yeni bölüm (%49). → Kanca yazısında
-   rakam/süre/absürt sonuç + "…" kullan; alıntıyla açma.
-6. **Yorum getiren soru: kişisel ve tek kelimelik cevaplı.** 016 "Komutan 'Hangi takımdasın?' diye sorsa ne derdin? 👇" → 51 yorum;
-   "Sizce kim haklı?" (018) 4, "Ciddiye alır mıydın?" (020) 3. → Açıklamadaki ve son karedeki soru izleyiciyi **kendi cevabını/kendi anısını**
-   yazmaya çağırsın (takım, memleket, "sen ne derdin", "senin komutanın ne dedi?").
-7. **Yayın saati: hafta sonu öğleden sonra en iyi, ama içerik baskın.** İki viral Cmt 13:18 ve 16:51; aynı gün 15:02 ve 20:15 sıradan kaldı.
-   → En güçlü (askerlik/ters köşe) bölümü **12:00 veya 15:00** yuvasına koy; 20:00'yi ikinci sıradakine ver. Ayrıca **ara verme**: 4 gündür
-   yayın yok, 458 yeni takipçi bekliyor → stok 4'e çıkana kadar her çalışma 1 bölüm üretsin. Kullanıcıya öneri: 016'yı profilde sabitle.
+1. **Patlatan şey PAYLAŞIM; tutma yalnız giriş bileti.** 023 en yüksek yeni tutmayı aldı (%69) ama P+K %0,14 → 5,7 bin erişimde kaldı.
+   016/020 (%4,7 / %3,3) dışında hiçbir bölüm %1,2'yi geçmedi. → Jüri'de **"Kitle" = "Bir arkadaşına/aile grubuna atılır mı?"**; 8'in altını seçme.
+   Paylaşılanların ortak formülü: **herkesin tanıdığı kurum/rol (komutan, 112, doktor) + iki vuruşlu ters köşe.**
+2. **Aşk/sevgili teması doydu.** Son 4 yayın (019, 021, 022, 023) hepsi Konuşanlar + aşk/ilişki: ort. P+K %0,29, **0 yorum**, 020'nin başarısı
+   tekrarlanamadı. Konuşanlar kaynağı zaten kapatıldı (CLAUDE.md, 10.12). → Yeni bölümlerde aşk/ilişki **5 bölümde en fazla 1**;
+   öncelik **askerlik, meslek/iş yeri, aile-akraba, yolculuk/otobüs** gibi ortak deneyimler.
+3. **Askerlik = hesabın kimliği; stand-up askerlik anısı artık kaynak.** 490 takipçinin çoğu 016'dan; 001 (stand-up askerlik) da paylaşımda 3. (%1,2).
+   → Yeni üretimin **yarısı askerlik/kışla anısı** olsun (halktan TikTok + TuzBiber gibi stand-up gösterilerinin hikâye bölümleri).
+   Başlık serisi: "Askerlik anıları #2, #3…". Stand-up'ta 001/002 hatası tekrarlanmasın: **60 sn'yi geçeni kırp**, soğuk açılış yok.
+4. **Süre 40–55 sn; kısa deney başarısız.** 019 (25 sn) tutma %56'da kaldı ve paylaşılmadı; 32–37 sn'likler %60–69 tutuyor ama hiçbiri
+   %0,5 P+K'yı geçmedi. İki viral 54–55 sn. 65+ sn'likler %32–43. → Hedef **45–55 sn**; ikinci vuruşa kadar kesme, yalnız kahkaha/boşluk kırp.
+5. **Kanca ve açıklama finali ELE VERMESİN.** 021'in kancası ("AMA KIZ YARIN UMREDE") ve açıklama ilk satırı tüm hikâyeyi söylüyor
+   ("…Ukrayna biletini yırtıp o da Umre'ye gitti") → **en kötü tutma (%41) ve en düşük paylaşım (%0,07)**. 023 açıklaması da sonu veriyor.
+   016 ise sonucu söyleyip **sebebi** sakladı. → Kanca yazısı: rakam/süre/absürt sonuç + "…"; açıklamanın ilk 125 karakterinde ikinci vuruş YASAK,
+   özet satırı yalnızca kurulumu anlatsın. Alıntıyla açma (018, %49).
+6. **Yorum sorusu kişisel ve tek kelimelik olsun.** 016 "Komutan 'Hangi takımdasın?' diye sorsa ne derdin? 👇" → 53 yorum; diğer 13 bölüm toplam 10.
+   → Soru izleyicinin **kendi cevabını/anısını** istesin ("Senin komutanın ne derdi?", "Memleketin neresi?", "Sen olsan ne yapardın?"),
+   "Sizce kim haklı?" türü değil.
+7. **Yayın sırası içerikten daha az önemli, ama stok dengesi kritik.** Per 12:03 (019) ve 15:03 (021) en düşük, 18:05/20:02 daha iyi; viral ikili Cmt
+   öğleden sonra. Stok **39/40** ve **34'ü Konuşanlar** → önümüzdeki ~9 gün aşk ağırlıklı Konuşanlar yayınlanacak. → Kalan üretim hakkı
+   askerlik/stand-up'a gitsin; kullanıcıya öneri: Konuşanlar dışı stoktakileri (035-gece-baskini, 040-ehliyet-sinavi, 043-askerdeki-sevgili,
+   061–063) Cmt-Paz 15:00/18:00 yuvalarına öne alıp araya serpiştir; 016'yı profilde sabitle.
 
-**Bu hafta ölçülecek deneyler:** (a) "Askerlik anıları #2" serisi 016'nın kitlesini geri getiriyor mu (paylaşım > %2?); (b) kişisel tek-kelime soru yorumu
-10+'a çıkarıyor mu; (c) 019'un 25 sn'si tutmayı %70'e çıkarıyor mu ve paylaşımı düşürüyor mu.
+**Deney sonuçları (10.12 planı):** (c) 25 sn'lik 019 tutmayı %70'e çıkarmadı (%56) → kısa format bırakıldı. (a) "Askerlik #2" henüz yayınlanmadı (043 stokta),
+(b) kişisel soru deneyi yeni 4 bölümde uygulanmadı (0 yorum). **Bu hafta:** 043 ile (a), yeni her bölümde (b), ve "açıklama sonu vermesin" kuralıyla 021 tipi düşüşü ölç.
 
 ### Bugünün av listesi (Trend Avcısı)
-_Stok yalnız 1 (019) → bugün mutlaka üret. Öncelik sırası:_
-- **Halktan askerlik anısı (1. öncelik):** TikTok "askerlik anısı komutan", "acemi birlikte başıma gelen", "nöbette başıma gelen olay",
-  "dedem askerlik anısı anlatıyor", "askerde komutana yakalandım". @sabriulu gibi derleme hesaplarının son paylaşımlarına bak (016 kaynağı; ama aynı video olmasın).
-- **Futbol + otorite ters köşesi:** "derbi günü başıma gelen", "taraftar anısı komik", "hangi takımlısın diye sordu" — 016'daki takım vuruşunu tekrar yakalar.
-- **İş yerinde ters köşe (020 türü, Konuşanlar DIŞI):** "hemşire anısı komik", "acilde başıma gelen", "garsonluk anısı", "kuryeyken başıma gelen",
-  "öğretmenlik anısı" (çocuk görünmeyen/konuşmayan).
-- **Sokak röportajı "başına gelen en komik olay":** "sokak röportajı en komik anın", "bana anlat sokak röportajı" — hasancankaya dışı hesaplar.
-- **Çağrı merkezi / aile telefon kaydı:** "müşteri hizmetleri kavga ses kaydı", "babamı aradım tepkisi" — bölünmüş ekran; polis/çevirme yerine tercih et.
+_Stok 39/40 → bugün en fazla 1 bölüm. Konuşanlar ve polis/memur diyaloğu YOK. Aşk konusu değil, ortak deneyim ara:_
+- **Stand-up askerlik anısı (1. öncelik):** TikTok @tuzbiberstandup "🎤" klipleri → "askerlik", "acemi", "komutan", "nöbet" geçenler (061–063 dışı yeni bölüm;
+  aynı komedyenden art arda olmasın, İsa Çulun 2 kez kullanıldı).
+- **Halktan askerlik anısı:** "askerlik anısı komutan", "acemi birlikte başıma gelen", "nöbette başıma gelen olay", "dedem askerlik anısı" (016 kaynağı @sabriulu türü derlemeler; aynı video olmasın).
+- **Meslek/iş yeri ters köşesi (020 formülü, Konuşanlar dışı):** "hemşire anısı komik", "garsonluk anısı", "kuryeyken başıma gelen", "taksici anısı".
+- **Aile telefon kaydı / çağrı merkezi:** "babamı aradım tepkisi", "annemi şakayla aradım", "müşteri hizmetleri komik ses kaydı" (bölünmüş ekran; çocuk sesi yok).
+- **Sokak röportajı "başına gelen en komik olay":** @semihvarol dışı hesaplar; "sokak röportajı en komik anın", "başına gelen en saçma olay".
