@@ -36,7 +36,15 @@ if done >= due or now.hour >= 22:
     raise SystemExit(0)
 if last and now - last < timedelta(minutes=90):
     print("Son yayından 90 dk geçmedi, bekleniyor"); raise SystemExit(0)
-for d in sorted(glob.glob("videolar/*/")):
+# Büyüme Şefi'nin sırası (stok_sira.txt) önce, sonra kalanlar klasör sırasıyla
+sira = []
+if os.path.exists("stok_sira.txt"):
+    for l in open("stok_sira.txt", encoding="utf-8"):
+        l = l.strip()
+        if l and not l.startswith("#") and os.path.isdir(f"videolar/{l}"):
+            sira.append(f"videolar/{l}/")
+sira += [d for d in sorted(glob.glob("videolar/*/")) if d not in sira]
+for d in sira:
     if os.path.exists(d + "STOK_ONAYLI") and not os.path.exists(d + "KULLANICI_ONAYI") \
             and not os.path.exists(d + "REDDEDILDI") and not os.path.exists(d + "yayin.json"):
         open(d + "KULLANICI_ONAYI", "w").write(f"Kullanıcı onayı: stoktan otomatik ({now:%Y-%m-%d %H:%M})\n")

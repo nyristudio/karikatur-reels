@@ -102,8 +102,9 @@ ilk saatlerde zaten belli olur. Örnek hâlâ küçük (n=14, 2 viral): güçlü
    "Sizce kim haklı?" türü değil.
 7. **Yayın sırası içerikten daha az önemli, ama stok dengesi kritik.** Per 12:03 (019) ve 15:03 (021) en düşük, 18:05/20:02 daha iyi; viral ikili Cmt
    öğleden sonra. Stok **39/40** ve **34'ü Konuşanlar** → önümüzdeki ~9 gün aşk ağırlıklı Konuşanlar yayınlanacak. → Kalan üretim hakkı
-   askerlik/stand-up'a gitsin; kullanıcıya öneri: Konuşanlar dışı stoktakileri (035-gece-baskini, 040-ehliyet-sinavi, 043-askerdeki-sevgili,
-   061–063) Cmt-Paz 15:00/18:00 yuvalarına öne alıp araya serpiştir; 016'yı profilde sabitle.
+   askerlik/stand-up'a gitsin. **Yayın sırası artık `stok_sira.txt`'de** (kullanıcı onayı 11.12): `stok_sec.py` önce bu listeyi izler.
+   Meslek/askerlik/aile önde, aşk bölümleri 4'te 1'e seyreltildi, en güçlüler (024 askerlik, 062, 043) Cmt-Paz 15:00/18:00'de.
+   Yeni üretilen güçlü bölümü (askerlik/stand-up) Büyüme Şefi listenin önlerine ekler; listede olmayan bölüm en sona düşer.
 
 **Deney sonuçları (10.12 planı):** (c) 25 sn'lik 019 tutmayı %70'e çıkarmadı (%56) → kısa format bırakıldı. (a) "Askerlik #2" henüz yayınlanmadı (043 stokta),
 (b) kişisel soru deneyi yeni 4 bölümde uygulanmadı (0 yorum). **Bu hafta:** 043 ile (a), yeni her bölümde (b), ve "açıklama sonu vermesin" kuralıyla 021 tipi düşüşü ölç.

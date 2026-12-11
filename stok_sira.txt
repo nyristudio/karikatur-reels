@@ -1,0 +1,46 @@
+# Stok yayın sırası (Büyüme Şefi, 2026-12-11; kullanıcı onayı: "daha fazla nasıl izlenecekse öyle al").
+# araclar/stok_sec.py önce bu listedeki ilk uygun bölümü yayınlar; listede olmayanlar sonra klasör sırasıyla gelir.
+# Mantık: meslek/askerlik/aile önde, aşk/ilişki bölümleri 4'te 1'e seyreltildi, en güçlüler Cmt-Paz 15:00/18:00'e.
+# Cuma 11.12
+047-cagri-merkezi
+063-kaybolma-dersi
+052-kertenkele
+044-kopege-hirladi
+# Cumartesi 12.12
+050-kampus-ayisi
+024-karinca-cezasi
+062-otobus-dayi
+061-evlilik-teklifi
+# Pazar 13.12
+025-gerizekali-davasi
+043-askerdeki-sevgili
+051-yeniden-evlilik
+040-ehliyet-sinavi
+# Sonrası
+032-tirda-unuttuk
+046-osuruk-alarm
+057-falci-tahmin
+039-cimri-eniste
+026-benzinlik-gelin
+055-unluyle-foto
+035-sirnak-araba
+042-spor-salonu
+036-sicak-su
+060-otobuste-bayildi
+059-isim-kodla
+054-kaza-ask
+056-miami-oglan
+053-inek-esek
+041-figuran
+058-silmisimdir
+028-veysi-telefon
+037-kiskanc-es
+034-kiralik-yali
+027-on-koltuk-ayrilik
+038-baldiz-kibris
+033-cakmak-merve
+029-dugun-yalani
+030-kirmizi-araba
+031-adim-askim
+035-gece-baskini
+048-oksijen-mesaj
