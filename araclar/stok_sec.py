@@ -1,12 +1,12 @@
 """Stoktan sıradaki bölümü seç (zamanlı çalışma).
-Yayın saatleri (İstanbul): 12, 15, 18, 20. GitHub'ın zamanlayıcısı gecikip atlayabildiği için
+Yayın saatleri (İstanbul): 12, 18, 20 (kullanıcı isteği 2026-12-13: günde 3). GitHub'ın zamanlayıcısı gecikip atlayabildiği için
 her 20 dakikada bir çalışılır; bugünkü stok yayını sayısı, saati gelmiş yuvalardan azsa
 ve son stok yayınından en az 90 dk geçtiyse en eski STOK_ONAYLI bölüme KULLANICI_ONAYI yazılır."""
 import glob, os, re
 from datetime import datetime, timedelta, timezone
 
 IST = timezone(timedelta(hours=3))
-SLOTS = [12, 15, 18, 20]
+SLOTS = [12, 18, 20]
 now = datetime.now(IST)
 today = now.strftime("%Y-%m-%d")
 due = sum(1 for h in SLOTS if now.hour >= h)

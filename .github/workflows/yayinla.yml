@@ -6,7 +6,7 @@ on:
     paths: ["videolar/**"]
   workflow_dispatch:
   schedule:
-    # Stoktan yayın: İstanbul 12:00, 15:00, 18:00, 20:00. GitHub zamanlayıcısı atlayabildiği için
+    # Stoktan yayın: İstanbul 12:00, 18:00, 20:00 (günde 3). GitHub zamanlayıcısı atlayabildiği için
     # 09–19 UTC arası 20 dakikada bir kontrol; kaçan yuva telafi edilir (araclar/stok_sec.py).
     - cron: "3 9 * * *"
     - cron: "33 9 * * *"
