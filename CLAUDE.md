@@ -91,7 +91,8 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `src.mp4`'ü depoya **koyma**.
 
 ## 5. Onay ve Yayıncı
-- **Stok kontrolü (her çalışmanın İLK işi):** yayınlanmamış `STOK_ONAYLI` bölüm sayısı ≥ 40 ise (kullanıcı isteği 2026-12-10: stokta 40 bekleyen video olsun) yeni bölüm
+- **YENİ ÜRETİM DURDURULDU (kullanıcı isteği 2026-12-12: "Bundan sonra yeni video üretme stoktan harca").** Hiçbir çalışma yeni bölüm üretmez; yalnız stoktaki onaylı bölümler yayınlanır ve YouTube metinleri gönderilir. Kullanıcı ana sohbette açıkça yeniden üretim isteyene kadar geçerli.
+- **Stok kontrolü (eski kural, şu an devre dışı):** yayınlanmamış `STOK_ONAYLI` bölüm sayısı ≥ 40 ise (kullanıcı isteği 2026-12-10: stokta 40 bekleyen video olsun) yeni bölüm
   üretme; kısa bir not yazıp bitir (kullanım limitini koru). Değilse 1 bölüm üret, kullanıcıya gönder,
   "Stoğa ekleyeyim mi?" diye sor; "evet" → `STOK_ONAYLI` ekle + push (bu push yayın YAPMAZ).
 - **Eski zamanlama (yalnız stok boşsa ve kullanıcı anında yayın isterse):** Yayın saatleri (İstanbul): 12:00, 15:00, 18:00, 20:00 (günde 4 bölüm).
