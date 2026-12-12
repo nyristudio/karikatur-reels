@@ -1,46 +1,61 @@
-# Stok yayın sırası (Büyüme Şefi, 2026-12-11; kullanıcı onayı: "daha fazla nasıl izlenecekse öyle al").
+# Stok yayın sırası (Büyüme Şefi, 2026-12-12; kullanıcı onayı 11.12: "daha fazla nasıl izlenecekse öyle al").
 # araclar/stok_sec.py önce bu listedeki ilk uygun bölümü yayınlar; listede olmayanlar sonra klasör sırasıyla gelir.
-# Mantık: meslek/askerlik/aile önde, aşk/ilişki bölümleri 4'te 1'e seyreltildi, en güçlüler Cmt-Paz 15:00/18:00'e.
-# Cuma 11.12
-047-cagri-merkezi
-063-kaybolma-dersi
-052-kertenkele
-044-kopege-hirladi
+# Veri (12.12): paylaşım patlamalarının üçü de meslek/kurum grubu (016 askerlik, 020 112, 047 çağrı merkezi; 047 Cuma 12:03'te bile %3,3).
+# Mantık: meslek/askerlik/kurum bölümleri önde; aşk/ilişki ve grupsuz anekdotlar 4'te 1'e seyreltilip sona;
+# TuzBiber stand-up ile Konuşanlar dönüşümlü; aynı konu (otobüs, aile, evlilik) art arda değil; en güçlüler Cmt-Paz 15:00/18:00.
 # Cumartesi 12.12
-050-kampus-ayisi
-024-karinca-cezasi
-062-otobus-dayi
-061-evlilik-teklifi
-# Pazar 13.12
-025-gerizekali-davasi
-043-askerdeki-sevgili
-051-yeniden-evlilik
-040-ehliyet-sinavi
-# Sonrası
-032-tirda-unuttuk
-046-osuruk-alarm
-057-falci-tahmin
-039-cimri-eniste
-026-benzinlik-gelin
-055-unluyle-foto
-035-sirnak-araba
-042-spor-salonu
-036-sicak-su
-060-otobuste-bayildi
-059-isim-kodla
-054-kaza-ask
-056-miami-oglan
-053-inek-esek
-041-figuran
-058-silmisimdir
-028-veysi-telefon
-037-kiskanc-es
-034-kiralik-yali
-027-on-koltuk-ayrilik
-038-baldiz-kibris
-033-cakmak-merve
-029-dugun-yalani
-030-kirmizi-araba
+# 12:00 kurye/telefon siparişi (kısa, 33 sn) — günü sağlam açar
 031-adim-askim
+# 15:00 askerlik #2 (jüri 54) — 016'nın penceresi, haftanın en güçlü yuvası
+024-karinca-cezasi
+# 18:00 stand-up, öğretmen anısı (meslek grubu)
+064-isik-hizi
+# 20:00 üniversite yurdu / öğrenciler (jüri 53)
+050-kampus-ayisi
+# Pazar 13.12
+# 12:00 ehliyet/şoför (farklı kaynak hesabı)
+040-ehliyet-sinavi
+# 15:00 askerlik #3 (35 sn, askerlik + ters köşe)
+043-askerdeki-sevgili
+# 18:00 stand-up, devlet hastanesi (herkesin kurumu, 020 formülü)
+067-devlet-hastanesi
+# 20:00 otelci/esnaf
+036-sicak-su
+# Pazartesi 14.12
+060-otobuste-bayildi
+061-evlilik-teklifi
+057-falci-tahmin
+025-gerizekali-davasi
+# Salı 15.12
+041-figuran
+066-iki-kere-olmek
+039-cimri-eniste
+059-isim-kodla
+# Çarşamba 16.12
+062-otobus-dayi
+051-yeniden-evlilik
+053-inek-esek
+032-tirda-unuttuk
+# Perşembe 17.12
+065-cift-gormek
+035-sirnak-araba
+046-osuruk-alarm
+055-unluyle-foto
+# Cuma 18.12
+056-miami-oglan
+042-spor-salonu
+034-kiralik-yali
+030-kirmizi-araba
+# Cumartesi 19.12
+033-cakmak-merve
+054-kaza-ask
+026-benzinlik-gelin
+038-baldiz-kibris
+# Sonrası (aşk/ilişki ağırlıklı; veride en zayıf tema)
+028-veysi-telefon
+029-dugun-yalani
+058-silmisimdir
+027-on-koltuk-ayrilik
+037-kiskanc-es
 035-gece-baskini
 048-oksijen-mesaj
