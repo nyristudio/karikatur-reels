@@ -23,6 +23,10 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   - **Onay yalnız ana sohbette, bölüm adıyla açıkça verilir.** Zamanlanmış görev sohbetlerinden ya da toplu "hepsi" cevaplarından gelen onaylar şüpheliyse bölüm adlarını tek tek sorarak teyit et (kullanıcı 2026-12-06'da 016, 018, 019'u onaylamadığını söyledi).
   - **"Paylaş", "evet", "olur" vb. = stoğa ekle** (`STOK_ONAYLI`); bölüm sırasını bekler, anında yayınlanmaz (kullanıcı isteği, 2026-12-05).
 
+## Yayın bekçisi (kullanıcı isteği 2026-12-13: "limit dolsa bile videolar atılmaya devam etsin")
+- `.github/workflows/bekci.yml` Claude'dan bağımsız çalışır: İstanbul 12:00–21:59 arasında 20 dakikada bir `yayinla.yml`'i
+  tetikler, ~5,5 saatte bir kendini yeniden başlatır. Claude görevleri çalışmasa da stoktan yayın sürer. Bu dosyayı silme/kapatma.
+
 ## YouTube Shorts (kullanıcı isteği, 2026-12-05)
 - Videolar YouTube'a **kullanıcı tarafından elle** yüklenir (API yüklemeleri denetimsiz projede gizliye kilitlenir).
 - Instagram'a çıkan her bölüm için `python3 araclar/youtube_metni.py videolar/<bölüm>` → `youtube.txt`; sonra
