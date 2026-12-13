@@ -1,0 +1,72 @@
+name: Yayın bekçisi
+
+# Claude'dan ve GitHub'ın geciken zamanlayıcısından bağımsız yayın (kullanıcı isteği 2026-12-13:
+# "limit dolsa bile videolar atılmaya devam etsin").
+# Bekçi ~5,5 saat çalışır; İstanbul 12:00–21:59 arasında her 20 dakikada bir yayinla.yml'i tetikler
+# (araclar/stok_sec.py aynı yuvayı iki kez yayınlamaz), süresi dolunca kendini yeniden başlatır.
+# GITHUB_TOKEN ile yapılan workflow_dispatch yeni çalışma başlatabilir (GitHub'ın tanımlı istisnası).
+# Zincir koparsa aşağıdaki zamanlayıcılar (gecikse bile) bekçiyi yeniden başlatır.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 4 * * *"
+    - cron: "41 8 * * *"
+    - cron: "11 13 * * *"
+    - cron: "41 21 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: yayin-bekcisi
+  cancel-in-progress: false
+
+jobs:
+  bekci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Tek bekçi kuralı
+        id: tek
+        run: |
+          # Benden daha yeni bir bekçi sırada ya da çalışıyorsa zinciri o sürdürür; ben çıkarım.
+          n=$(gh api "repos/$REPO/actions/workflows/bekci.yml/runs?per_page=30" \
+              --jq "[.workflow_runs[] | select(.id > ${GITHUB_RUN_ID} and (.status==\"queued\" or .status==\"pending\" or .status==\"waiting\" or .status==\"requested\" or .status==\"in_progress\"))] | length")
+          echo "Daha yeni bekçi: $n"
+          if [ "$n" != "0" ]; then echo "devam=hayir" >> "$GITHUB_OUTPUT"; else echo "devam=evet" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Nöbet
+        if: steps.tek.outputs.devam == 'evet'
+        run: |
+          tetikle() {
+            for i in 1 2 3; do
+              gh workflow run yayinla.yml --repo "$REPO" --ref main && { echo "$(TZ=Europe/Istanbul date '+%F %H:%M') yayın tetiklendi"; return; }
+              sleep 20
+            done
+            echo "UYARI: yayın tetiklenemedi"
+          }
+          bas=$(date +%s)
+          sure=$((5*3600 + 30*60))
+          tetikle   # başlangıçta bir kez (kaçan yuva varsa telafi eder)
+          while [ $(( $(date +%s) - bas )) -lt $sure ]; do
+            sleep 60
+            h=$((10#$(TZ=Europe/Istanbul date +%H))); m=$((10#$(TZ=Europe/Istanbul date +%M)))
+            if [ $h -ge 12 ] && [ $h -le 21 ] && { [ $m -eq 1 ] || [ $m -eq 21 ] || [ $m -eq 41 ]; }; then
+              tetikle
+              sleep 60
+            fi
+          done
+
+      - name: Yerime yeni bekçi başlat
+        if: always() && steps.tek.outputs.devam == 'evet'
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run bekci.yml --repo "$REPO" --ref main && { echo "Yeni bekçi başlatıldı"; exit 0; }
+            sleep 30
+          done
+          echo "UYARI: yeni bekçi başlatılamadı; zamanlayıcı yeniden başlatacak"
