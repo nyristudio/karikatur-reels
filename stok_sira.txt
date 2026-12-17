@@ -1,62 +1,54 @@
-# Stok yayın sırası (Büyüme Şefi, 2026-12-13; kullanıcı onayı 11.12: "daha fazla nasıl izlenecekse öyle al").
+# Stok yayın sırası (Büyüme Şefi, 2026-12-17; kullanıcı onayı 11.12: "daha fazla nasıl izlenecekse öyle al").
 # araclar/stok_sec.py önce bu listedeki ilk uygun bölümü yayınlar; listede olmayanlar sonra klasör sırasıyla gelir.
-# Yuvalar: 12:00 / 18:00 / 20:00 (günde 3). Veri (13.12, n=22): 18:00 yuvası en iyi (064 P+K %1,43, tutma %59);
-# 20:00 en zayıf (050 %27, 044 %34 tutma) → 20:00'e grubu net, kısa ve sağlam bölümler.
-# Mantık: askerlik + meslek/kurum (kiracı, hastane, hostes, taksi, otelci) önde; Konuşanlar kesitleri seyreltilip
-# TuzBiber/diğer kaynaklarla dönüşümlü; aşk/ilişki sona; aynı konu (ulaşım, aile, evlilik) art arda değil.
-# Pazar 13.12
-# 12:00 askerlik #3, yeni kaynak (@asker.kolisi), 41 sn — Pazar öğle, hesabın kimliği
-070-gizli-telefon
-# 18:00 kiracı/ev sahibi: Türkiye'nin en büyük "bu tam biz" grubu (stand-up, @standupfalan)
-071-kira-zammi
-# 20:00 devlet hastanesi (TuzBiber, 020 formülü: herkesin kurumu)
-067-devlet-hastanesi
-# Pazartesi 14.12
-# 12:00 otelci/esnaf (kısa, 37 sn)
-036-sicak-su
-# 18:00 hostes/kabin ekibi (TuzBiber, meslek)
-069-turbulans-anonsu
-# 20:00 askerlik #4 (35 sn, ters köşe)
-043-askerdeki-sevgili
-# Salı 15.12
-040-ehliyet-sinavi
-059-isim-kodla
-068-taksi-degisim
-# Çarşamba 16.12
-060-otobuste-bayildi
-065-cift-gormek
-035-sirnak-araba
+# Yuvalar: 12:00 / 18:00 / 20:00 (günde 3). Veri (17.12, n=34): yuvalar arasında belirgin fark yok → güçlüler dengeli dağıtıldı.
+# Mantık: tek olay + somut tuhaf sonuç (tutma) önde; araç/yol (035 %68, 040 %58) ve aşk/düğün (ort. %58) yukarı alındı;
+# "?!" soru kancalı ve uzun bölümler geride; en güçlü altı hafta sonunda. Stokun çoğu Konuşanlar olduğundan
+# kaynak art arda gelmek zorunda: konu dönüşümlü, farklı kaynaklı 4 bölüm (066, 062, 061, 035-gece) araya serpildi.
 # Perşembe 17.12
+# 12:00 köy/akraba olayı, 26 sn
+053-inek-esek
+# 18:00 doktor + tanışma (020'ye en yakın stok bölümü), 33 sn
+054-kaza-ask
+# 20:00 araç, 46 sn
+030-kirmizi-araba
+# Cuma 18.12
+# 12:00 stand-up, köy/aile
+066-iki-kere-olmek
+# 18:00 telefon + eş, 35 sn
+029-dugun-yalani
+# 20:00 spor salonu, 47 sn
+042-spor-salonu
+# Cumartesi 19.12 (hafta sonu: en güçlüler)
+# 12:00 araç + baba-oğul davası, 43 sn
+025-gerizekali-davasi
+# 18:00 düğün aksiliği (022 teması), 72 sn
+026-benzinlik-gelin
+# 20:00 tır + unutulan kardeş, 46 sn
+032-tirda-unuttuk
+# Pazar 20.12
+# 12:00 nişan/akraba, 55 sn
+039-cimri-eniste
+# 18:00 stand-up, otobüs (jüri 53)
+062-otobus-dayi
+# 20:00 araç koltuğu yüzünden ayrılık, 39 sn
+027-on-koltuk-ayrilik
+# Pazartesi 21.12
+041-figuran
+051-yeniden-evlilik
+056-miami-oglan
+# Salı 22.12
+038-baldiz-kibris
+033-cakmak-merve
+037-kiskanc-es
+# Çarşamba 23.12
+034-kiralik-yali
 061-evlilik-teklifi
 057-falci-tahmin
-062-otobus-dayi
-# Cuma 18.12
-025-gerizekali-davasi
-066-iki-kere-olmek
-032-tirda-unuttuk
-# Cumartesi 19.12 (hafta sonu: kalan en güçlü grup/meslek bölümleri)
-041-figuran
-039-cimri-eniste
-053-inek-esek
-# Pazar 20.12
-055-unluyle-foto
-051-yeniden-evlilik
-034-kiralik-yali
-# Pazartesi 21.12
-056-miami-oglan
-042-spor-salonu
-038-baldiz-kibris
-# Salı 22.12
-030-kirmizi-araba
-046-osuruk-alarm
-033-cakmak-merve
-# Sonrası (aşk/ilişki ağırlıklı; veride en zayıf tema)
-054-kaza-ask
-026-benzinlik-gelin
+# Perşembe 24.12
 028-veysi-telefon
-029-dugun-yalani
-058-silmisimdir
-027-on-koltuk-ayrilik
-037-kiskanc-es
+055-unluyle-foto
 035-gece-baskini
+# Cuma 25.12 (stok burada biter)
+046-osuruk-alarm
 048-oksijen-mesaj
+058-silmisimdir

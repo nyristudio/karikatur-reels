@@ -6,8 +6,8 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
 ## Sabit kurallar (izleyiciyi tutma)
 1. **İlk 1,5 saniye = kanca.** Video **merak kartı + hikâyenin ilk sorusu/cümlesiyle** doğrudan açılır
    (012/013/016 düzeni). Soğuk açılış + "geri sarma" kullanılmaz: veriyle en kötü tutan açılış (002, %24).
-2. **Ekranda kanca yazısı:** İlk 3 saniye boyunca üstte büyük, 2 satırı geçmeyen bir soru/merak
-   cümlesi: örn. "Kontür için gece 3'te yabancıyı aradı 😳", "Bu adam askerde ne yaptı?".
+2. **Ekranda kanca yazısı:** İlk 3 saniye boyunca üstte büyük, 2 satırı geçmeyen bir merak
+   cümlesi: örn. "Kontür için gece 3'te yabancıyı aradı 😳". Düz olay cümlesi tercih edilir (veri 17.12: %53 tutma, soru kancası %46).
    Cevabı vermez, merak bırakır.
 3. **İlk 3 saniyede hareket:** Durağan sahneyle açma; zoom, karakter girişi ya da sallanma olsun.
 4. **Ölü hava yok:** Konuşmadaki >0,7 sn'lik sessizlikleri ve "ıı/eee" boşluklarını kes
@@ -62,62 +62,55 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   (@anlatanadam gibi aile hikâyeleri), 4) tartışma içeren yayıncı/sokak anları.
 
 ## Güncel dersler
-_(Büyüme Şefi, 2026-12-13 sabah — veri: 22 yayınlı Reels, @cizgikesitai **520 takipçi** (12.12'de 511, +9). İzin hatası yok, insights tam.
-Yeni üretim durdu (12.12), bu dersler şimdilik **stok sırasını** yönlendirir; üretim açılınca Trend Avcısı/Jüri de uygular.
-Dünkü 4 bölüm <24 saatlik: erişim büyüyebilir, tutma ve P+K oranı ilk saatlerde belli olur. n=22, 3 paylaşım patlaması: eğilim, kesin yasa değil.)_
+_(Büyüme Şefi, 2026-12-17 sabah — veri: 34 yayınlı Reels, @cizgikesitai **566 takipçi** (13.12'de 520, +46). İzin hatası yok, insights tam.
+Yeni üretim durdu (12.12): dersler şimdilik **stok sırasını** yönlendirir; üretim açılınca Trend Avcısı/Jüri de uygular.
+Gruplar küçük (3–15 bölüm) ve konu/kanca/kaynak birbirine karışıyor: hepsi **eğilim, kesin yasa değil**. 16.12 bölümleri <24 saatlik.)_
 
-| Bölüm | Tür / konu | Süre | Ort. izleme | Tutma | Erişim | P+K / erişim | Yorum | Kanca yazısı | Yayın (İst.) |
-|---|---|---|---|---|---|---|---|---|---|
-| 016-agaca-selam | halktan askerlik anısı | 54,7 | 32,5 | %59 | **414.181** | **%4,7** | **54** | "…3,5 SAAT AĞACA SELAM" (ASKERDE) | Cmt 13:18 |
-| 020-ambulans-kahve | Konuşanlar, meslek/112 | 54,5 | 33,8 | %62 | **43.874** | **%3,3** | 3 | "Acil doktoru ile 112'ci / NASIL SEVGİLİ OLDU?" | Cmt 16:51 |
-| 047-cagri-merkezi | Konuşanlar, meslek/çağrı merkezi | 53,4 | 32,0 | %60 | **19.254** | **%3,4** | 3 | "İşini öyle anlattı ki… / MEĞER ÇAĞRI MERKEZİ!" | Cum 12:03 |
-| **024-karinca-cezasi** | Konuşanlar, askerlik #2 | **70,9** | 41,2 | **%58** | **13.782** (<24 sa) | %0,56 | 0 | "Askerde aldığı ceza: / 1 HAFTA KARINCA BAKICILIĞI!" | Cmt 15:03 |
-| 018-orijinal-egzoz | polis diyaloğu (artık yasak) | 46,4 | 22,7 | %49 | 10.579 | %0,34 | 4 | alıntı | Cmt 20:15 |
-| 022-dugunde-tanisma | Konuşanlar, aşk | 48,1 | 28,6 | %59 | 8.244 | %0,53 | 0 | "ADAMIN KENDİ DÜĞÜNÜ!" | Per 18:05 |
-| 023-cam-komandosu | Konuşanlar, aşk | 32,5 | 23,0 | **%71** | 7.239 | %0,15 | 0 | "Nereden öğrendi? / KONUŞANLAR'DAN!" | Per 20:02 |
-| **064-isik-hizi** | stand-up (TuzBiber), öğretmen | 57,2 | 33,5 | %59 | 5.189 (<24 sa) | **%1,43** | 0 | "Öğrencisi Kenan'a göre… / SES, IŞIKTAN HIZLI!" | Cmt 18:04 |
-| 012-kirmizi-oje | Konuşanlar, aile | 51,5 | 31,7 | %62 | 5.238 | %0,17 | 0 | yarım olay | Cum 21:00 |
-| 013-bayram-sekeri | Konuşanlar, aile | 33,1 | 18,7 | %56 | 4.283 | %0,28 | 0 | soru | Cum 12:21 |
-| 017-aksam-aksam | polis diyaloğu (artık yasak) | 36,7 | 22,5 | %61 | 3.197 | %0,22 | 0 | olay cümlesi | Cmt 15:02 |
-| 001-portakalci | stand-up, askerlik | 113,7 | 49,0 | %43 | 2.082 | %1,2 | 0 | olay cümlesi | Per 16:16 |
-| 002-evtasima | stand-up | 64,7 | 20,6 | %32 | 1.985 | %0,76 | 0 | soğuk açılış | Per 17:35 |
-| **031-adim-askim** | Konuşanlar, telefon/isim | 33,3 | 19,7 | %59 | 1.935 (<24 sa) | %0,26 | 0 | "Adı "Aşkım"… / TELEFONDA SİPARİŞ VEREMİYOR!" | Cmt 12:03 |
-| 063-kaybolma-dersi | stand-up (TuzBiber), aile | 41,7 | 20,4 | %49 | 1.735 | %0,52 | 0 | "7 kardeşin en küçüğü… / DAYAK SIRASI HEP ONDA!" | Cum 15:03 |
-| 052-kertenkele | Konuşanlar, grupsuz anekdot | 49,1 | 21,4 | %44 | 1.702 | %0 | 0 | "İngilizce sınav sorusu… / KERTENKELE ZIPLAR MI?!" | Cum 18:05 |
-| 021-umre-bileti | Konuşanlar, aşk | 50,4 | 21,5 | %43 | 1.621 | %0,12 | 0 | "AMA KIZ YARIN UMREDE!" (finali verdi) | Per 15:03 |
-| 019-dovme | Konuşanlar, aşk (25 sn) | 25,7 | 14,5 | %56 | 1.542 | %0,45 | 0 | "…/ DÖVME" | Per 12:03 |
-| 044-kopege-hirladi | Konuşanlar, grupsuz anekdot | 50,0 | 17,6 | %35 | 1.485 | %0,27 | 0 | "Köpek saldırınca… / O DA KÖPEĞE HIRLADI!" | Cum 20:05 |
-| **050-kampus-ayisi** | Konuşanlar, gece/kampüs anekdotu | 47,5 | 13,0 | **%27** | 1.169 (<24 sa) | %0,09 | 0 | "Gece kampüste… / AYI MI, DOMUZ MU?!" | Cmt 20:04 |
-| 003-whatsapp-gruplari | stand-up | 35,7 | 24,2 | %68 | 926 | %1,2 | 0 | soru kartı | Per 21:36 |
-| 009-sahte-baba | yayıncı kesiti | 37,4 | 20,9 | %56 | 906 | %0,44 | 0 | olay cümlesi | Cum 15:23 |
+**13–16 Aralık'ın 12 bölümü** (öncekiler `istatistik/ozet.md`'de):
 
-1. **Paylaşımı yine MESLEK/KURUM grubu taşıyor.** Patlamalar 016 asker, 020 sağlıkçı, 047 çağrı merkezi (%3,3–4,7); dünkü tek güçlü P+K da
-   **064 öğretmen anısı (%1,43, viral üçlü dışındaki en iyi)**. Grupsuz/gruba seslenmeyen 031, 050, 044, 052 hep ≤ %0,3.
-   → Stokta ve ileride jüri "Kitle" sorusu: **"Hangi meslek/grup bunu kendi WhatsApp grubuna atar?"** Net grup yoksa Kitle ≤ 6.
-2. **Askerlik erişim getiriyor ama paylaşımı otomatik getirmiyor.** 024 (askerlik #2) 13,8 bin erişim, 418 beğeni, %58 tutma (5,4x medyan) ama P+K %0,56.
-   016'nın farkı: herkesin yaşadığı ortak an (adını söyleyince komutanın cezası) + "senin komutanın ne derdi?" çağrısı. 024 ise kişiye özel absürt ceza.
-   → Askerlik bölümlerinde **"her askerin bildiği an"** (içtima, nöbet, acemi, komutan lafı) seçilir; kanca ve yorum sorusu ortak deneyimi çağırır.
-3. **Süre değil konu+kanca tutuyor.** 71 sn'lik 024 %58, 57 sn'lik 064 %59 tuttu; 47 sn'lik 050 %27, 50 sn'lik 044 %35'te kaldı.
-   → Sabit kural 9 yumuşatıldı: 40–55 sn ideal, güçlü akış 75 sn'ye kadar kalabilir; zayıf konuyu kısaltmak kurtarmaz, seçme.
-4. **"X mi, Y mi?!" ikili soru kancası grupsuzsa en kötü açılış.** 050 "AYI MI, DOMUZ MU?!" %27, 052 "ZIPLAR MI?!" %44: izleyici cevabı umursamıyor.
-   En iyi kancalar **[grup/kurum] + [absürt sonuç]** düz cümle (047 "MEĞER ÇAĞRI MERKEZİ!", 024 "1 HAFTA KARINCA BAKICILIĞI!", 064 "SES, IŞIKTAN HIZLI!").
-   → Üretim açılınca: ikili seçenek kancası yasak; grubun adı ilk satırda, finali vermeyen absürt sonuç ikinci satırda.
-5. **Konuşanlar kesitleri yoruldu, kaynak çeşitliliği şart.** Son 5 Konuşanlar bölümü ort. tutma %45 (024 %58, 031 %59, 052 %44, 044 %35, 050 %27), P+K ort. %0,24;
-   TuzBiber stand-up son ikisi %49/%59, P+K %0,5/%1,43. Stokun ~%65'i Konuşanlar.
-   → Sıra: Konuşanlar art arda en fazla 2; araya TuzBiber/@standupfalan/@asker.kolisi/@swift.hoteltr. Üretim açılırsa Konuşanlar 5 bölümde en fazla 1.
-6. **Saat: 18:00 en iyi, 20:00 en zayıf yuva.** 18:00'de 064 (%1,43) ve 022; 12:00'de 047 patladı, 031 %59 tuttu; 20:00'de 050 %27, 044 %35 (023 tek istisna).
-   → En güçlü grup/meslek bölümü 18:00'e, ikincisi 12:00'ye; 20:00'e kısa (≤ 45 sn) ve grubu net bölüm. Hafta sonu öğle-akşam hâlâ en verimli.
-7. **Yorum hâlâ tek bölümde (016: 54).** Diğer 21 bölüm 0–4 yorum. → Açıklama sorusu grubu adıyla çağırıp tek cümlelik anı istesin:
-   "Kiracıysan ev sahibin sana ne dedi? 👇", "Askerde komutanın en saçma lafı neydi? 👇". Yayın sırası **`stok_sira.txt`'de** (bugün yeniden dizildi).
+| Bölüm | Tür / konu | Süre | Tutma | Erişim | P+K / erişim | Kanca 2. satırı | Yayın (İst.) |
+|---|---|---|---|---|---|---|---|
+| **040-ehliyet-sinavi** | yayıncı anısı, araç/sınav | 57,0 | **%58** | **13.900** | %0,29 | "EHLİYET SINAVINDA 2 KEZ KALDI!" | Sal 12:05 |
+| **035-sirnak-araba** | Konuşanlar, araç/köy okulu | 48,7 | **%68** | **10.895** (<24 sa) | %0,10 | "ARABASI BU SAYEDE SATILDI!" | Çar 20:04 |
+| 070-gizli-telefon | sohbet, askerlik | 41,3 | %48 | 8.034 | %0,61 | "ONU KİM YAKALATTI DERSİN?!" | Paz 12:03 |
+| 043-askerdeki-sevgili | Konuşanlar, askerlik + aşk | 35,0 | %59 | 6.936 | %0,20 | "PARA KİMİNMİŞ?!" | Pzt 20:04 |
+| 067-devlet-hastanesi | stand-up, hastane | 53,9 | %36 | 3.934 | %0,66 | "ATLETİ DE Mİ?!" | Paz 20:04 |
+| **069-turbulans-anonsu** | stand-up, hostes | 52,2 | %45 | 3.770 | **%3,47** | "LAZ ŞİVESİYLE YAPSAYDI?!" | Pzt 18:04 |
+| 060-otobuste-bayildi | Konuşanlar, otobüs | 49,9 | %47 | 2.119 (<24 sa) | %0,05 | "BÜTÜN OTOBÜS TEK YÜREK!" | Çar 12:05 |
+| 071-kira-zammi | stand-up, kiracı | 47,4 | **%35** | 1.808 | %0,22 | "BAKIN NE CEVAP VERDİ?!" | Paz 18:04 |
+| 059-isim-kodla | Konuşanlar, telefon/isim | 34,8 | %54 | 1.580 | %0,13 | "HARF HARF KODLADI!" | Sal 18:04 |
+| 036-sicak-su | Konuşanlar, otel/esnaf | 37,0 | **%35** | 1.411 | %0,07 | "ESNAFIN ÇÖZÜMÜNE BAK!" | Pzt 12:04 |
+| 068-taksi-degisim | stand-up, taksi | 35,5 | %48 | 1.343 | %0,15 | "TAKSİCİ NE DEDİ?!" | Sal 20:04 |
+| 065-cift-gormek | stand-up, aile | 35,9 | %48 | 1.341 (<24 sa) | %0,67 | "ANNESİNE MATEMATİK DERSİ!" | Çar 18:04 |
 
-**Bu hafta ölçülecek:** (a) 070 askerlik (yeni kaynak, Pazar 12:00) 024'ten fazla paylaşım alıyor mu; (b) 071 kiracı (18:00) ve 067/069 meslek stand-up'ları
-064'ün %1,4 P+K'sını tekrarlıyor mu; (c) 20:00 yuvası 067/043 gibi güçlü bölümlerle de zayıf kalırsa en zayıf bölümler oraya, güçlüler 12/18'e sabitlenir.
+1. **Erişimi en net tutma açıklıyor: eşik ~%57.** Tutması ≥ %57 olan 14 bölümün medyan erişimi 8.307; %50'nin altındaki 16 bölümünki 1.808.
+   035 neredeyse hiç paylaşılmadan (%0,1) yalnız %68 tutmayla ilk gecede 10,9 bin aldı.
+   → Seçimde ilk soru: "İzleyici sonucu öğrenmek için sonuna kadar bekler mi?" Tek olay, tek soru, sonda cevap. Espri dizisi değil.
+2. **Araç/yol ve askerlik en geniş konular.** Medyan erişim: araç 10.756 (n=5, ikisi artık yasak polis diyaloğu), askerlik 8.034 (n=5); tüm hesapta medyan 2.677.
+   Taksi (068) bu başarıyı getirmedi: araç tek başına yetmiyor, **somut olay** (satıldı, sınavda kaldı, kaybedildi) gerekiyor.
+   → Stoktaki araçlı olaylar (025, 032, 030, 027, 026) öne alındı, art arda konmadı.
+3. **Meslek esprisi paylaştırıyor ama her meslek değil.** 069 hostes %3,47; 020, 047 ile birlikte 016 dışındaki en güçlü P+K. Ama 071 kiracı %0,22,
+   068 taksi %0,15, 036 esnaf %0,07. Farkı: ilk üçü mesleğin **kendi içindeki** dili/anı (anons, 112, çağrı merkezi) anlatıyor; diğerlerinde meslek sadece karşı taraf.
+   → "Kitle" puanı ≥ 8 yalnız anlatan ya da kahraman o mesleğin içindeyse. P+K yüksek olsa da tutma %45'te kalınca (069) erişim büyümedi: ikisi birlikte aranır.
+4. **Kanca düz olay cümlesi olsun; "…?!" ile biten soru daha zayıf tutuyor.** 10.12'den beri soru kancalı 9 bölüm ort. %46, düz olay cümleli 15 bölüm ort. %53.
+   071 "NE CEVAP VERDİ?!" %35, 067 "ATLETİ DE Mİ?!" %36, 050 "AYI MI, DOMUZ MU?!" %28. İstisna 023 (%71) ve 043 (%59).
+   → 1. satır kişi + durum, 2. satır **somut, tuhaf sonuç** ("ARABASI BU SAYEDE SATILDI!"). "Bakın ne dedi / çözüme bak" gibi içi boş merak cümlesi yok (036 da %35).
+5. **Düzeltme: aşk/ilişki en zayıf tema değil.** 7 aşk bölümü ort. %58 tutma, medyan 6.936 erişim (020, 022, 023, 043 iyi; 019, 021, 031 zayıf).
+   Düzeltme: "Konuşanlar yoruldu" da doğrulanmadı; 13.12'den beri Konuşanlar ort. %53, diğer kaynaklar %45 tuttu (diğerleri daha çok paylaşılıyor: %0,61'e karşı %0,10).
+   → Stokta Konuşanlar'ı kaynağı yüzünden geriye atma, hikâyesine bak. Üretim açılırsa kullanıcı kuralı geçerli: **yeni Konuşanlar kesiti yok.**
+6. **Düzeltme: saat belirleyici görünmüyor.** 10.12'den beri ort. tutma 12:00 %52, 18:00 %50, 20:00 %50; medyan erişim 2.119 / 1.808 / 3.934 (her yuva n=7).
+   "20:00 en zayıf" dersi iptal: 043 ve 035 orada iyi gitti. Hafta sonu medyanı (3.934) hafta içinden (1.808) yüksek ama n=7.
+   → **Deneme:** güçlü bölümleri üç yuvaya dengeli dağıt, en güçlü altısı hafta sonuna; 24.12'de yeniden karşılaştır.
+7. **Yorum hâlâ yok (016: 55, kalan 33 bölüm 0–5).** Genel "sen olsan ne derdin?" çalışmıyor. → Üretim açılınca soru tek kelimeyle cevaplanabilsin:
+   "Ehliyeti kaçıncıda aldın? 👇", "Nerede askerlik yaptın? 👇".
+
+**Bu hafta ölçülecek:** (a) 030, 025, 032, 027 araç hikâyeleri ≥ %57 tutuyor mu; (b) 054 (doktor + tanışma) 020'nin paylaşımına yaklaşıyor mu;
+(c) aşk/düğün bölümleri (029, 042, 026) %58 ortalamayı koruyor mu; (d) 20:00 yuvası 12 ve 18 ile eşit kalıyor mu.
 
 ### Av listesi (Trend Avcısı — üretim yeniden açılırsa)
-_Şu an yeni üretim YOK (kullanıcı isteği 12.12). Açılınca Konuşanlar ve polis/memur diyaloğu YOK; mutlaka bir MESLEK/GRUP anısı:_
-- **Askerlik ortak anları (1. öncelik):** TikTok @asker.kolisi (070 kaynağı; aynı video olmasın), @tuzbiberstandup 🎤 "acemi", "içtima", "nöbet", "komutan";
-  arama: "askerlik anısı komutan tiktok", "acemi birlikte başıma gelen", "nöbette başıma gelen komik".
-- **Kiracı / ev sahibi / emlakçı:** @standupfalan (071 kaynağı) ve "ev sahibi kira zammı komik", "emlakçı anısı tiktok"; çok geniş, paylaşımcı grup.
-- **Öğretmen / öğrenci (064 formülü):** "öğretmen anısı stand-up", "öğretmenim derste başıma gelen", "veli toplantısı komik anı".
-- **Sağlıkçı / çağrı merkezi (020/047 formülü):** "hemşire nöbet anısı komik", "acil serviste başıma gelen", "müşteri hizmetleri komik ses kaydı" (bölünmüş ekran; yaralanma görüntüsü yok).
-- **Esnaf / garson / kurye / taksici:** "garsonluk anısı komik", "kuryeyken başıma gelen", "taksici anısı komik", "berber müşteri anısı".
+_Şu an yeni üretim YOK (kullanıcı isteği 12.12). Açılınca Konuşanlar ve polis/memur diyaloğu YOK. Aranan: tek olay + somut tuhaf sonuç:_
+- **Araç/ehliyet/yol olayları (040, 035 formülü):** "ehliyet sınavı anısı komik", "araba satarken başıma gelen", "arabayı nereye park ettiğimi unuttum komik"; kaza görüntüsü yok.
+- **Askerlik ortak anları (016 formülü):** TikTok @asker.kolisi, @tuzbiberstandup 🎤 "içtima", "nöbet", "komutan"; "acemi birlikte başıma gelen".
+- **Mesleğin içinden anlatanlar (069, 020, 047 formülü):** "hostes anısı komik", "hemşire nöbet anısı", "çağrı merkezinde çalışırken", "kuryeyken başıma gelen".
+- **Yayıncının kendi başından geçeni anlattığı kesitler (040 formülü):** @swift.hoteltr ve "yayıncı anısını anlatıyor komik"; tepki/oyun kesiti değil, anı.
+- **Düğün/nişan aksilikleri (022 formülü):** "düğünde başıma gelen komik", "nişanda rezil oldum", "damat düğüne geç kaldı anısı".
