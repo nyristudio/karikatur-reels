@@ -88,6 +88,11 @@ def wait_ready(cid, label):
     return False
 
 
+# Otomatik hikâye KAPALI (kullanıcı isteği 2026-12-17): API hikâyeye Reels'e giden tıklanabilir paylaşım atamıyor;
+# kullanıcı hikâyeyi Instagram'dan elle (Reels > paylaş > Hikâyene ekle) atıyor. Açmak için True yap.
+HIKAYE_OTOMATIK = False
+
+
 def publish_story(folder, sha, uid):
     """Reels'in 58 sn'lik hikâye sürümünü (hikaye.mp4) hikâyeye atar. Hata yayını durdurmaz."""
     try:
@@ -110,7 +115,7 @@ def main():
     todo = sorted(d for d in glob.glob("videolar/*")
                   if os.path.exists(f"{d}/ONAYLANDI") and os.path.exists(f"{d}/KULLANICI_ONAYI")
                   and not os.path.exists(f"{d}/yayin.json"))
-    stories = sorted(d for d in glob.glob("videolar/*")
+    stories = [] if not HIKAYE_OTOMATIK else sorted(d for d in glob.glob("videolar/*")
                      if os.path.exists(f"{d}/yayin.json") and os.path.exists(f"{d}/hikaye.mp4")
                      and not os.path.exists(f"{d}/hikaye.json"))
     if not todo and not stories:
@@ -122,7 +127,7 @@ def main():
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     for d in todo[:1]:  # her çalışmada en fazla 1 Reels
         publish(d, sha, IG_USER_ID)
-        if os.path.exists(f"{d}/hikaye.mp4"):
+        if HIKAYE_OTOMATIK and os.path.exists(f"{d}/hikaye.mp4"):
             publish_story(d, sha, IG_USER_ID)
     for d in stories[:1]:  # Reels'i olup hikâyesi atılmamış bölüm
         publish_story(d, sha, IG_USER_ID)

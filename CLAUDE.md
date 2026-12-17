@@ -27,6 +27,10 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - `.github/workflows/bekci.yml` Claude'dan bağımsız çalışır: İstanbul 12:00–21:59 arasında 20 dakikada bir `yayinla.yml`'i
   tetikler, ~5,5 saatte bir kendini yeniden başlatır. Claude görevleri çalışmasa da stoktan yayın sürer. Bu dosyayı silme/kapatma.
 
+## Hikâye (kullanıcı isteği 2026-12-17)
+- **Otomatik hikâye paylaşımı KAPALI** (`araclar/instagram_yukle.py` → `HIKAYE_OTOMATIK = False`). Kullanıcı hikâyeyi
+  Instagram'dan elle atar (Reels > paylaş > Hikâyene ekle) ki izleyici dokunup Reels'e gidebilsin. Açma.
+
 ## YouTube Shorts (kullanıcı isteği, 2026-12-05)
 - Videolar YouTube'a **kullanıcı tarafından elle** yüklenir (API yüklemeleri denetimsiz projede gizliye kilitlenir).
 - Instagram'a çıkan her bölüm için `python3 araclar/youtube_metni.py videolar/<bölüm>` → `youtube.txt`; sonra
@@ -114,5 +118,5 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - Commit mesajlarının sonuna Co-Authored-By satırı ekle; `git push origin main`.
 - Push sonrası `.github/workflows/yayinla.yml` bölümü Instagram'a yükler ve `yayin.json` yazar.
 - Doğrula: `gh api repos/nyristudio/karikatur-reels/actions/runs` ile son çalışmanın `success`
-  olduğunu ve log'da "hikâye yayınlandı" satırını kontrol et (GH_TOKEN geçersizse `env -u GH_TOKEN gh api ...`). Başarısızsa log'u oku
+  olduğunu ve log'da "yayınlandı" satırını kontrol et (GH_TOKEN geçersizse `env -u GH_TOKEN gh api ...`). Başarısızsa log'u oku
   (`.../actions/jobs/<id>/logs`), düzeltilebiliyorsa düzelt.
