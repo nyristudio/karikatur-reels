@@ -634,3 +634,8 @@ def fil(c, x, y, s, t, fall=0.0):
 
 
 BG['ameliyat'] = bg_ameliyat
+
+
+yazi = _txt
+isik = _lamp_glow
+pencere = _window
