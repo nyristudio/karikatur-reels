@@ -37,6 +37,14 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   `video.mp4`'ü SendUserFile ile gönder ve `youtube.txt` içeriğini (başlık / açıklama / etiketler) mesajda kopyalanabilir ver.
   Gönderince klasöre `YOUTUBE_GONDERILDI` dosyası ekle + push. Yayınlanmış ama bu dosyası olmayan bölümleri de gönder.
 
+## Kaynak tercihi — VERİ (2026-12-17)
+- Kendi istatistiğimiz: Konuşanlar n=17 medyan ~3,2 bin; stand-up n=10 medyan ~2,5 bin; **ham, birinci ağızdan gerçek anılar**
+  çok daha iyi (016 halktan gencin askerlik anısı 634 bin, P+K %4,7; 040 yayıncı Elraen'in kendi anısı 22 bin).
+- Bu yüzden öncelik: yayıncıların/ünlülerin/halktan kişilerin **kendi başından geçen** komik olaylar
+  (TikTok @swift.hoteltr derlemeleri: Htalks, Rraenee, Elraen, Güngör Cebeci anıları; hesap medyanı ~85 bin, 3x üstü olanları seç).
+- Konuşanlar ara sıra olabilir ama sürekli değil (kullanıcı: "sürekli konuşanlar olmasın").
+- Çizim tarzı: eski usul (pycairo motor) + **vektör tarzı** (gün batımı/sinematik düz vektör; örnek /videolar içindeki *-v bölümleri).
+
 ## Kaynak tercihi (kullanıcı isteği, 2026-12-10)
 - **Konuşanlar kesiti artık hiç kullanma** (kullanıcı isteği 2026-12-10 20:03). Kaynak: stand-up gösterilerinden hikâye/anı bölümleri
   (ör. TikTok @tuzbiberstandup "🎤" klipleri; gerçek kişiyi hedef alan, siyasi ya da cinsel bölümler hariç) ve halktan
@@ -99,7 +107,8 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - `src.mp4`'ü depoya **koyma**.
 
 ## 5. Onay ve Yayıncı
-- **YENİ ÜRETİM DURDURULDU (kullanıcı isteği 2026-12-12: "Bundan sonra yeni video üretme stoktan harca").** Hiçbir çalışma yeni bölüm üretmez; yalnız stoktaki onaylı bölümler yayınlanır ve YouTube metinleri gönderilir. Kullanıcı ana sohbette açıkça yeniden üretim isteyene kadar geçerli.
+- **Zamanlanmış görevler yeni bölüm ÜRETMEZ** (kullanıcı isteği 2026-12-12); yalnız stoktan yayın + YouTube metni.
+  Üretim yalnız ana sohbette, kullanıcı istediğinde yapılır (2026-12-17: "30 video hazırla, stoğa koy" → 20 eski usul + 10 vektör tarzı).
 - **Stok kontrolü (eski kural, şu an devre dışı):** yayınlanmamış `STOK_ONAYLI` bölüm sayısı ≥ 40 ise (kullanıcı isteği 2026-12-10: stokta 40 bekleyen video olsun) yeni bölüm
   üretme; kısa bir not yazıp bitir (kullanım limitini koru). Değilse 1 bölüm üret, kullanıcıya gönder,
   "Stoğa ekleyeyim mi?" diye sor; "evet" → `STOK_ONAYLI` ekle + push (bu push yayın YAPMAZ).
