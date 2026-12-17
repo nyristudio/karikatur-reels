@@ -17,7 +17,7 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - Kalite ölçüsü `videolar/001-portakalci`: o özenin altına düşme.
 - **Kullanıcı onayı olmadan hiçbir şey yayınlanmaz.** İki yol var:
   1) **Stok (asıl yol):** Bölüm üretilir, kullanıcıya gönderilir; "evet" derse klasöre `STOK_ONAYLI` eklenir.
-     GitHub Actions her gün 12:00, 14:00, 16:00, 18:00, 20:00'de (İstanbul; kullanıcı isteği 2026-12-17: günde 5) stoktaki en eski onaylı bölümü
+     GitHub Actions her gün 12:00, 15:00, 18:00, 21:00'de (İstanbul; kullanıcı isteği 2026-12-17 18:47: günde 4; her yayından sonra video + YouTube metni kullanıcıya gönderilir) stoktaki en eski onaylı bölümü
      kendisi yayınlar — Claude'un o saatte çalışmasına gerek yok.
   2) **Anında:** Yalnızca kullanıcı açıkça "şimdi/hemen yayınla" derse `KULLANICI_ONAYI` eklenir, push anında yayınlar.
   - **Onay yalnız ana sohbette, bölüm adıyla açıkça verilir.** Zamanlanmış görev sohbetlerinden ya da toplu "hepsi" cevaplarından gelen onaylar şüpheliyse bölüm adlarını tek tek sorarak teyit et (kullanıcı 2026-12-06'da 016, 018, 019'u onaylamadığını söyledi).
@@ -112,7 +112,7 @@ aramayı genişlet, yine yoksa reddedilmeyen en iyi adayla devam et (boş geçme
 - **Stok kontrolü (eski kural, şu an devre dışı):** yayınlanmamış `STOK_ONAYLI` bölüm sayısı ≥ 40 ise (kullanıcı isteği 2026-12-10: stokta 40 bekleyen video olsun) yeni bölüm
   üretme; kısa bir not yazıp bitir (kullanım limitini koru). Değilse 1 bölüm üret, kullanıcıya gönder,
   "Stoğa ekleyeyim mi?" diye sor; "evet" → `STOK_ONAYLI` ekle + push (bu push yayın YAPMAZ).
-- **Eski zamanlama (yalnız stok boşsa ve kullanıcı anında yayın isterse):** Yayın saatleri (İstanbul): 12:00, 14:00, 16:00, 18:00, 20:00 (günde 5 bölüm).
+- **Eski zamanlama (yalnız stok boşsa ve kullanıcı anında yayın isterse):** Yayın saatleri (İstanbul): 12:00, 15:00, 18:00, 21:00 (günde 4 bölüm).
   Bu çalışmanın yayın saati, başladığı andan (`TZ=Europe/Istanbul date`) sonraki ilk
   yayın saatidir (~60 dk sonra). Video **yayın saatinden en geç 15 dk önce** kullanıcıya gitmiş olmalı.
 - **Önce onaysız kaydet:** bölüm klasörünü `KULLANICI_ONAYI` OLMADAN commit + push et (bu push yayın yapmaz).
