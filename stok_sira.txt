@@ -7,6 +7,7 @@
 # Cuma 18.12
 # 12:00 spor salonu + çıkma teklifi, 47 sn
 # Kullanıcı isteği 18.12: akraba / erkeklerin hâli / kadınların hâli konulu yeni eski-usul seri ÖNE alındı
+089-ic-cep
 081-ayni-otel
 083-park-ettirme
 082-dayim-kaza
