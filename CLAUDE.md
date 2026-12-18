@@ -44,6 +44,9 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - **Örnek tarz (kullanıcı isteği 18.12 15:29, "bu tarzda hikâyeler olsun"):** @viralmasallar'ın park cezası reeli (090) ve
   @erzurumairlines'ın İşCep reeli (089): halktan birinin birinci ağızdan, kısa, absürt sonlu gerçek olayı. Kaynakları **tek hesaptan değil,
   farklı farklı (ünlü olmayan da olabilir) kişilerden** seç; ölçü izlenme ve komik son.
+- **Kullanıcı isteği 18.12 15:40:** Ana sohbette bu tarzda üretilen bölümler için tek tek onay sorma: üretince kullanıcıya
+  gönder ve doğrudan `STOK_ONAYLI` ekle ("Stoğa al, şey yapmana gerek yok"). Sıra her gün Büyüme Şefi'nin güncel veriye göre
+  dizdiği `stok_sira.txt` ile; günde 4 yayın ve bekçi (limit dolsa da yayın) aynen kalır.
 
 ## Kaynak tercihi — VERİ (2026-12-17)
 - Kendi istatistiğimiz: Konuşanlar n=17 medyan ~3,2 bin; stand-up n=10 medyan ~2,5 bin; **ham, birinci ağızdan gerçek anılar**
