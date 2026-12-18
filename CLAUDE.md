@@ -37,6 +37,11 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   `video.mp4`'ü SendUserFile ile gönder ve `youtube.txt` içeriğini (başlık / açıklama / etiketler) mesajda kopyalanabilir ver.
   Gönderince klasöre `YOUTUBE_GONDERILDI` dosyası ekle + push. Yayınlanmış ama bu dosyası olmayan bölümleri de gönder.
 
+## Kaynak tercihi — KESİN (kullanıcı isteği 2026-12-18 13:13)
+- **Stand-up gösterilerinden ARTIK HİÇ kaynak alma** (085-088 stand-up bölümleri "çok kötü" bulunup reddedildi).
+- Yalnız **gerçek insanların kendi başından geçen, viral olmuş hikâyeleri** (halktan kişiler, yayıncıların kendi anıları).
+- Konu önceliği (kullanıcı isteği 18.12): akrabalarla ilgili kötü/komik anılar; erkeklerin hareketleri; arada kadınların hareketleri.
+
 ## Kaynak tercihi — VERİ (2026-12-17)
 - Kendi istatistiğimiz: Konuşanlar n=17 medyan ~3,2 bin; stand-up n=10 medyan ~2,5 bin; **ham, birinci ağızdan gerçek anılar**
   çok daha iyi (016 halktan gencin askerlik anısı 634 bin, P+K %4,7; 040 yayıncı Elraen'in kendi anısı 22 bin).
