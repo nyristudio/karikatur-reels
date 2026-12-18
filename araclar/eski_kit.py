@@ -39,7 +39,7 @@ def kisi(ctx, x, y, s, t, m, k):
     x = x + dxh * (t - t0)
     walk = k.pop("walk", 1.0 if dxh else 0.0)
     if rot:
-        ctx.save(); ctx.translate(x, y + 560 * s); ctx.rotate(rot); ctx.translate(-x, -(y + 560 * s))
+        ctx.save(); ctx.translate(x, y + 250 * s); ctx.rotate(rot); ctx.translate(-x, -(y + 250 * s))
     if tip == "kadin":
         bride(ctx, x, y, s, t, m, look=look, smile=k.get("smile", 0.4), shirt=k.get("shirt", "#8c2f3a"),
               hair=k.get("hair_col", "#3b2419"), collar=False, wide=k.get("wide", 1.0), angry=k.get("angry", 0.0))
@@ -442,7 +442,37 @@ def p_tabela(c, x, y, s, t, yazi=""):
     rrect(c, x - 220 * s, y - 60 * s, 440 * s, 120 * s, 14 * s); fs(c, "#f6ecd6", 6)
 
 
-P = {"mikrofon": p_mikrofon, "cay": p_cay, "pogaca": p_pogaca, "tv": p_tv, "tepsi": p_tepsi, "telefon": p_telefon,
+def p_otomobil(c, x, y, s, t, ters=False, col="#c8553d"):
+    c.save(); c.translate(x, y); c.scale(s, -s if ters else s)
+    c.move_to(-230, 0); c.line_to(-230, -70); c.curve_to(-200, -90, -150, -95, -120, -100); c.line_to(-70, -170)
+    c.line_to(90, -170); c.line_to(150, -100); c.curve_to(200, -95, 230, -80, 235, -50); c.line_to(235, 0); c.close_path(); fs(c, col, 7)
+    c.move_to(-55, -155); c.line_to(-5, -155); c.line_to(-5, -105); c.line_to(-100, -105); c.close_path(); fs(c, "#9fd3ec", 4)
+    c.move_to(15, -155); c.line_to(80, -155); c.line_to(125, -105); c.line_to(15, -105); c.close_path(); fs(c, "#9fd3ec", 4)
+    for wx in (-140, 140):
+        ell(c, wx, 0, 48, 48); fs(c, "#2b2420", 5); ell(c, wx, 0, 20, 20); fs(c, "#bdbdbd", 3)
+    c.restore()
+
+
+def p_otobus(c, x, y, s, t):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    rrect(c, -380, -260, 760, 260, 30); fs(c, "#e8e2d0", 7)
+    c.rectangle(-380, -110, 760, 34); c.set_source_rgb(*rgb("#c8553d")); c.fill()
+    for k in range(6):
+        rrect(c, -350 + k * 118, -230, 96, 100, 10); fs(c, "#9fd3ec", 4)
+    for wx in (-240, 240):
+        ell(c, wx, 0, 56, 56); fs(c, "#2b2420", 5); ell(c, wx, 0, 22, 22); fs(c, "#bdbdbd", 3)
+    c.restore()
+
+
+def p_havuz(c, x, y, s, t):
+    ell(c, x, y, 380 * s, 90 * s); fs(c, "#7fd0e8", 7)
+    for k in range(3):
+        c.set_source_rgba(1, 1, 1, 0.6); c.set_line_width(5)
+        c.move_to(x - 200 * s + k * 120 * s, y + 10 * math.sin(t * 3 + k)); c.line_to(x - 140 * s + k * 120 * s, y + 10 * math.sin(t * 3 + k)); c.stroke()
+
+
+P = {"otobus": p_otobus, "havuz": p_havuz, "otomobil": p_otomobil, "otomobil_ters": lambda c, x, y, s, t: p_otomobil(c, x, y, s, t, True),
+     "otomobil_mavi": lambda c, x, y, s, t: p_otomobil(c, x, y, s, t, col="#4b7fc7"), "mikrofon": p_mikrofon, "cay": p_cay, "pogaca": p_pogaca, "tv": p_tv, "tepsi": p_tepsi, "telefon": p_telefon,
      "silah": p_silah, "helikopter": p_helikopter, "pizza": p_pizza, "kutu": p_kutu, "cadir": p_cadir, "ates": p_ates,
      "saat": p_saat, "masa": p_masa, "yemek": p_yemek, "bavul": p_bavul, "bardak": p_bardak, "para": p_para,
      "kurdele": p_kurdele, "kamera": p_kamera, "davul": p_davul, "mendil": p_mendil, "dikiz": p_dikiz,
@@ -484,7 +514,7 @@ def efekt(c, fx, t, t0, cx=540, cy=640):
 
 
 def _yazi_boy(s):
-    return max(46, min(92, int(1700 / max(8, len(s)))))
+    return max(40, min(92, int(1350 / max(8, len(s)))))
 
 
 # ------------------------------------------------------------------ bölüm kurucu
