@@ -1,54 +1,58 @@
-# Stok yayın sırası (Büyüme Şefi, 2026-12-17; kullanıcı onayı 11.12: "daha fazla nasıl izlenecekse öyle al").
+# Stok yayın sırası (Büyüme Şefi, 2026-12-18; kullanıcı onayı 11.12: "daha fazla nasıl izlenecekse öyle al").
 # araclar/stok_sec.py önce bu listedeki ilk uygun bölümü yayınlar; listede olmayanlar sonra klasör sırasıyla gelir.
-# Yuvalar: 12:00 / 18:00 / 20:00 (günde 3). Veri (17.12, n=34): yuvalar arasında belirgin fark yok → güçlüler dengeli dağıtıldı.
-# Mantık: tek olay + somut tuhaf sonuç (tutma) önde; araç/yol (035 %68, 040 %58) ve aşk/düğün (ort. %58) yukarı alındı;
-# "?!" soru kancalı ve uzun bölümler geride; en güçlü altı hafta sonunda. Stokun çoğu Konuşanlar olduğundan
-# kaynak art arda gelmek zorunda: konu dönüşümlü, farklı kaynaklı 4 bölüm (066, 062, 061, 035-gece) araya serpildi.
-# Perşembe 17.12
-# 12:00 köy/akraba olayı, 26 sn
-053-inek-esek
-# 18:00 doktor + tanışma (020'ye en yakın stok bölümü), 33 sn
-054-kaza-ask
-# 20:00 araç, 46 sn
-030-kirmizi-araba
+# Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4, kullanıcı isteği 17.12). 23 bölüm → stok Çarşamba 23.12 akşamı biter.
+# Veri (18.12, n=37): tutma ≥ %57 → medyan erişim 8,7 bin; düz absürt sonuç kancası > "?!" kancası; 45–57 sn > 40 sn altı;
+# araç/askerlik/köy absürdü en geniş konular; hafta sonu medyanı hafta içinden yüksek. Saat farkı yok → her gün bir güçlü bölüm 21:00'e (yeni yuva testi).
+# Stokun çoğu @konusanyuzler ve ilişki konulu: aynı konu art arda gelmesin diye aile/araç/stand-up araya serpildi.
 # Cuma 18.12
-# 12:00 stand-up, köy/aile
-066-iki-kere-olmek
-# 18:00 telefon + eş, 35 sn
-029-dugun-yalani
-# 20:00 spor salonu, 47 sn
+# 12:00 spor salonu + çıkma teklifi, 47 sn
 042-spor-salonu
-# Cumartesi 19.12 (hafta sonu: en güçlüler)
-# 12:00 araç + baba-oğul davası, 43 sn
-025-gerizekali-davasi
-# 18:00 düğün aksiliği (022 teması), 72 sn
-026-benzinlik-gelin
-# 20:00 tır + unutulan kardeş, 46 sn
-032-tirda-unuttuk
-# Pazar 20.12
-# 12:00 nişan/akraba, 55 sn
-039-cimri-eniste
-# 18:00 stand-up, otobüs (jüri 53)
-062-otobus-dayi
-# 20:00 araç koltuğu yüzünden ayrılık, 39 sn
-027-on-koltuk-ayrilik
-# Pazartesi 21.12
-041-figuran
-051-yeniden-evlilik
+# 15:00 aile, işsiz oğul, 44 sn
 056-miami-oglan
-# Salı 22.12
-038-baldiz-kibris
-033-cakmak-merve
-037-kiskanc-es
-# Çarşamba 23.12
-034-kiralik-yali
-061-evlilik-teklifi
-057-falci-tahmin
-# Perşembe 24.12
-028-veysi-telefon
+# 18:00 telefon + eş yalanı, 35 sn (kısa → hafta içi)
+029-dugun-yalani
+# 21:00 ünlü + otobüs, 35 sn
 055-unluyle-foto
+# Cumartesi 19.12 (hafta sonu: en güçlüler)
+# 12:00 araç + baba-oğul davası, 43 sn, düz absürt kanca
+025-gerizekali-davasi
+# 15:00 nişan/akraba, 55 sn
+039-cimri-eniste
+# 18:00 tır + unutulan kardeş (araç), 46 sn
+032-tirda-unuttuk
+# 21:00 ev arkadaşı paniği, 52 sn
+033-cakmak-merve
+# Pazar 20.12
+# 12:00 düğün aksiliği + araç (022 teması), 73 sn
+026-benzinlik-gelin
+# 15:00 stand-up @tuzbiberstandup, otobüs (jüri 53; 066/064 kaynağı), 73 sn
+062-otobus-dayi
+# 18:00 boşanıp barışan çift (jüri 53), 45 sn
+051-yeniden-evlilik
+# 21:00 figüran ormanda unutuldu, 77 sn
+041-figuran
+# Pazartesi 21.12
+# 12:00 araç koltuğu yüzünden ayrılık, 39 sn
+027-on-koltuk-ayrilik
+# 15:00 gece baskını (@semihvarol), 53 sn
 035-gece-baskini
-# Cuma 25.12 (stok burada biter)
+# 18:00 evlilik/aile, 43 sn
 046-osuruk-alarm
-048-oksijen-mesaj
+# 21:00 sunucu eski eşi arıyor, 62 sn
+028-veysi-telefon
+# Salı 22.12
+# 12:00 ev/aile (@konusanlarklip), 34 sn
+034-kiralik-yali
+# 15:00 kıskanç eş (içi boş kanca → geride), 56 sn
+037-kiskanc-es
+# 18:00 stand-up @tuzbiberstandup ("?!" kancası), 38 sn
+061-evlilik-teklifi
+# 21:00 falcı ("?" kancası), 36 sn
+057-falci-tahmin
+# Çarşamba 23.12 (stok biter)
+# 12:00 ayrılan çift, mesajlar ("?!"), 41 sn
 058-silmisimdir
+# 15:00 dil sürçmesi (@konusanlarklip), 30 sn
+038-baldiz-kibris
+# 18:00 mesaj/ilişki, 78 sn (uzun)
+048-oksijen-mesaj

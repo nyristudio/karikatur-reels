@@ -7,7 +7,7 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
 1. **İlk 1,5 saniye = kanca.** Video **merak kartı + hikâyenin ilk sorusu/cümlesiyle** doğrudan açılır
    (012/013/016 düzeni). Soğuk açılış + "geri sarma" kullanılmaz: veriyle en kötü tutan açılış (002, %24).
 2. **Ekranda kanca yazısı:** İlk 3 saniye boyunca üstte büyük, 2 satırı geçmeyen bir merak
-   cümlesi: örn. "Kontür için gece 3'te yabancıyı aradı 😳". Düz olay cümlesi tercih edilir (veri 17.12: %53 tutma, soru kancası %46).
+   cümlesi: örn. "Kontür için gece 3'te yabancıyı aradı 😳". Düz olay cümlesi tercih edilir (veri 18.12: %53 tutma, soru kancası %46; stand-up'ta bile 066 "ÖLÜ DİRİLDİ!" %62, 067 "ATLETİ DE Mİ?!" %37).
    Cevabı vermez, merak bırakır.
 3. **İlk 3 saniyede hareket:** Durağan sahneyle açma; zoom, karakter girişi ya da sallanma olsun.
 4. **Ölü hava yok:** Konuşmadaki >0,7 sn'lik sessizlikleri ve "ıı/eee" boşluklarını kes
@@ -19,7 +19,7 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
 8. **Döngü sonu:** son kare ilk kareye görsel olarak bağlansın (aynı sahne / aynı karakter),
    video bittiğinde baştan izleniyormuş gibi aksın. Sona "Takip et, devamı geliyor" yazısı koyma;
    döngüyü bozar. Bunun yerine son 1 sn'de küçük bir "@cizgikesitai" imzası.
-9. **Süre:** 40–55 sn ideal (veri 13.12: dört patlama/iyi bölüm 53–57 sn, %59–62 tutma). 60 sn'yi geçen hikâyeyi en güçlü
+9. **Süre:** 45–57 sn ideal (veri 18.12: < 40 sn bölümlerin medyan erişimi ~1,6 bin, 45–75 sn olanlarınki ~5,4 bin; patlayanlar 53–57 sn, %59–62 tutma). 40 sn altına ancak hikâye gerçekten bitiyorsa in. 60 sn'yi geçen hikâyeyi en güçlü
    bölüme kırp; kahkaha/alkış aralarını kes. **İstisna:** akışı her 5 sn'de yeni vuruş veren güçlü hikâye 75 sn'ye kadar kalabilir
    (024, 71 sn, %58 tutma). Tutmayı süre değil konu+kanca belirliyor (050, 47 sn, %27).
 10. **Kapak:** kanca yazısıyla aynı cümle, büyük yazı, şaşkın yüz; ortadaki 3:4 alanda.
@@ -62,55 +62,45 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   (@anlatanadam gibi aile hikâyeleri), 4) tartışma içeren yayıncı/sokak anları.
 
 ## Güncel dersler
-_(Büyüme Şefi, 2026-12-17 sabah — veri: 34 yayınlı Reels, @cizgikesitai **566 takipçi** (13.12'de 520, +46). İzin hatası yok, insights tam.
+_(Büyüme Şefi, 2026-12-18 sabah — veri: 37 ölçülen Reels, @cizgikesitai **586 takipçi** (17.12'de 566, +20; 13.12'de 520). İzin hatası yok, insights tam.
 Yeni üretim durdu (12.12): dersler şimdilik **stok sırasını** yönlendirir; üretim açılınca Trend Avcısı/Jüri de uygular.
-Gruplar küçük (3–15 bölüm) ve konu/kanca/kaynak birbirine karışıyor: hepsi **eğilim, kesin yasa değil**. 16.12 bölümleri <24 saatlik.)_
+Gruplar küçük (n=3–19) ve konu/kanca/kaynak birbirine karışıyor: hepsi **eğilim, kesin yasa değil**. 17.12 bölümleri <24 saatlik.)_
 
-**13–16 Aralık'ın 12 bölümü** (öncekiler `istatistik/ozet.md`'de):
+**17 Aralık'ın 4 bölümü** (öncekiler `istatistik/ozet.md`'de ve git geçmişinde):
 
 | Bölüm | Tür / konu | Süre | Tutma | Erişim | P+K / erişim | Kanca 2. satırı | Yayın (İst.) |
 |---|---|---|---|---|---|---|---|
-| **040-ehliyet-sinavi** | yayıncı anısı, araç/sınav | 57,0 | **%58** | **13.900** | %0,29 | "EHLİYET SINAVINDA 2 KEZ KALDI!" | Sal 12:05 |
-| **035-sirnak-araba** | Konuşanlar, araç/köy okulu | 48,7 | **%68** | **10.895** (<24 sa) | %0,10 | "ARABASI BU SAYEDE SATILDI!" | Çar 20:04 |
-| 070-gizli-telefon | sohbet, askerlik | 41,3 | %48 | 8.034 | %0,61 | "ONU KİM YAKALATTI DERSİN?!" | Paz 12:03 |
-| 043-askerdeki-sevgili | Konuşanlar, askerlik + aşk | 35,0 | %59 | 6.936 | %0,20 | "PARA KİMİNMİŞ?!" | Pzt 20:04 |
-| 067-devlet-hastanesi | stand-up, hastane | 53,9 | %36 | 3.934 | %0,66 | "ATLETİ DE Mİ?!" | Paz 20:04 |
-| **069-turbulans-anonsu** | stand-up, hostes | 52,2 | %45 | 3.770 | **%3,47** | "LAZ ŞİVESİYLE YAPSAYDI?!" | Pzt 18:04 |
-| 060-otobuste-bayildi | Konuşanlar, otobüs | 49,9 | %47 | 2.119 (<24 sa) | %0,05 | "BÜTÜN OTOBÜS TEK YÜREK!" | Çar 12:05 |
-| 071-kira-zammi | stand-up, kiracı | 47,4 | **%35** | 1.808 | %0,22 | "BAKIN NE CEVAP VERDİ?!" | Paz 18:04 |
-| 059-isim-kodla | Konuşanlar, telefon/isim | 34,8 | %54 | 1.580 | %0,13 | "HARF HARF KODLADI!" | Sal 18:04 |
-| 036-sicak-su | Konuşanlar, otel/esnaf | 37,0 | **%35** | 1.411 | %0,07 | "ESNAFIN ÇÖZÜMÜNE BAK!" | Pzt 12:04 |
-| 068-taksi-degisim | stand-up, taksi | 35,5 | %48 | 1.343 | %0,15 | "TAKSİCİ NE DEDİ?!" | Sal 20:04 |
-| 065-cift-gormek | stand-up, aile | 35,9 | %48 | 1.341 (<24 sa) | %0,67 | "ANNESİNE MATEMATİK DERSİ!" | Çar 18:04 |
+| **066-iki-kere-olmek** | stand-up, köy/aile | 55,1 | **%62** | **16.889** | **%1,34** | "ÖLÜ DİRİLDİ!" | Per 18:03 |
+| 030-kirmizi-araba | Konuşanlar, araç | 46,5 | %54 | 10.020 | %0,34 | "ARABA SUNUCUNUNMUŞ!" | Per 16:03 |
+| 053-inek-esek | Konuşanlar, köy | 25,9 | %53 | 2.195 | %0,55 | "İNEK YERİNE EŞEK GİTTİ!" | Per 12:03 |
+| 054-kaza-ask | Konuşanlar, doktor + aşk | 32,7 | %45 | 1.385 | %0,14 | "TANIŞMALARI BİR KAZAYMIŞ!" | Per 14:04 |
 
-1. **Erişimi en net tutma açıklıyor: eşik ~%57.** Tutması ≥ %57 olan 14 bölümün medyan erişimi 8.307; %50'nin altındaki 16 bölümünki 1.808.
-   035 neredeyse hiç paylaşılmadan (%0,1) yalnız %68 tutmayla ilk gecede 10,9 bin aldı.
-   → Seçimde ilk soru: "İzleyici sonucu öğrenmek için sonuna kadar bekler mi?" Tek olay, tek soru, sonda cevap. Espri dizisi değil.
-2. **Araç/yol ve askerlik en geniş konular.** Medyan erişim: araç 10.756 (n=5, ikisi artık yasak polis diyaloğu), askerlik 8.034 (n=5); tüm hesapta medyan 2.677.
-   Taksi (068) bu başarıyı getirmedi: araç tek başına yetmiyor, **somut olay** (satıldı, sınavda kaldı, kaybedildi) gerekiyor.
-   → Stoktaki araçlı olaylar (025, 032, 030, 027, 026) öne alındı, art arda konmadı.
-3. **Meslek esprisi paylaştırıyor ama her meslek değil.** 069 hostes %3,47; 020, 047 ile birlikte 016 dışındaki en güçlü P+K. Ama 071 kiracı %0,22,
-   068 taksi %0,15, 036 esnaf %0,07. Farkı: ilk üçü mesleğin **kendi içindeki** dili/anı (anons, 112, çağrı merkezi) anlatıyor; diğerlerinde meslek sadece karşı taraf.
-   → "Kitle" puanı ≥ 8 yalnız anlatan ya da kahraman o mesleğin içindeyse. P+K yüksek olsa da tutma %45'te kalınca (069) erişim büyümedi: ikisi birlikte aranır.
-4. **Kanca düz olay cümlesi olsun; "…?!" ile biten soru daha zayıf tutuyor.** 10.12'den beri soru kancalı 9 bölüm ort. %46, düz olay cümleli 15 bölüm ort. %53.
-   071 "NE CEVAP VERDİ?!" %35, 067 "ATLETİ DE Mİ?!" %36, 050 "AYI MI, DOMUZ MU?!" %28. İstisna 023 (%71) ve 043 (%59).
-   → 1. satır kişi + durum, 2. satır **somut, tuhaf sonuç** ("ARABASI BU SAYEDE SATILDI!"). "Bakın ne dedi / çözüme bak" gibi içi boş merak cümlesi yok (036 da %35).
-5. **Düzeltme: aşk/ilişki en zayıf tema değil.** 7 aşk bölümü ort. %58 tutma, medyan 6.936 erişim (020, 022, 023, 043 iyi; 019, 021, 031 zayıf).
-   Düzeltme: "Konuşanlar yoruldu" da doğrulanmadı; 13.12'den beri Konuşanlar ort. %53, diğer kaynaklar %45 tuttu (diğerleri daha çok paylaşılıyor: %0,61'e karşı %0,10).
-   → Stokta Konuşanlar'ı kaynağı yüzünden geriye atma, hikâyesine bak. Üretim açılırsa kullanıcı kuralı geçerli: **yeni Konuşanlar kesiti yok.**
-6. **Düzeltme: saat belirleyici görünmüyor.** 10.12'den beri ort. tutma 12:00 %52, 18:00 %50, 20:00 %50; medyan erişim 2.119 / 1.808 / 3.934 (her yuva n=7).
-   "20:00 en zayıf" dersi iptal: 043 ve 035 orada iyi gitti. Hafta sonu medyanı (3.934) hafta içinden (1.808) yüksek ama n=7.
-   → **Deneme:** güçlü bölümleri üç yuvaya dengeli dağıt, en güçlü altısı hafta sonuna; 24.12'de yeniden karşılaştır.
-7. **Yorum hâlâ yok (016: 55, kalan 33 bölüm 0–5).** Genel "sen olsan ne derdin?" çalışmıyor. → Üretim açılınca soru tek kelimeyle cevaplanabilsin:
-   "Ehliyeti kaçıncıda aldın? 👇", "Nerede askerlik yaptın? 👇".
+1. **Erişimi en net tutma açıklıyor: eşik ~%57.** Tutması ≥ %57 olan 15 bölümün medyan erişimi 8.702; %50'nin altındaki 17 bölümünki 1.820 (4,8 kat).
+   066 dün %62 tutmayla 16,9 bin aldı; 035 hiç paylaşılmadan %68'le 11,2 bine çıktı.
+   → Stok sırasında ve üretim açılınca jüride ilk soru: "İzleyici sonucu öğrenmek için sonuna kadar bekler mi?" Tek olay, tek soru, sonda cevap.
+2. **Kaynak değil kanca belirliyor; stand-up da düz olay kancasıyla patlıyor.** @tuzbiberstandup 7 bölüm: düz absürt sonuç kancalı 066 (%62, 16,9 bin) ve 064 (%61, 8 bin, P+K %1,37);
+   "…?!" kancalı 067 (%37), 069 (%45), 071 (%35, @standupfalan). 10.12'den beri tüm hesapta soru kancası 9 bölüm ort. %46, düz olay 19 bölüm ort. %53.
+   → 1. satır kişi + durum, 2. satır **imkânsız/tuhaf somut sonuç** ("ÖLÜ DİRİLDİ!", "ARABASI BU SAYEDE SATILDI!"). "Ne dedi / tepkisi / tuttu mu?" yok.
+3. **45 sn altı bölümler keşfete çıkmıyor.** < 40 sn olan 14 bölümün medyan erişimi ~1.600; 45–75 sn olanlarınki ~5.400. 053 (26 sn) %53 tuttuğu hâlde 2,2 bin'de kaldı.
+   Kısa videoda yüksek tutma oranı yetmiyor, toplam izlenme süresi az kalıyor. → Sabit kural 9 güncellendi: hedef **45–57 sn**; stoktaki 30–36 sn'lik bölümler (038, 034, 055, 057, 029) hafta içi yuvalarına.
+4. **Araç/yol, askerlik ve "köy/aile absürdü" en geniş konular.** Araç n=6 medyan ~10.900 (030 dün yine 10 bin; somut olay: sürttüğü araba sunucununmuş), askerlik n=5 medyan 8.043,
+   066 ölüm/köy absürdü 16,9 bin. Tüm hesap medyanı ~2.400. → Stoktaki araç bölümleri (025, 032, 026, 027) hafta sonu ve Pazartesi öğlesine, art arda değil.
+5. **Aşk/tanışma tek başına taşımıyor.** 054 (doktor + tanışma) 020'nin formülünü tekrarlayamadı: %45, 1,4 bin, P+K %0,14. 8 aşk bölümünün ort. tutması %57'ye düştü; iyi gidenler (023, 022, 020)
+   **beklenmedik bir yerde/kişiyle** (kendi düğünü, Konuşanlar'dan öğrenmek, 112 hattı) olanlar. → Stokta ilişki bölümleri çok (≈12/23): art arda koyma, tahmin edilebilir tanışma hikâyelerini geriye al.
+6. **Meslek içi dil paylaştırıyor (P+K), tutma ise erişimi büyütüyor.** P+K > %3: 016, 047 çağrı merkezi, 069 hostes, 020 112. 069 %45 tutmada kaldığı için 3,9 bin'de durdu.
+   → İkisini birden arayan: meslek içinden anlatılan + düz absürt sonuç. Üretim açılırsa jüride "Kitle" ≥ 8 yalnız anlatan o mesleğin içindeyse.
+7. **Saat hâlâ belirleyici değil; 21:00 yeni yuva, ölçülecek.** 10.12'den beri ort. tutma 12:00 %52 (n=8), 15:00 %51 (n=3), 18:00 %51 (n=8), 20:00 %50 (n=7).
+   Hafta sonu medyan erişimi 3.961 (n=7), hafta içi 2.195 (n=21). Yorum hâlâ yok (016: 55, kalanlar 0–5).
+   → En güçlüler Cumartesi/Pazar'a, her gün bir güçlü bölüm 21:00'e (yeni yuva testi). Üretim açılınca yorum sorusu tek kelimeyle cevaplanabilsin: "Ehliyeti kaçıncıda aldın? 👇".
 
-**Bu hafta ölçülecek:** (a) 030, 025, 032, 027 araç hikâyeleri ≥ %57 tutuyor mu; (b) 054 (doktor + tanışma) 020'nin paylaşımına yaklaşıyor mu;
-(c) aşk/düğün bölümleri (029, 042, 026) %58 ortalamayı koruyor mu; (d) 20:00 yuvası 12 ve 18 ile eşit kalıyor mu.
+**Bu hafta ölçülecek:** (a) 21:00 yuvası 12/15/18 ile eşit mi (24.12'de 6+ veriyle karşılaştır); (b) araç bölümleri 025, 032, 026, 027 ≥ %57 tutuyor mu;
+(c) 45 sn altı stok bölümleri (029, 055, 038, 034, 057) 2 bin'i geçebiliyor mu; (d) 062 ve 061 (@tuzbiberstandup) 064/066'nın %61'ine yaklaşıyor mu.
+**Not:** 072–080 vektör bölümlerinde `STOK_ONAYLI` yok; kullanıcı ana sohbette onaylayana kadar stok sırasına girmezler. Mevcut stok (23) Çarşamba 23.12 akşamı biter.
 
 ### Av listesi (Trend Avcısı — üretim yeniden açılırsa)
-_Şu an yeni üretim YOK (kullanıcı isteği 12.12). Açılınca Konuşanlar ve polis/memur diyaloğu YOK. Aranan: tek olay + somut tuhaf sonuç:_
-- **Araç/ehliyet/yol olayları (040, 035 formülü):** "ehliyet sınavı anısı komik", "araba satarken başıma gelen", "arabayı nereye park ettiğimi unuttum komik"; kaza görüntüsü yok.
-- **Askerlik ortak anları (016 formülü):** TikTok @asker.kolisi, @tuzbiberstandup 🎤 "içtima", "nöbet", "komutan"; "acemi birlikte başıma gelen".
-- **Mesleğin içinden anlatanlar (069, 020, 047 formülü):** "hostes anısı komik", "hemşire nöbet anısı", "çağrı merkezinde çalışırken", "kuryeyken başıma gelen".
-- **Yayıncının kendi başından geçeni anlattığı kesitler (040 formülü):** @swift.hoteltr ve "yayıncı anısını anlatıyor komik"; tepki/oyun kesiti değil, anı.
-- **Düğün/nişan aksilikleri (022 formülü):** "düğünde başıma gelen komik", "nişanda rezil oldum", "damat düğüne geç kaldı anısı".
+_Şu an yeni üretim YOK (kullanıcı isteği 12.12). Açılınca Konuşanlar ve polis/memur diyaloğu YOK. Aranan: tek olay + imkânsız/tuhaf somut sonuç, 45–57 sn:_
+- **Köy/akraba absürt anıları (066 formülü):** @tuzbiberstandup 🎤 "cenaze", "köyde başıma gelen", "dedem/amcam anısı"; "köy cenazesi komik anı", "akraba düğünü rezalet".
+- **Araç/ehliyet/yol olayları (040, 035, 030 formülü):** "ehliyet sınavı anısı komik", "araba satarken başıma gelen", "otobüs/minibüs şoförü anısı"; kaza görüntüsü yok.
+- **Askerlik ortak anları (016, 024 formülü):** TikTok @asker.kolisi, "içtima", "nöbet", "komutan cezası"; "acemi birlikte başıma gelen".
+- **Mesleğin içinden anlatanlar (047, 069, 020 formülü):** "hostes anısı komik", "hemşire nöbet anısı", "çağrı merkezinde çalışırken", "kuryeyken başıma gelen", "öğretmen sınıf anısı" (064).
+- **Yayıncının kendi başından geçeni anlattığı kesitler (040 formülü):** @swift.hoteltr derlemeleri (Htalks, Rraenee, Elraen), "yayıncı anısını anlatıyor"; tepki/oyun kesiti değil, anı.
