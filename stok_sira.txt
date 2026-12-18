@@ -6,6 +6,11 @@
 # Stokun çoğu @konusanyuzler ve ilişki konulu: aynı konu art arda gelmesin diye aile/araç/stand-up araya serpildi.
 # Cuma 18.12
 # 12:00 spor salonu + çıkma teklifi, 47 sn
+# Kullanıcı isteği 18.12: akraba / erkeklerin hâli / kadınların hâli konulu yeni eski-usul seri ÖNE alındı
+081-ayni-otel
+083-park-ettirme
+082-dayim-kaza
+084-babam-eczanede
 042-spor-salonu
 # 15:00 aile, işsiz oğul, 44 sn
 056-miami-oglan
