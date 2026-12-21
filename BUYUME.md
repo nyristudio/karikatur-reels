@@ -95,9 +95,10 @@ Gruplar küçük; konu/kanca/kaynak birbirine karışıyor: hepsi **eğilim, kes
    Saat ile kaynak karıştığı için 22–25.12'de Konuşanlar 15:00/21:00'e, diğerleri 12:00/18:00'e kondu.
 
 **Bu hafta ölçülecek:** (a) temiz açılışlı @swift.hoteltr vektörleri (072 21.12, 076 23.12, 079 24.12, 073 25.12) %50'yi geçiyor mu: geçerse sorun kaynakta değil açılışta demektir;
-(b) kalabalık açılışlı Konuşanlar (046, 037) temizlerden (056, 058, 027) düşük mü kalıyor; (c) 15:00/21:00'deki Konuşanlar tutmayı koruyor mu.
-**Kullanıcıya öneri (onay gerekir):** Stoktaki 51 bölümün 30'unda ilk saniyede fazladan yazı/balon var. Ana sohbette bu yazılar ilk 3 sn'den çıkarılıp yeniden render edilebilir;
-ses ve hikâye değişmez. Öncelik: 113, 095, 096, 101, 091, 114, 093, 104, 111. Vektörlerde kanca yazısı açık fonda zor okunuyor; arkasına kart konabilir.
+(b) açılışı temizlenen yeni seri (096, 113, 095, 101, 091, 114, 093) eski 7 bölümün %36'sını geçiyor mu; (c) 15:00/21:00'deki Konuşanlar tutmayı koruyor mu.
+**YAPILDI (21.12 öğleden sonra, kullanıcı onayıyla):** Fazladan yazılı 30 stok bölümünün hepsinde ilk 3 sn temizlendi (`araclar/acilis_temizle.py`; 077 elle).
+Yazı sahnede kalıyorsa kart kaybolunca (3,0 sn) giriyor; ses, süre ve videonun geri kalanı aynı. `hikaye.mp4` dosyaları yenilenmedi (hikâye paylaşımı kapalı).
+→ **Artık stokta kalabalık açılış yok.** Ölçüm: 21.12 21:00'den (096) sonraki yeni seri bölümlerinin tutması, eski 7 bölümün %36 medyanıyla karşılaştırılacak; %50'ye yaklaşırsa neden açılıştı.
 **Not:** Stokta 51 onaylı bölüm var; günde 4 ile 2 Ocak 18:00'de biter. Stoktaki 5 stand-up bölümü (080, 083, 084, 061, 062) sona kondu.
 
 ### Av listesi (Trend Avcısı — üretim ana sohbette açılırsa)

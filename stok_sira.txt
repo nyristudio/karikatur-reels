@@ -4,6 +4,7 @@
 # Veri (21.12, n=49): 1. saniyede kanca + altyazıdan başka YAZI/BALON olan 20 bölüm medyan %40 tutma / 1,9 bin erişim;
 #   temiz açılışlı 29 bölüm %58 / 5,7 bin. Konuşanlar içinde de aynı (%45 / %58).
 # → "temiz" = ilk saniyede yalnız kanca + altyazı. Temiz K'ler ve temiz vektörler öne alındı.
+# GÜNCEL (21.12 öğleden sonra): kalan 30 bölümün de açılışı temizlendi; artık stoktaki tüm bölümler temiz açılıyor.
 # Düzen: günde 2 Konuşanlar (K) + 2 diğer (S=@swift.hoteltr, V=@viralmasallar). Aynı hesap art arda gelmez.
 #   22.12'den itibaren K'ler 15:00/21:00'e kaydı: saat etkisi ile kaynak etkisini ayırmak için deneme. Hafta sonu yine 12:00/18:00.
 # Pazartesi 21.12
