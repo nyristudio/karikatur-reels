@@ -53,6 +53,8 @@ def init(self, src, tr, end, fix=None, start=0.0):
     E0(self, VID, p, end, fix, 0.0)
     if not TR: self.words = []
 motor.Episode.__init__ = init
+_wt = motor.Episode.wt   # yazıya dökme farkı yüzünden bulunamayan ileriki kelimeler açılışı etkilemez
+motor.Episode.wt = lambda self, tok, after=0.0, default=None: _wt(self, tok, after, max(after, 20.0) if default is None else default)
 yak = {}
 def run(ep, frame, argv): yak["f"] = frame
 motor.run = run; eski_kit.run = run; vektor_kit.run = run
