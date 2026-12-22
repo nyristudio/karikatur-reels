@@ -1,101 +1,99 @@
-# Stok yayın sırası (Büyüme Şefi, 2026-12-21; kullanıcı onayı 11.12: "daha fazla nasıl izlenecekse öyle al").
+# Stok yayın sırası (Büyüme Şefi, 2026-12-22; kullanıcı onayı 11.12: "daha fazla nasıl izlenecekse öyle al").
 # araclar/stok_sec.py önce bu listedeki ilk uygun bölümü yayınlar; listede olmayanlar sonra klasör sırasıyla gelir.
-# Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4). 51 bölüm → stok 2 Ocak 18:00'de biter.
-# Veri (21.12, n=49): 1. saniyede kanca + altyazıdan başka YAZI/BALON olan 20 bölüm medyan %40 tutma / 1,9 bin erişim;
-#   temiz açılışlı 29 bölüm %58 / 5,7 bin. Konuşanlar içinde de aynı (%45 / %58).
-# → "temiz" = ilk saniyede yalnız kanca + altyazı. Temiz K'ler ve temiz vektörler öne alındı.
-# GÜNCEL (21.12 öğleden sonra): kalan 30 bölümün de açılışı temizlendi; artık stoktaki tüm bölümler temiz açılıyor.
-# Düzen: günde 2 Konuşanlar (K) + 2 diğer (S=@swift.hoteltr, V=@viralmasallar). Aynı hesap art arda gelmez.
-#   22.12'den itibaren K'ler 15:00/21:00'e kaydı: saat etkisi ile kaynak etkisini ayırmak için deneme. Hafta sonu yine 12:00/18:00.
-# Pazartesi 21.12
-# 12:00 K temiz, aile / işsiz oğul, 44 sn
-056-miami-oglan
-# 15:00 S vektör temiz (ilk vektör ölçümü), hastane, 47 sn, jüri 52
-072-yesili-getirin-v
-# 18:00 K temiz, ayrılan çift, 41 sn
-058-silmisimdir
-# 21:00 V, telefon: yanlış kombici, 37 sn (olay ilk karede)
-096-yanlis-kombici
+# Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4). 47 bölüm → stok 2 Ocak 15:00'te biter.
+# Veri (22.12, n=53): 072 (S vektör, temiz açılış) %58 tutma / 11,2 bin erişim / %1,37 P+K: günün en iyisi.
+#   @viralmasallar (V) temiz açılışla bile %24 (096); hesap medyanı %27 (n=3). Konuşanlar (K) istikrarlı %46–56.
+# Düzen (hafta içi): 12:00 S (vektörler önce) | 15:00 K | 18:00 V (kısa olanlar önce, günde en fazla 1) | 21:00 K.
+#   Aynı hesap art arda gelmez; aşk/evlilik konuları art arda gelmez; 60 sn+ ve stand-up'lar sona.
+# Hafta sonu 26–27.12: en güçlü akraba/araç bölümleri (082 dayım kaza, 026 benzinlik gelin, 114 babam klima, 111 kız ailesi).
 # Salı 22.12
-# 12:00 S vektör temiz, babam + navigasyon (araç), 52 sn
+# 12:00 S vektör, babam + navigasyon (araç), 51 sn
 076-navigasyon-kahpe-v
-# 15:00 K temiz, araç yüzünden ayrılık, 39 sn
+# 15:00 K, araç yüzünden ayrılık, 39 sn
 027-on-koltuk-ayrilik
-# 18:00 V, anne/aile, 32 sn
+# 18:00 V, anne/aile, 32 sn (V 18:00 ölçümü)
 095-fasulyesiz-fasulye
-# 21:00 K temiz, falcı sınavı, 36 sn
+# 21:00 K, falcı sınavı, 35 sn (K 21:00 ölçümü)
 057-falci-tahmin
 # Çarşamba 23.12
-# 12:00 S, erkeklerin hâli, 37 sn, jüri 54. KULLANICI İSTEĞİ 22.12: 3D sürümü hazırlanıyor, onay bekliyor; 23.12 12:00'den ÖNE ALMA
+# 12:00 S, erkeklerin hâli, 36 sn, jüri 54. KULLANICI İSTEĞİ 22.12: 3D sürümü hazırlanıyor, onay bekliyor; 23.12 12:00'den ÖNE ALMA
 113-hanimcilik
 # 15:00 K, evlilik, 43 sn
 046-osuruk-alarm
-# 18:00 V, askerlik, 65 sn
-101-kovan-eksik
-# 21:00 K, figüran ormanda unutuldu, 77 sn
-041-figuran
-# Perşembe 24.12
-# 12:00 S vektör temiz, arkadaş/dönerci, 43 sn
-079-ayiya-koy-v
-# 15:00 K, karısına düğün yalanı (telefon), 35 sn
-029-dugun-yalani
-# 18:00 V, otel absürdü, 47 sn, jüri 53
+# 18:00 V, otel absürdü, 46 sn, jüri 53
 091-otel-cami
-# 21:00 K temiz, ünlüyle fotoğraf, 35 sn
+# 21:00 K, ünlüyle fotoğraf (otobüs), 34 sn
 055-unluyle-foto
+# Perşembe 24.12
+# 12:00 S vektör, arkadaş/dönerci, 43 sn
+079-ayiya-koy-v
+# 15:00 K, ev arkadaşı paniği, 52 sn
+033-cakmak-merve
+# 18:00 V, köy lakapları, 41 sn, jüri 53
+109-koy-lakaplari
+# 21:00 K, karısına düğün yalanı (telefon), 35 sn
+029-dugun-yalani
 # Cuma 25.12
-# 12:00 S, babam/klima (akraba), 41 sn, jüri 54
-114-dogal-klima
+# 12:00 S, pizzacı + yenge (akraba), 37 sn, jüri 53
+112-pizzaci-yenge
 # 15:00 K, kıskanç eş, 56 sn
 037-kiskanc-es
-# 18:00 V, erkek dostluğu/borç, 47 sn
+# 18:00 V, erkek dostluğu/borç, 46 sn
 093-borclu-dost
-# 21:00 S vektör temiz, eşine market şakası, 25 sn
-073-kerhane-tatlisi-v
-# Cumartesi 26.12 (hafta sonu: güçlü, temiz açılışlılar)
-# 12:00 K temiz, ev arkadaşı paniği, 52 sn
-033-cakmak-merve
-# 15:00 @semihvarol temiz, kadınların hâli, 53 sn
-035-gece-baskini
-# 18:00 K temiz, düğün + araç, 73 sn
-026-benzinlik-gelin
-# 21:00 V, köy/ev absürdü, 60 sn, jüri 54
-104-sobaya-torpil
-# Pazar 27.12
-# 12:00 K, sunucu eski eşini arıyor, 62 sn
-028-veysi-telefon
-# 15:00 S, kız ailesiyle ilk yemek (akraba), 71 sn, jüri 55
-111-taharet-muslugu
-# 18:00 K temiz, ev dizi setine kiralandı, 34 sn
-034-kiralik-yali
-# 21:00 V temiz, ağa ve toklu hesabı (köy), 68 sn
-099-toklu-hesabi
-# Pazartesi 28.12
-051-yeniden-evlilik
-112-pizzaci-yenge
+# 21:00 K (@konusanlarklip), baldız, 30 sn
 038-baldiz-kibris
-109-koy-lakaplari
-# Salı 29.12
+# Cumartesi 26.12 (hafta sonu: güçlüler)
+# 12:00 K, düğün + araç: gelin benzinlikte, 72 sn (024 gibi her 5 sn'de vuruş)
+026-benzinlik-gelin
+# 15:00 V, köy/ev absürdü, 60 sn, jüri 54
+104-sobaya-torpil
+# 18:00 S, dayım kaza (akraba + araç), 40 sn, jüri 54
 082-dayim-kaza
+# 21:00 K, boşandı-barıştı, 45 sn, jüri 53
+051-yeniden-evlilik
+# Pazar 27.12
+# 12:00 S, babam/klima (akraba), 41 sn, jüri 54
+114-dogal-klima
+# 15:00 V, askerlik, 65 sn
+101-kovan-eksik
+# 18:00 S, kız ailesiyle ilk yemek (akraba), 71 sn, jüri 55
+111-taharet-muslugu
+# 21:00 K (@konusanlarklip), ev dizi setine kiralandı, 33 sn
+034-kiralik-yali
+# Pazartesi 28.12
+# 12:00 S vektör, eşine market şakası, 25 sn
+073-kerhane-tatlisi-v
+# 15:00 K, sunucu eski eşini arıyor, 61 sn
+028-veysi-telefon
+# 18:00 V, fizik tedavi, 69 sn, jüri 54
 094-fizik-tedavi
-048-oksijen-mesaj
-100-osman-aga
-# Çarşamba 30.12 (60 sn+)
+# 21:00 @semihvarol, kadınların hâli, 52 sn
+035-gece-baskini
+# Salı 29.12
+# 12:00 S vektör, askerde ilk gece, 80 sn
 075-ilk-gece-kogus-v
+# 15:00 K, kocasının mesajı, 78 sn
+048-oksijen-mesaj
+# 18:00 V, ağa ve toklu (köy), 67 sn
+099-toklu-hesabi
+# 21:00 K, figüran ormanda unutuldu, 77 sn
+041-figuran
+# Çarşamba 30.12 (60 sn+ V'ler ve kalan S vektörler)
 103-oldum-sandim
+077-hamburger-refakat-v
+106-konusan-kedi
+080-dondurma-yaliyor-v
+# Perşembe 31.12
+100-osman-aga
+074-kofte-kalmadi-v
+105-kanal-korkulugu
+061-evlilik-teklifi
+# Cuma 1.1
+108-kopek-sikayeti
 098-salonda-nisan
 110-tavsan-bolugu
-# Perşembe 31.12 (stand-up kaynaklılar sona; kullanıcı 18.12'den beri stand-up istemiyor)
-077-hamburger-refakat-v
-102-hanife-seans
-080-dondurma-yaliyor-v
-108-kopek-sikayeti
-# Cuma 1.1
-084-babam-eczanede
-106-konusan-kedi
 083-park-ettirme
-105-kanal-korkulugu
-# Cumartesi 2.1
-074-kofte-kalmadi-v
-061-evlilik-teklifi
+# Cumartesi 2.1 (stand-up kaynaklılar sona; kullanıcı 18.12'den beri stand-up istemiyor)
+102-hanife-seans
+084-babam-eczanede
 062-otobus-dayi

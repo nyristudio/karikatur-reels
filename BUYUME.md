@@ -64,42 +64,40 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   (@anlatanadam gibi aile hikâyeleri), 4) tartışma içeren yayıncı/sokak anları.
 
 ## Güncel dersler
-_(Büyüme Şefi, 2026-12-21 sabah — veri: 50 ölçülen Reels, @cizgikesitai **610 takipçi** (20.12'de 602, +8). İzin hatası yok, insights tam.
-Hesaplar 49 bölümle yapıldı; 116 (016'nın tekrarı) ayrı tutuldu. Yeni üretim zamanlanmış görevlerde kapalı; dersler **stok sırasını** ve ana sohbetteki üretimi yönlendirir.
-Gruplar küçük; konu/kanca/kaynak birbirine karışıyor: hepsi **eğilim, kesin yasa değil**. 20.12 bölümleri < 24 saatlik.)_
+_(Büyüme Şefi, 2026-12-22 sabah — veri: 54 ölçülen Reels, @cizgikesitai **616 takipçi** (21.12'de 610, +6). İzin hatası yok, insights tam.
+Hesaplar 53 bölümle yapıldı; 116 (016'nın tekrarı) ayrı tutuldu. Yeni üretim zamanlanmış görevlerde kapalı; dersler **stok sırasını** ve ana sohbetteki üretimi yönlendirir.
+Gruplar küçük; konu/kanca/kaynak/saat birbirine karışıyor: hepsi **eğilim, kesin yasa değil**. 21.12 bölümleri < 24 saatlik.)_
 
-**20 Aralık'ın 4 bölümü (Pazar):**
+**21 Aralık'ın 4 bölümü (Pazartesi):**
 
 | Bölüm | Kaynak / konu | Süre | Tutma | Erişim | P+K / erişim | Yayın (İst.) |
 |---|---|---|---|---|---|---|
-| **032-tirda-unuttuk** | Konuşanlar, araç + kardeş | 46 | **%56** | **5.710** | %0,19 | 12:03 |
-| 115-sut-kaynatma | @swift.hoteltr, erkeklerin hâli | 49 | %39 | 1.702 | %0,35 | 15:02 |
-| 039-cimri-eniste | Konuşanlar, akraba | 55 | %51 | 3.072 | %0,42 | 18:07 |
-| 116-agaca-selam-tekrar | 016'nın tekrarı (kullanıcı isteği) | 55 | %48 | 6.888 | %0,71 | 20:59 |
+| 056-miami-oglan | Konuşanlar, aile / işsiz oğul | 44 | %46 | 2.189 | %0,37 | 12:02 |
+| **072-yesili-getirin-v** | @swift.hoteltr **vektör**, hastane, temiz açılış | 47 | **%58** | **11.242** | **%1,37** | 15:04 |
+| 058-silmisimdir | Konuşanlar, ayrılan çift | 41 | %52 | 2.096 | %0,19 | 18:04 |
+| 096-yanlis-kombici | @viralmasallar, telefon, temiz açılış | 37 | **%24** | 1.360 | %0,51 | 21:04 |
 
-1. **YENİ, en net fark: ilk saniyede üçüncü yazı olmasın.** 49 bölümün 1. saniye karesine tek tek bakıldı. Kanca kartı + altyazı dışında
-   pop yazı ("ANTALYA HİKÂYESİ") ya da konuşma/düşünce balonu olan 20 bölüm: medyan **%40 tutma, 1,9 bin erişim**; olmayan 29 bölüm: **%58, 5,7 bin**.
-   Tutması ≥ %57 olan 16 bölümün 15'i temiz açılışlı. Yalnız Konuşanlar içinde de aynı: %45 (n=7) / %58 (n=18).
-   → Üretimde ilk 3 sn'de ekranda **yalnız kanca kartı + altyazı**; pop yazı ve balon kart kaybolduktan sonra gelsin (Sabit kural 2b).
-2. **Birinci ağız serisinin (081+) zayıflığı sürüyor: n=7, medyan %36 tutma, 2,0 bin erişim; hiçbiri %45'i geçmedi.** ≤ 57 sn olmak kurtarmadı (115, 49 sn: %39).
-   7 bölümün 7'si de 1. maddedeki kalabalık açılışa sahip, yani sorun kaynak değil **açılış** olabilir; henüz ayrıştırılamadı.
-   Çoğu ayrıca "Şimdi günlerden bir gün…", "Size Antalya'yla ilgili…" gibi boş girişle başlıyor. → Üretimde ilk cümle olayın içinden.
-3. **İlk karede hikâyenin nesnesi/mekânı.** 032 tırla, 016 kışlayla, 040 ehliyet binasıyla, 030 kırmızı arabayla açılıyor (%54–59).
-   092 berber hikâyesi boş oturma odasında açıldı: %27. → Genel salon fonu yerine olayın yeri çizilsin; kanca kartı fonu ve nesneyi örtmesin.
-4. **Tutma erişimi açıyor, eşik ~%57.** ≥ %57 olan 16 bölümün medyan erişimi 8,5 bin; %50–57 olanların 2,7 bin; < %50 olanların 1,9 bin.
-5. **Süre 40–60 sn.** 40–50 sn medyan erişim 5,7 bin, 50–60 sn 4,1 bin; < 40 sn iyi tutar (%56) ama az yayılır (1,6 bin); 60 sn+ (n=4) %38 / 2,2 bin.
-   Düz olay kancası %54, soru işaretli kanca %45 tutuyor. → 60 sn'yi geçme, kancayı düz cümleyle kur.
-6. **Tekrar yayın işe yarar ama patlama getirmez.** 016 ilk seferinde 425 bin erişim aldı; tekrarı ilk 12 saatte 6,9 bin (izlenmesi hesap medyanının 2,4 katı), tutma %59 → %48.
-   Tek örnek. → Tekrar en fazla ayda bir ve yalnız kullanıcı isterse; asıl kazanç 016 türünde (askerlik, araç, akraba, meslek) yeni hikâyede.
-7. **Hafta sonu daha geniş, saat hâlâ belirsiz.** Hafta sonu medyan erişim 4,0 bin (n=21), hafta içi 2,0 bin (n=28). 10.12'den beri tutma: 12:00 %56 (n=11), 15:00 %47 (n=6), 18:00 %50 (n=11), 21:00 %39 (n=2, ikisi de yeni seri).
-   Saat ile kaynak karıştığı için 22–25.12'de Konuşanlar 15:00/21:00'e, diğerleri 12:00/18:00'e kondu.
+1. **Temiz açılış + vektör çizim işe yaradı: 072 hafta içi 15:00'te %58 tutma, 11,2 bin erişim, %1,37 P+K (günün açık ara en iyisi, hesap medyanının 5 katı).**
+   Aynı hesabın (@swift.hoteltr) kalabalık açılışlı eski usul 3 bölümü (081, 115, 097) %27–42'de kaldı. Geçen haftanın (a) sorusunun ilk cevabı: sorun kaynakta değil **açılış/çizimde**.
+   → Stoktaki 6 vektör bölümü (076, 079, 073, 075, 077, 074) her gün 12:00 yuvasında; üretim açılırsa birinci ağız anılar vektör tarzında çizilsin.
+2. **@viralmasallar açılış temizlense de tutmuyor: n=3, medyan %27 tutma (092 %27, 107 %36, 096 %24), 2,1 bin erişim.** 096'da ort. izleme 9 sn: izleyici ilk 10 sn'de gidiyor.
+   Bu hesabın anlatıcısı yavaş başlıyor ("Size bir olay anlatayım…"), olay geç geliyor. Stokta bu hesaptan 15 bölüm var.
+   → Stokta **günde en fazla 1 V**, hep 18:00'de (21:00 etkisinden ayırmak için), kısa olanlar (≤ 47 sn) önce; 60 sn+ V'ler sona.
+   Üretimde bu hesaptan yeni bölüm alma; alınacaksa ilk 5 sn'yi olayın ortasından başlat.
+3. **Konuşanlar istikrarlı ama tavanı alçak: son 6 bölüm %46–56 tutma, 2,1–5,8 bin erişim, P+K %0,2–0,4.** Paylaşılmıyor, yalnız izleniyor.
+   En iyileri yine araç/akraba (035 %68 / 11 bin, 030 %54 / 10 bin, 032 %56 / 5,8 bin). → Stokta günde 2 K (15:00/21:00), araç/akraba konulu olanlar öne; aşk/evlilik konuları art arda değil.
+4. **İlk 3 saniye kuralı geçerli** (21.12 verisi, n=49): kanca + altyazı dışında yazı/balonla açılan 20 bölüm %40 / 1,9 bin; temiz açılan 29 bölüm %58 / 5,7 bin.
+   Stokta artık kalabalık açılış yok (21.12 temizliği). İlk karede olayın yeri/nesnesi (Sabit kural 2b).
+5. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 olanların medyan erişimi ~8,5 bin, %50–57 ~2,7 bin, < %50 ~1,9 bin. 072 bunu tekrar doğruladı (%58 → 11 bin).
+6. **Süre 40–57 sn.** 60 sn+ bölümler (n=4) medyan %38 tutma; tek istisna 024 (71 sn, %60, her 5 sn'de yeni vuruş). 37 sn'lik 096 ise %24: kısa olmak tek başına kurtarmıyor, **ilk cümle** kurtarıyor.
+   → Stokta 60 sn+ bölümler (074, 098, 110, 100, 105, 108, 075, 077) haftanın sonuna; üretimde 60 sn'yi geçme, kancayı düz olay cümlesiyle kur.
+7. **Saat (17.12'den beri 4 yuva, n=5'er):** 12:00 medyan %54, 15:00 %47, 18:00 %52, 21:00 %40. 21:00'de 2 V + 1 yeni seri vardı; saat mi kaynak mı belli değil.
+   Hafta sonu erişim hâlâ ~2 kat (4,0 bin / 2,0 bin). → 21:00'e yalnız K koy (K'nin 21:00'de tutup tutmadığı ölçülecek); en güçlü S/K'ler 26–27.12 hafta sonuna.
 
-**Bu hafta ölçülecek:** (a) temiz açılışlı @swift.hoteltr vektörleri (072 21.12, 076 23.12, 079 24.12, 073 25.12) %50'yi geçiyor mu: geçerse sorun kaynakta değil açılışta demektir;
-(b) açılışı temizlenen yeni seri (096, 113, 095, 101, 091, 114, 093) eski 7 bölümün %36'sını geçiyor mu; (c) 15:00/21:00'deki Konuşanlar tutmayı koruyor mu.
-**YAPILDI (21.12 öğleden sonra, kullanıcı onayıyla):** Fazladan yazılı 30 stok bölümünün hepsinde ilk 3 sn temizlendi (`araclar/acilis_temizle.py`; 077 elle).
-Yazı sahnede kalıyorsa kart kaybolunca (3,0 sn) giriyor; ses, süre ve videonun geri kalanı aynı. `hikaye.mp4` dosyaları yenilenmedi (hikâye paylaşımı kapalı).
-→ **Artık stokta kalabalık açılış yok.** Ölçüm: 21.12 21:00'den (096) sonraki yeni seri bölümlerinin tutması, eski 7 bölümün %36 medyanıyla karşılaştırılacak; %50'ye yaklaşırsa neden açılıştı.
-**Not:** Stokta 51 onaylı bölüm var; günde 4 ile 2 Ocak 18:00'de biter. Stoktaki 5 stand-up bölümü (080, 083, 084, 061, 062) sona kondu.
+**Bu hafta ölçülecek:** (a) vektör S'ler (076 22.12, 079 24.12, 073 28.12) %55'i geçiyor mu: geçerse vektör tarzı ana tarz olur;
+(b) V'ler 18:00'de (095, 091, 109, 093) %40'ı geçiyor mu: geçmezse kalan V'ler hep sona; (c) 21:00'deki K'ler %50 tutuyor mu (saat etkisi).
+**Not:** Stokta 47 onaylı bölüm var (bugünkü 076 dahil); günde 4 ile 2 Ocak 12:00–15:00'te biter. 113, 3D sürüm onayı beklendiği için 23.12 12:00'den öne alınmadı.
+Stoktaki 5 stand-up bölümü (080, 061, 083, 084, 062) sonda.
 
 ### Av listesi (Trend Avcısı — üretim ana sohbette açılırsa)
 _Kural (CLAUDE.md 18.12): stand-up YOK, Konuşanlar sürekli değil, polis/memur tartışması YOK; halktan kişinin birinci ağızdan, kısa, absürt sonlu gerçek anısı; kaynaklar farklı hesaplardan. Hedef 45–57 sn, giriş ≤ 3 sn; ilk cümlesi olayın ortasından başlayan kaynakları seç:_
@@ -107,4 +105,5 @@ _Kural (CLAUDE.md 18.12): stand-up YOK, Konuşanlar sürekli değil, polis/memur
 - **Sokakta "başınıza gelen en komik olay" soran röportajlar:** soruyu sunucu sorar, halktan kişi birinci ağızdan anlatır (Konuşanlar'ın tuttuğu soru-cevap ritmi, ama farklı hesaplar): "sokak röportajı başıma gelen", "mikrofon uzattık anı".
 - **Askerlik birinci ağız (016, 024 formülü):** "acemi birlikte başıma gelen", "nöbette olan olay", "komutan beni yakaladı"; TikTok @asker.kolisi ve tek tek askerlik anısı anlatan hesaplar. 60 sn'yi geçenleri kırp.
 - **Araç/ehliyet/yol (035, 040, 030, 025 formülü):** "ehliyet sınavında başıma gelen", "babam araba satarken", "otostop anısı", "dolmuş şoförü anısı"; kaza görüntüsü yok.
+- **Vektör tarzına uygun, tek mekânlı birinci ağız anılar (072 formülü, %58 / 11 bin):** hastane, otel, uçak, düğün salonu gibi tek mekânda geçen, ilk cümlesi olayın içinden başlayan anılar; TikTok "hastanede başıma gelen", "refakatçiyken", "otelde başıma gelen olay". @swift.hoteltr derlemelerinde 3x üstü olanlar.
 - **Mesleğin içinden (047, 020, 069 formülü):** "kuryeyken başıma gelen", "garsonken müşteri", "hemşire nöbet anısı", "berber anısı", "banka gişesinde"; P+K en yüksek tür.
