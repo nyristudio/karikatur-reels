@@ -17,8 +17,8 @@
 # 21:00 V, telefon: yanlış kombici, 37 sn (olay ilk karede)
 096-yanlis-kombici
 # Salı 22.12
-# 12:00 S, erkeklerin hâli, 37 sn, jüri 54
-113-hanimcilik
+# 12:00 S vektör temiz, babam + navigasyon (araç), 52 sn
+076-navigasyon-kahpe-v
 # 15:00 K temiz, araç yüzünden ayrılık, 39 sn
 027-on-koltuk-ayrilik
 # 18:00 V, anne/aile, 32 sn
@@ -26,8 +26,8 @@
 # 21:00 K temiz, falcı sınavı, 36 sn
 057-falci-tahmin
 # Çarşamba 23.12
-# 12:00 S vektör temiz, babam + navigasyon (araç), 52 sn
-076-navigasyon-kahpe-v
+# 12:00 S, erkeklerin hâli, 37 sn, jüri 54. KULLANICI İSTEĞİ 22.12: 3D sürümü hazırlanıyor, onay bekliyor; 23.12 12:00'den ÖNE ALMA
+113-hanimcilik
 # 15:00 K, evlilik, 43 sn
 046-osuruk-alarm
 # 18:00 V, askerlik, 65 sn
