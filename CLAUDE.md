@@ -27,6 +27,11 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - `.github/workflows/bekci.yml` Claude'dan bağımsız çalışır: İstanbul 12:00–21:59 arasında 20 dakikada bir `yayinla.yml`'i
   tetikler, ~5,5 saatte bir kendini yeniden başlatır. Claude görevleri çalışmasa da stoktan yayın sürer. Bu dosyayı silme/kapatma.
 
+## Aynı hikâye engeli (kullanıcı isteği 2026-12-22)
+- `araclar/stok_sec.py`, yayınlanmış/reddedilmiş bir bölümle aynı kaynak ID'sini ya da neredeyse aynı kanca yazısını taşıyan
+  stok bölümünü atlar (027 = 015 tekrarı yaşandı). Bilerek yeniden yayın için klasöre `TEKRAR_IZNI` koy. Kaldırma.
+- Konuşanlar bölümleri stokta kalır (kullanıcı 22.12: "Konuşanlar bölümlerini çıkartma").
+
 ## Hikâye (kullanıcı isteği 2026-12-17)
 - **Otomatik hikâye paylaşımı KAPALI** (`araclar/instagram_yukle.py` → `HIKAYE_OTOMATIK = False`). Kullanıcı hikâyeyi
   Instagram'dan elle atar (Reels > paylaş > Hikâyene ekle) ki izleyici dokunup Reels'e gidebilsin. Açma.

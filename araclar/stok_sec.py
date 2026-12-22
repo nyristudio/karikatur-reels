@@ -44,9 +44,49 @@ if os.path.exists("stok_sira.txt"):
         if l and not l.startswith("#") and os.path.isdir(f"videolar/{l}"):
             sira.append(f"videolar/{l}/")
 sira += [d for d in sorted(glob.glob("videolar/*/")) if d not in sira]
+
+# --- Aynı hikâye kontrolü (kullanıcı isteği 2026-12-22: 027 ön koltuk, 015'in tekrarıydı) ---
+# Daha önce yayınlanmış ya da reddedilmiş bir bölümle aynı hikâye stoktan yayınlanmaz.
+# Ölçü: aynı kaynak video ID'si ya da kanca yazısında en az 4 ortak kök ve küçük kümenin %60'ı.
+# Bilerek yeniden yayın için bölüm klasörüne TEKRAR_IZNI dosyası koy.
+def _oku(d, ad):
+    try:
+        return open(d + ad, encoding="utf-8").read()
+    except Exception:
+        return ""
+
+_STOP = set("bir bu ve ile ama için gibi diye dedi neden nasıl sonra bana beni onu ona ben sen kendi bütün".split())
+def _imza(d):
+    md = _oku(d, "kaynak.md")
+    kaynak = re.search(r"^\|\s*Kaynak\s*\|([^|]*)", md, re.M)
+    kid = re.search(r"\d{15,}|reel/[A-Za-z0-9_-]+", kaynak.group(1)) if kaynak else None
+    kanca = re.search(r"Kanca yazısı\s*\|([^|]*)", md)
+    w = re.findall(r"[a-zçğıöşü0-9]+", (kanca.group(1) if kanca else "").replace("I", "ı").replace("İ", "i").lower())
+    return (kid.group(0) if kid else None), {x[:5] for x in w if (len(x) >= 3 or x.isdigit()) and x not in _STOP}
+
+_eski = [(e, *_imza(e)) for e in glob.glob("videolar/*/")
+         if os.path.exists(e + "yayin.json") or os.path.exists(e + "REDDEDILDI")]
+def ayni_hikaye(d):
+    if os.path.exists(d + "TEKRAR_IZNI"):
+        return None
+    kid, kok = _imza(d)
+    for e, ekid, ekok in _eski:
+        if e == d:
+            continue
+        if kid and kid == ekid:
+            return e
+        ort = kok & ekok
+        if kok and ekok and len(ort) >= 4 and len(ort) / min(len(kok), len(ekok)) >= 0.6:
+            return e
+    return None
+
 for d in sira:
     if os.path.exists(d + "STOK_ONAYLI") and not os.path.exists(d + "KULLANICI_ONAYI") \
             and not os.path.exists(d + "REDDEDILDI") and not os.path.exists(d + "yayin.json"):
+        e = ayni_hikaye(d)
+        if e:
+            print(f"Atlandı (aynı hikâye: {e}):", d)
+            continue
         open(d + "KULLANICI_ONAYI", "w").write(f"Kullanıcı onayı: stoktan otomatik ({now:%Y-%m-%d %H:%M})\n")
         print("Stoktan seçildi:", d)
         break
