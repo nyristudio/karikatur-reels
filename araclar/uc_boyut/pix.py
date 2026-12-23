@@ -171,6 +171,9 @@ def fabric(name, col, pat=None, pcol='#ffffff', scale=9, sheen=.5, weave=.25, ro
         r = N.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].position = .23; r.color_ramp.elements[1].position = .26
         r.color_ramp.elements[0].color = srgb(pcol); r.color_ramp.elements[1].color = srgb(col)
         L.new(src, vo.inputs['Vector']); L.new(vo.outputs['Distance'], r.inputs['Fac']); L.new(r.outputs['Color'], I['Base Color'])
+    if pat == 'check':      # kareli (poşu, gömlek)
+        ch = N.new('ShaderNodeTexChecker'); ch.inputs['Scale'].default_value = scale; ch.inputs['Color1'].default_value = srgb(col); ch.inputs['Color2'].default_value = srgb(pcol)
+        L.new(src, ch.inputs['Vector']); L.new(ch.outputs['Color'], I['Base Color'])
     if pat == 'stripe':
         w = N.new('ShaderNodeTexWave'); w.inputs['Scale'].default_value = scale; w.bands_direction = 'X'
         r = N.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].position = .78; r.color_ramp.elements[1].position = .84
