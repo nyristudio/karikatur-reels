@@ -23,9 +23,23 @@ def get(path, **params):
         return {"error": e.read().decode()[:300]}
 
 
+def son_kapak():
+    """Instagram'da son Reels'in görünen kapağını istatistik/son_kapak.jpg'ye indirir (bizim kapak.jpg çıkmış mı kontrolü)."""
+    try:
+        y = max(glob.glob("videolar/*/yayin.json"), key=lambda f: json.load(open(f)).get("zaman", "")); bolum = os.path.basename(os.path.dirname(y))
+        os.makedirs("istatistik", exist_ok=True); not_ = "istatistik/son_kapak.txt"
+        if os.path.exists(not_) and open(not_).read().strip() == bolum: return
+        u = get(json.load(open(y))["media_id"], fields="thumbnail_url").get("thumbnail_url")
+        if u:
+            open("istatistik/son_kapak.jpg", "wb").write(urllib.request.urlopen(u, timeout=60).read()); open(not_, "w").write(bolum + "\n"); print("son kapak:", bolum)
+    except Exception as e:  # noqa - kontrol hatası istatistiği durdurmaz
+        print("kapak kontrolü atlandı:", e)
+
+
 def main():
     if not TOKEN:
         print("IG_ACCESS_TOKEN yok"); return
+    son_kapak()
     acc = get(IG_USER_ID, fields="username,followers_count,media_count")
     rows = []
     for yj in sorted(glob.glob("videolar/*/yayin.json")):

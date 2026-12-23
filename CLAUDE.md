@@ -43,6 +43,13 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
   `kes='oto'` uzun susmaları kısaltır; sahne ve düzeltme saniyeleri hep ORİJİNAL videoya göre yazılır.
 - Yeni bölüm yaparken bu kiti kullan; numara vermeden önce `git pull` yap (başka sohbet de bölüm ekleyebiliyor).
 
+## Kapaklar (kullanıcı isteği 2026-12-23: "hepsine kendiyle alakalı güzel bir kapak")
+- Her bölümün `kapak.jpg`'si videodan kare DEĞİL, hikâyesine özel çizilmiş afiştir ve Reels'e kapak olarak gider (`cover_url`).
+- Tanımlar `araclar/kapak_liste.py` (tek satır: üst yazı, "başlık|*vurgulu satır*", kişiler, eşya); çizim: `python3 araclar/kapaklar.py 158`
+  (`DENE=1` → /tmp/kp'ye deneme). Yazı tipi: `araclar/fontlar/LuckiestGuy-Regular.ttf` → `~/.fonts`'a kopyala, `fc-cache -f`.
+- `animasyon.py paket/kapak` komutu eski usul kapak yazar; ardından mutlaka `kapaklar.py <no>` çalıştır. Yeni bölüme satır eklemeden stoğa alma.
+- Instagram'da görünen son kapak: `istatistik/son_kapak.jpg` (saatte bir güncellenir).
+
 ## YouTube Shorts (kullanıcı isteği, 2026-12-05)
 - Videolar YouTube'a **kullanıcı tarafından elle** yüklenir (API yüklemeleri denetimsiz projede gizliye kilitlenir).
 - Instagram'a çıkan her bölüm için `python3 araclar/youtube_metni.py videolar/<bölüm>` → `youtube.txt`; sonra
