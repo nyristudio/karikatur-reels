@@ -13,10 +13,26 @@ WD = [(0, .2, 'Adam'), (.2, .52, 'atını'), (.52, .7, 'çok'), (.7, 1.12, 'sevi
  (23.86, 24.38, 'Acı'), (24.38, 24.84, 'çekmesin'), (24.84, 25.06, 'hayvan'), (25.06, 25.44, 'boşuna.'), (25.64, 26.16, 'Öldürelim."'), (26.38, 26.9, 'Bunu'), (26.9, 27.3, 'duyan'), (27.3, 27.9, 'koyun'), (27.9, 28.66, 'koştur'), (28.66, 29.12, 'koştur'), (29.12, 29.26, 'ata'), (29.26, 29.72, 'gitmiş.'),
  (30.0, 30.64, '"Kardeş"'), (30.64, 30.94, 'demiş,'), (30.94, 31.82, '"ayağa'), (31.82, 32.36, 'kalkmazsan'), (32.36, 32.62, 'seni'), (32.62, 33.5, 'öldüreceklermiş,'), (33.5, 33.82, 'haberin'), (33.82, 34.02, 'olsun."'), (34.22, 34.72, 'At'), (34.72, 35.0, 'bunu'), (35.0, 35.46, 'duyunca'), (35.46, 36.06, 'ayaklanıyor'), (36.06, 36.26, 'abi,'), (36.26, 36.42, 'o'), (36.42, 37.06, 'can havliyle.'), (37.16, 37.56, 'Can'), (37.56, 38.02, 'korkusu.'),
  (38.16, 38.64, 'At'), (38.64, 39.2, 'ayağa'), (39.2, 40.02, 'kalkınca'), (40.02, 40.86, 'atın'), (40.86, 41.42, 'sahibi'), (41.42, 42.0, 'sevinçten'), (42.0, 43.18, 'koyunu'), (43.18, 43.68, 'kurban'), (43.68, 43.92, 'ediyor.'), (45.82, 46.72, 'Üzerine'), (46.72, 47.16, 'vazife'), (47.16, 47.54, 'olmayan'), (47.54, 47.72, 'işe'), (47.72, 48.14, 'karışma.')]
-WV = [(video_t(a), video_t(b), w) for a, b, w in WD]; CH = caption_chunks(WV)
+WV = [(video_t(a), video_t(b), w) for a, b, w in WD]; CH, _p = [], []
+for w in WV:                                   # tırnakla biten cümlede de altyazıyı böl
+    _p.append(w)
+    if w[2][-2:] in ('."', '?"'): CH += caption_chunks(_p); _p = []
+CH += caption_chunks(_p)
+CH = [(a, min(b, CH[i + 1][0]) if i + 1 < len(CH) else b, c) for i, (a, b, c) in enumerate(CH)]
 KANCA = ('KOYUN, HASTA ATI UYARDI…', 'BAŞINA GELENE BAK! 😳'.replace(' 😳', ''))
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); vg = 1 - .22 * np.clip(np.sqrt(((xx - 540) / 760) ** 2 + ((yy - 960) / 1250) ** 2) - .55, 0, 1) ** 1.4; VG = cv2.merge([(vg * 255).astype(np.uint8)] * 3)
 KES = [video_t(c) for c in (2.62, 4.72, 8.95, 10.8, 13.42, 21.95, 23.7, 26.3, 29.85, 34.12, 38.1, 42.0, 45.55)]
+
+
+# konuşma sahnesinde tek açı uzun kalmasın: konuşana yakın plan (kaynak sn, sn, yakınlık, merkez x, merkez y)
+YAKIN = [(15.5, 18.1, 1.38, .30, .36), (18.1, 20.5, 1.38, .70, .36), (25.5, 26.3, 1.45, .50, .56)]
+KES += [video_t(q) for q in (15.5, 18.1, 20.5, 25.5)]
+def yakin(x, t):
+    h, w = x.shape[:2]
+    for a, b, z, cx, cy in YAKIN:
+        if video_t(a) <= t < video_t(b):
+            cw, ch = w / z, h / z; x0 = min(max(cx * w - cw / 2, 0), w - cw); y0 = min(max(cy * h - ch / 2, 0), h - ch); return x[int(y0):int(y0 + ch), int(x0):int(x0 + cw)]
+    return x
 
 
 def kart(c, a=1., s=1.):
@@ -26,7 +42,7 @@ def kart(c, a=1., s=1.):
 
 
 def render(i, yazi=True):
-    t = i / FPS; x = cv2.imread(f'{K3}{i:04d}.jpg'); x = cv2.resize(x, (W, H), interpolation=cv2.INTER_CUBIC); b = cv2.GaussianBlur(x, (0, 0), 1.6); x = cv2.addWeighted(x, 1.5, b, -.5, 0)
+    t = i / FPS; x = cv2.imread(f'{K3}{i:04d}.jpg'); x = yakin(x, t); x = cv2.resize(x, (W, H), interpolation=cv2.INTER_LANCZOS4); b = cv2.GaussianBlur(x, (0, 0), 1.6); x = cv2.addWeighted(x, 1.5, b, -.5, 0)
     for k in KES:
         if 0 <= t - k < .16: z = 1 + .07 * (1 - (t - k) / .16) ** 2; x = cv2.warpAffine(x, np.float32([[z, 0, 540 - z * 540], [0, z, 960 - z * 960]]), (W, H), flags=cv2.INTER_LINEAR)
     x = cv2.multiply(x, VG, scale=1 / 255); buf = np.dstack([x, np.full((H, W), 255, np.uint8)]).copy(); s = cairo.ImageSurface.create_for_data(buf, cairo.FORMAT_RGB24, W, H); c = cairo.Context(s); toon.NOW = t
