@@ -16,11 +16,11 @@ CH += caption_chunks(_p)
 CH = [(a, min(b, CH[i + 1][0]) if i + 1 < len(CH) else b, c) for i, (a, b, c) in enumerate(CH)]
 KANCA = ('AĞA 100 KOYUN EMANET ETTİ…', 'ÇOBANIN HESABINA BAK!')
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); vg = 1 - .22 * np.clip(np.sqrt(((xx - 540) / 760) ** 2 + ((yy - 960) / 1250) ** 2) - .55, 0, 1) ** 1.4; VG = cv2.merge([(vg * 255).astype(np.uint8)] * 3)
-KES = [video_t(c) for c in (4.2, 5.95, 9.72, 13.55, 17.75, 22.2, 24.15, 25.15, 31.9, 39.25, 43.85, 48.35, 49.76, 54.15, 56.55, 60.35)]
+KES = [video_t(c) for c in (4.2, 5.95, 9.72, 13.55, 17.75, 22.2, 24.15, 25.15, 31.9, 39.25, 43.85, 48.35, 49.76, 54.15, 56.55, 58.1, 60.35)]
 
 
-YAKIN = []
-PAT = [(4.45, 5.9, '100!', 540, 420, 190), (20.05, 21.15, 'NASIL?', 760, 430, 120), (27.45, 30.0, '5!', 800, 560, 190), (26.0, 27.3, '1!', 800, 560, 190), (34.9, 36.75, '90!', 540, 430, 210), (41.55, 42.75, 'ŞŞŞT!', 330, 420, 120), (55.05, 56.5, '#@!%&!', 620, 400, 130)]   # ekrana patlayan yazılar (kaynak sn)
+YAKIN = [(58.1, 59.95, 1.3, .50, .40)]      # yoğurt anına yakın plan
+PAT = [(4.45, 5.9, '100!', 540, 420, 190), (20.05, 21.15, 'NASIL?', 760, 430, 120), (27.45, 30.0, '5!', 800, 330, 170), (26.0, 27.3, '1!', 800, 330, 170), (34.9, 36.75, '90!', 540, 430, 210), (41.55, 42.75, 'ŞŞŞT!', 330, 420, 120), (55.05, 56.5, '#@!%&!', 600, 300, 120)]   # ekrana patlayan yazılar (kaynak sn)
 
 
 def yakin(x, t):
@@ -51,7 +51,7 @@ def render(i, yazi=True):
         if yazi and 0 <= q and t < video_t(b): z = back_out(min(1, q / .22)); c.save(); c.translate(px, py); c.rotate(-.06); c.scale(z, z); text(c, y, 0, 0, bo, '#ffd23f', '#231a17', 22); c.restore()
     if yazi:
         c.set_source_rgb(1, .82, .25); c.rectangle(0, 0, W * t / SURE, 12); c.fill()
-        if t > SURE - 1.2: text(c, '@cizgikesitai', 540, 1500, 40, '#ffffff', '#231a17', 8)
+        if t > SURE - 1.2: text(c, '@cizgikesitai', 540, 1640, 40, '#ffffff', '#231a17', 8)
     s.flush(); return buf[..., :3]
 
 
@@ -63,6 +63,6 @@ def ses_filtre():
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'on':
         cv2.imwrite('/tmp/on.jpg', np.hstack([cv2.resize(render(int(i)), (432, 768), interpolation=cv2.INTER_AREA) for i in sys.argv[2:]])); sys.exit()
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', '1080x1920', '-r', str(FPS), '-i', '-', '-i', SRC, '-filter_complex', ses_filtre(), '-map', '0:v', '-map', '[a]', '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', f'{N / FPS:.3f}', '-movflags', '+faststart', os.path.join(B, 'video.mp4')], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', '1080x1920', '-r', str(FPS), '-i', '-', '-i', SRC, '-filter_complex', ses_filtre(), '-map', '0:v', '-map', '[a]', '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', f'{N / FPS:.3f}', '-movflags', '+faststart', os.path.join(B, 'video.mp4')], stdin=subprocess.PIPE)
     for i in range(N): p.stdin.write(render(i).tobytes())
     p.stdin.close(); sys.exit(p.wait())
