@@ -14,7 +14,7 @@
 119-askerlik-aliskanlik
 # 15:00 @swift.hoteltr
 079-ayiya-koy-v
-# 18:00 ? (yeni)
+# 18:00 @yolcubeg (yeni)
 158-yanlis-araba
 # 21:00 @hasanardakasikci
 117-at-ile-koyun
@@ -23,23 +23,23 @@
 125-sampuan-ucak
 # 15:00 ?
 029-dugun-yalani
-# 18:00 ? (yeni)
+# 18:00 @swift.hoteltr (yeni)
 161-truva-kurultay
 # 21:00 @tuzbiberstandup
 084-babam-eczanede
 # 26.12 Cmt
 # 12:00 @o.anlatiyor (yeni)
 121-pasaport-izmir
-# 15:00 ? (yeni)
+# 15:00 @midoburak (yeni)
 150-sakal-kesme
 # 18:00 ?
 033-cakmak-merve
-# 21:00 ? (yeni)
+# 21:00 @komeditcom (yeni)
 145-elim-bosta
 # 27.12 Pazar
 # 12:00 @swift.hoteltr
 073-kerhane-tatlisi-v
-# 15:00 ? (yeni)
+# 15:00 @swift.hoteltr (yeni)
 167-yetis-dede
 # 18:00 ?
 038-baldiz-kibris
@@ -50,7 +50,7 @@
 080-dondurma-yaliyor-v
 # 15:00 @swift.hoteltr (yeni)
 122-sort-sivrihisar
-# 18:00 ? (yeni)
+# 18:00 @swift.hoteltr (yeni)
 164-sahte-paris-yayini
 # 21:00 ?
 037-kiskanc-es
@@ -59,14 +59,14 @@
 130-isigi-goren
 # 15:00 @swift.hoteltr
 082-dayim-kaza
-# 18:00 ? (yeni)
+# 18:00 @o.anlatiyor (yeni)
 144-sivasa-taksi
 # 21:00 ?
 026-benzinlik-gelin
 # 30.12 Çar
 # 12:00 @gungorcebeci (yeni)
 124-dedem-cakir
-# 15:00 ? (yeni)
+# 15:00 @ibrahimselim (yeni)
 151-cerceveyi-asamadi
 # 18:00 @swift.hoteltr
 114-dogal-klima
@@ -75,11 +75,11 @@
 # 31.12 Per
 # 12:00 ?
 051-yeniden-evlilik
-# 15:00 ? (yeni)
+# 15:00 @swift.hoteltr (yeni)
 153-torpidoda-muska
 # 18:00 @swift.hoteltr
 111-taharet-muslugu
-# 21:00 ? (yeni)
+# 21:00 @o.anlatiyor (yeni)
 146-kapida-asili
 # 01.01 Cuma
 # 12:00 ?
@@ -91,7 +91,7 @@
 # 21:00 ?
 061-evlilik-teklifi
 # 02.01 Cmt
-# 12:00 ? (yeni)
+# 12:00 @gungorcebeci (yeni)
 162-pizzaci-sivaci
 # 15:00 ?
 041-figuran
@@ -104,14 +104,14 @@
 134-bosanma-selfie
 # 15:00 ?
 035-gece-baskini
-# 18:00 ? (yeni)
+# 18:00 @swift.hoteltr (yeni)
 154-yagmurda-yag-yok
 # 21:00 @komeditcom (yeni)
 126-kola-kamyonu
 # 04.01 Pzt
 # 12:00 @viralmasallar
 109-koy-lakaplari
-# 15:00 ? (yeni)
+# 15:00 @swift.hoteltr (yeni)
 165-televizyon-elektrigi
 # 18:00 ?
 028-veysi-telefon
@@ -122,12 +122,12 @@
 077-hamburger-refakat-v
 # 15:00 @o.anlatiyor (yeni)
 168-ebe-yuksel
-# 18:00 ? (yeni)
+# 18:00 @komeditcom (yeni)
 148-reyting-pazarligi
 # 21:00 ?
 048-oksijen-mesaj
 # 06.01 Çar
-# 12:00 ? (yeni)
+# 12:00 @yolcubeg (yeni)
 157-odevle-ev-temizligi
 # 15:00 @viralmasallar
 093-borclu-dost
@@ -136,22 +136,22 @@
 # 21:00 @tuzbiberstandup
 083-park-ettirme
 # 07.01 Per
-# 12:00 ? (yeni)
+# 12:00 @swift.hoteltr (yeni)
 141-taksiciyle-eglence
 # 15:00 @swift.hoteltr
 074-kofte-kalmadi-v
-# 18:00 ? (yeni)
+# 18:00 @ibrahimselim (yeni)
 152-geri-giy-gomlegi
 # 21:00 @swift.hoteltr (yeni)
 129-laptop-temizlik
 # 08.01 Cuma
 # 12:00 @viralmasallar
 091-otel-cami
-# 15:00 ? (yeni)
+# 15:00 @gungorcebeci (yeni)
 163-muska-sandilar
 # 18:00 ?
 062-otobus-dayi
-# 21:00 ? (yeni)
+# 21:00 @komeditcom (yeni)
 142-hurrem-borc
 # 09.01 Cmt
 # 12:00 @viralmasallar
@@ -160,14 +160,14 @@
 118-ucakta-isot
 # 18:00 @swift.hoteltr
 098-salonda-nisan
-# 21:00 ? (yeni)
+# 21:00 @yolcubeg (yeni)
 166-karizma-yerle-bir
 # 10.01 Pazar
 # 12:00 @o.anlatiyor (yeni)
 137-perran-otel
 # 15:00 @viralmasallar
 102-hanife-seans
-# 18:00 ? (yeni)
+# 18:00 @yolcubeg (yeni)
 155-metalci-neset-baba
 # 21:00 @viralmasallar
 103-oldum-sandim
@@ -176,14 +176,14 @@
 139-satirli-ev
 # 15:00 @viralmasallar
 106-konusan-kedi
-# 18:00 ? (yeni)
+# 18:00 @ikonvidyo (yeni)
 140-piril-kizancik
 # 21:00 @ikonvidyo (yeni)
 128-annem-okuldan-attirdi
 # 12.01 Salı
 # 12:00 @viralmasallar
 101-kovan-eksik
-# 15:00 ? (yeni)
+# 15:00 @swift.hoteltr (yeni)
 160-matador-kaybetti
 # 18:00 @viralmasallar
 099-toklu-hesabi
@@ -192,25 +192,25 @@
 # 13.01 Çar
 # 12:00 @viralmasallar
 094-fizik-tedavi
-# 15:00 ? (yeni)
+# 15:00 @gungorcebeci (yeni)
 156-dissiz-borekci
 # 18:00 @viralmasallar
 105-kanal-korkulugu
-# 21:00 ? (yeni)
+# 21:00 @komeditcom (yeni)
 143-mesir-galasi
 # 14.01 Per
 # 12:00 @o.anlatiyor (yeni)
 132-sahte-200
 # 15:00 @viralmasallar
 108-kopek-sikayeti
-# 18:00 ? (yeni)
+# 18:00 @yolcubeg (yeni)
 159-sekerli-pide
 # 21:00 @viralmasallar
 100-osman-aga
 # 15.01 Cuma
-# 12:00 ? (yeni)
+# 12:00 @magazinvole (yeni)
 147-ayakkabici-35
 # 15:00 @viralmasallar
 110-tavsan-bolugu
-# 18:00 ? (yeni)
+# 18:00 @24karee (yeni)
 149-bir-paket-sigara
