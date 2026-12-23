@@ -27,6 +27,10 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - `.github/workflows/bekci.yml` Claude'dan bağımsız çalışır: İstanbul 12:00–21:59 arasında 20 dakikada bir `yayinla.yml`'i
   tetikler, ~5,5 saatte bir kendini yeniden başlatır. Claude görevleri çalışmasa da stoktan yayın sürer. Bu dosyayı silme/kapatma.
 
+## Yayın önceliği (kullanıcı isteği 2026-12-23 15:30: "bu videoları stokta ön sıralara al")
+- `stok_sira.txt`'de **118–168 arası yeni bölümler önce**, eski stok ancak onlar bitince. Büyüme Şefi sırayı güncellerken yeni bölümleri
+  yalnız kendi içinde dizebilir; eski bölümü araya ya da öne almaz. Kodda da zorunlu: `stok_oncelik.txt` (118-168) → `araclar/stok_sec.py`.
+
 ## Aynı hikâye engeli (kullanıcı isteği 2026-12-22)
 - `araclar/stok_sec.py`, yayınlanmış/reddedilmiş bir bölümle aynı kaynak ID'sini ya da neredeyse aynı kanca yazısını taşıyan
   stok bölümünü atlar (027 = 015 tekrarı yaşandı). Bilerek yeniden yayın için klasöre `TEKRAR_IZNI` koy. Kaldırma.

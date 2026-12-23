@@ -44,6 +44,16 @@ if os.path.exists("stok_sira.txt"):
         if l and not l.startswith("#") and os.path.isdir(f"videolar/{l}"):
             sira.append(f"videolar/{l}/")
 sira += [d for d in sorted(glob.glob("videolar/*/")) if d not in sira]
+# Kullanıcı önceliği (2026-12-23 "bu videoları stokta ön sıralara al"): stok_oncelik.txt'deki numara aralıkları hep önce;
+# kendi içlerindeki sıra stok_sira.txt'den gelir. Aralık bitince eski stok normal sırasıyla sürer.
+try:
+    ARALIK = [tuple(map(int, l.split("-"))) for l in open("stok_oncelik.txt", encoding="utf-8") if re.match(r"^\d+-\d+\s*$", l)]
+except Exception:
+    ARALIK = []
+def _oncelikli(d):
+    m = re.match(r"videolar/(\d+)", d)
+    return bool(m) and any(x <= int(m.group(1)) <= y for x, y in ARALIK)
+sira.sort(key=lambda d: not _oncelikli(d))  # sort kararlı: iç sıra bozulmaz
 
 # --- Aynı hikâye kontrolü (kullanıcı isteği 2026-12-22: 027 ön koltuk, 015'in tekrarıydı) ---
 # Daha önce yayınlanmış ya da reddedilmiş bir bölümle aynı hikâye stoktan yayınlanmaz.

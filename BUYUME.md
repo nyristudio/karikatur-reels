@@ -79,7 +79,7 @@ Gruplar küçük, konu/kaynak/saat birbirine karışıyor: **eğilim, kesin yasa
 
 1. **Kaynak hesabı en güçlü belirleyici (n=56).** Konuşanlar (@konusanyuzler n=23 medyan %54 tutma / 2,4 bin erişim; @konusanlarklip n=4 %58 / 12 bin)
    > @tuzbiberstandup (n=7, %49 / 4,0 bin) > @swift.hoteltr (n=6, %41,5 / 2,2 bin; 040 ve 072 %57–58, diğer 4'ü %27–42) > **@viralmasallar (n=4, %27,5 / 1,7 bin)**.
-   → Stok sırası bu sıralamayı izler: her gün 2 Konuşanlar (15:00 ve 21:00) + 2 swift/stand-up; V'ler en sona.
+   → **Kullanıcı isteği 23.12: önce 118–168 (yeni bölümler), eski stok onlar bitince.** Eski stok kendi içinde bu sıralamayı izler; V'ler en sona.
 2. **@viralmasallar ölçümü (b) bitti: 18:00'de de tutmadı (095 %28, ort. izleme 9 sn).** Hesabın 4 bölümünün hiçbiri %40'ı geçmedi; 089/090 (@erzurumairlines, aynı tarz) %32/%40.
    Sorun anlatım hızı: olay 10. saniyeden sonra geliyor. → Stoktaki 14 V **30.12'den sonra**, kısalar önce. Üretimde bu tarzı alırsan ilk cümle olayın ortasından başlamalı; 5 sn içinde vuruş yoksa alma.
 3. **Vektör tarzı tek başına kurtarmıyor (ölçüm (a) yarı yarıya):** 072 (hastane, tek mekân) %57 / 13,7 bin; 076 (navigasyon, aynı tarz) %41 / 1,8 bin.

@@ -1,216 +1,214 @@
-# Stok yayın sırası (2026-12-23 ana sohbet: "Stokları güncelle +50 video"; Büyüme Şefi her sabah yeniden dizebilir).
-# araclar/stok_sec.py önce bu listedeki ilk uygun bölümü yayınlar; listede olmayanlar sonra klasör sırasıyla gelir.
-# Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4). 94 bölüm. Yeni kit (118–168, inkli yeni çizim) ile eski stok dönüşümlü; @viralmasallar bölümleri sonda.
-# Yeni kit ölçümü: ilk 6–8 yeni bölümün tutma ve P+K oranı eski bölümlerle karşılaştırılacak.
+# Stok yayın sırası (kullanıcı isteği 2026-12-23 15:30: yeni 51 bölüm (118–168) ÖN SIRALARDA, eskiler sonra).
+# KURAL: 118–168 bitmeden eski bölümleri araya/öne ALMA. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
+# araclar/stok_sec.py bu listedeki ilk uygun bölümü yayınlar. Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4).
 # 23.12 Çar
-# 15:00 ?
-055-unluyle-foto
+# 18:00 @midoburak
+119-askerlik-aliskanlik
+# 21:00 @yolcubeg
+158-yanlis-araba
+# 24.12 Per
+# 12:00 @komeditcom
+125-sampuan-ucak
+# 15:00 @swift.hoteltr
+161-truva-kurultay
+# 18:00 @o.anlatiyor
+121-pasaport-izmir
+# 21:00 @midoburak
+150-sakal-kesme
+# 25.12 Cuma
+# 12:00 @komeditcom
+145-elim-bosta
+# 15:00 @swift.hoteltr
+167-yetis-dede
+# 18:00 @o.anlatiyor
+133-kopek-su
+# 21:00 @swift.hoteltr
+122-sort-sivrihisar
+# 26.12 Cmt
+# 12:00 @o.anlatiyor
+130-isigi-goren
+# 15:00 @swift.hoteltr
+164-sahte-paris-yayini
+# 18:00 @o.anlatiyor
+144-sivasa-taksi
+# 21:00 @gungorcebeci
+124-dedem-cakir
+# 27.12 Pazar
+# 12:00 @ibrahimselim
+151-cerceveyi-asamadi
+# 15:00 @o.anlatiyor
+123-ablam-galada
+# 18:00 @swift.hoteltr
+153-torpidoda-muska
+# 21:00 @o.anlatiyor
+146-kapida-asili
+# 28.12 Pzt
+# 12:00 @swift.hoteltr
+120-pokemon-komsu
+# 15:00 @o.anlatiyor
+135-cicegi-yala
+# 18:00 @gungorcebeci
+162-pizzaci-sivaci
+# 21:00 @swift.hoteltr
+127-limon-tiki
+# 29.12 Salı
+# 12:00 @komeditcom
+134-bosanma-selfie
+# 15:00 @swift.hoteltr
+154-yagmurda-yag-yok
+# 18:00 @komeditcom
+126-kola-kamyonu
+# 21:00 @swift.hoteltr
+165-televizyon-elektrigi
+# 30.12 Çar
+# 12:00 @komeditcom
+131-cehennem-zebanisi
+# 15:00 @o.anlatiyor
+168-ebe-yuksel
+# 18:00 @komeditcom
+148-reyting-pazarligi
+# 21:00 @yolcubeg
+157-odevle-ev-temizligi
+# 31.12 Per
+# 12:00 @komeditcom
+136-almanya-kofte
+# 15:00 @swift.hoteltr
+141-taksiciyle-eglence
+# 18:00 @ibrahimselim
+152-geri-giy-gomlegi
+# 21:00 @swift.hoteltr
+129-laptop-temizlik
+# 01.01 Cuma
+# 12:00 @gungorcebeci
+163-muska-sandilar
+# 15:00 @komeditcom
+142-hurrem-borc
+# 18:00 @24karee
+118-ucakta-isot
+# 21:00 @yolcubeg
+166-karizma-yerle-bir
+# 02.01 Cmt
+# 12:00 @o.anlatiyor
+137-perran-otel
+# 15:00 @yolcubeg
+155-metalci-neset-baba
+# 18:00 @o.anlatiyor
+139-satirli-ev
+# 21:00 @ikonvidyo
+140-piril-kizancik
+# 03.01 Pazar
+# 12:00 @swift.hoteltr
+160-matador-kaybetti
+# 15:00 @ikonvidyo
+128-annem-okuldan-attirdi
+# 18:00 @o.anlatiyor
+138-esek-maasi
+# 21:00 @gungorcebeci
+156-dissiz-borekci
+# 04.01 Pzt
+# 12:00 @komeditcom
+143-mesir-galasi
+# 15:00 @o.anlatiyor
+132-sahte-200
+# 18:00 @yolcubeg
+159-sekerli-pide
+# 21:00 @magazinvole
+147-ayakkabici-35
+# 05.01 Salı
+# 12:00 @24karee
+149-bir-paket-sigara
+# ===== eski stok =====
+# 15:00 @hasanardakasikci
+117-at-ile-koyun
 # 18:00 @swift.hoteltr
 112-pizzaci-yenge
 # 21:00 ?
 046-osuruk-alarm
-# 24.12 Per
-# 12:00 @midoburak (yeni)
-119-askerlik-aliskanlik
-# 15:00 @swift.hoteltr
+# 06.01 Çar
+# 12:00 @swift.hoteltr
 079-ayiya-koy-v
-# 18:00 @yolcubeg (yeni)
-158-yanlis-araba
-# 21:00 @hasanardakasikci
-117-at-ile-koyun
-# 25.12 Cuma
-# 12:00 @komeditcom (yeni)
-125-sampuan-ucak
 # 15:00 ?
 029-dugun-yalani
-# 18:00 @swift.hoteltr (yeni)
-161-truva-kurultay
-# 21:00 @tuzbiberstandup
+# 18:00 @tuzbiberstandup
 084-babam-eczanede
-# 26.12 Cmt
-# 12:00 @o.anlatiyor (yeni)
-121-pasaport-izmir
-# 15:00 @midoburak (yeni)
-150-sakal-kesme
-# 18:00 ?
+# 21:00 ?
 033-cakmak-merve
-# 21:00 @komeditcom (yeni)
-145-elim-bosta
-# 27.12 Pazar
+# 07.01 Per
 # 12:00 @swift.hoteltr
 073-kerhane-tatlisi-v
-# 15:00 @swift.hoteltr (yeni)
-167-yetis-dede
-# 18:00 ?
+# 15:00 ?
 038-baldiz-kibris
-# 21:00 @o.anlatiyor (yeni)
-133-kopek-su
-# 28.12 Pzt
-# 12:00 @tuzbiberstandup
+# 18:00 @tuzbiberstandup
 080-dondurma-yaliyor-v
-# 15:00 @swift.hoteltr (yeni)
-122-sort-sivrihisar
-# 18:00 @swift.hoteltr (yeni)
-164-sahte-paris-yayini
 # 21:00 ?
 037-kiskanc-es
-# 29.12 Salı
-# 12:00 @o.anlatiyor (yeni)
-130-isigi-goren
-# 15:00 @swift.hoteltr
+# 08.01 Cuma
+# 12:00 @swift.hoteltr
 082-dayim-kaza
-# 18:00 @o.anlatiyor (yeni)
-144-sivasa-taksi
-# 21:00 ?
+# 15:00 ?
 026-benzinlik-gelin
-# 30.12 Çar
-# 12:00 @gungorcebeci (yeni)
-124-dedem-cakir
-# 15:00 @ibrahimselim (yeni)
-151-cerceveyi-asamadi
 # 18:00 @swift.hoteltr
 114-dogal-klima
-# 21:00 @o.anlatiyor (yeni)
-123-ablam-galada
-# 31.12 Per
-# 12:00 ?
-051-yeniden-evlilik
-# 15:00 @swift.hoteltr (yeni)
-153-torpidoda-muska
-# 18:00 @swift.hoteltr
-111-taharet-muslugu
-# 21:00 @o.anlatiyor (yeni)
-146-kapida-asili
-# 01.01 Cuma
-# 12:00 ?
-034-kiralik-yali
-# 15:00 @o.anlatiyor (yeni)
-135-cicegi-yala
-# 18:00 @swift.hoteltr (yeni)
-120-pokemon-komsu
 # 21:00 ?
-061-evlilik-teklifi
-# 02.01 Cmt
-# 12:00 @gungorcebeci (yeni)
-162-pizzaci-sivaci
+051-yeniden-evlilik
+# 09.01 Cmt
+# 12:00 @swift.hoteltr
+111-taharet-muslugu
 # 15:00 ?
+034-kiralik-yali
+# 18:00 ?
+061-evlilik-teklifi
+# 21:00 ?
 041-figuran
-# 18:00 @swift.hoteltr (yeni)
-127-limon-tiki
-# 21:00 @swift.hoteltr
+# 10.01 Pazar
+# 12:00 @swift.hoteltr
 075-ilk-gece-kogus-v
-# 03.01 Pazar
-# 12:00 @komeditcom (yeni)
-134-bosanma-selfie
 # 15:00 ?
 035-gece-baskini
-# 18:00 @swift.hoteltr (yeni)
-154-yagmurda-yag-yok
-# 21:00 @komeditcom (yeni)
-126-kola-kamyonu
-# 04.01 Pzt
-# 12:00 @viralmasallar
+# 18:00 @viralmasallar
 109-koy-lakaplari
-# 15:00 @swift.hoteltr (yeni)
-165-televizyon-elektrigi
-# 18:00 ?
+# 21:00 ?
 028-veysi-telefon
-# 21:00 @komeditcom (yeni)
-131-cehennem-zebanisi
-# 05.01 Salı
+# 11.01 Pzt
 # 12:00 @swift.hoteltr
 077-hamburger-refakat-v
-# 15:00 @o.anlatiyor (yeni)
-168-ebe-yuksel
-# 18:00 @komeditcom (yeni)
-148-reyting-pazarligi
-# 21:00 ?
+# 15:00 ?
 048-oksijen-mesaj
-# 06.01 Çar
-# 12:00 @yolcubeg (yeni)
-157-odevle-ev-temizligi
-# 15:00 @viralmasallar
+# 18:00 @viralmasallar
 093-borclu-dost
-# 18:00 @komeditcom (yeni)
-136-almanya-kofte
 # 21:00 @tuzbiberstandup
 083-park-ettirme
-# 07.01 Per
-# 12:00 @swift.hoteltr (yeni)
-141-taksiciyle-eglence
-# 15:00 @swift.hoteltr
+# 12.01 Salı
+# 12:00 @swift.hoteltr
 074-kofte-kalmadi-v
-# 18:00 @ibrahimselim (yeni)
-152-geri-giy-gomlegi
-# 21:00 @swift.hoteltr (yeni)
-129-laptop-temizlik
-# 08.01 Cuma
-# 12:00 @viralmasallar
+# 15:00 @viralmasallar
 091-otel-cami
-# 15:00 @gungorcebeci (yeni)
-163-muska-sandilar
 # 18:00 ?
 062-otobus-dayi
-# 21:00 @komeditcom (yeni)
-142-hurrem-borc
-# 09.01 Cmt
-# 12:00 @viralmasallar
+# 21:00 @viralmasallar
 104-sobaya-torpil
-# 15:00 @24karee (yeni)
-118-ucakta-isot
-# 18:00 @swift.hoteltr
+# 13.01 Çar
+# 12:00 @swift.hoteltr
 098-salonda-nisan
-# 21:00 @yolcubeg (yeni)
-166-karizma-yerle-bir
-# 10.01 Pazar
-# 12:00 @o.anlatiyor (yeni)
-137-perran-otel
 # 15:00 @viralmasallar
 102-hanife-seans
-# 18:00 @yolcubeg (yeni)
-155-metalci-neset-baba
-# 21:00 @viralmasallar
+# 18:00 @viralmasallar
 103-oldum-sandim
-# 11.01 Pzt
-# 12:00 @o.anlatiyor (yeni)
-139-satirli-ev
-# 15:00 @viralmasallar
+# 21:00 @viralmasallar
 106-konusan-kedi
-# 18:00 @ikonvidyo (yeni)
-140-piril-kizancik
-# 21:00 @ikonvidyo (yeni)
-128-annem-okuldan-attirdi
-# 12.01 Salı
+# 14.01 Per
 # 12:00 @viralmasallar
 101-kovan-eksik
-# 15:00 @swift.hoteltr (yeni)
-160-matador-kaybetti
-# 18:00 @viralmasallar
+# 15:00 @viralmasallar
 099-toklu-hesabi
-# 21:00 @o.anlatiyor (yeni)
-138-esek-maasi
-# 13.01 Çar
-# 12:00 @viralmasallar
-094-fizik-tedavi
-# 15:00 @gungorcebeci (yeni)
-156-dissiz-borekci
 # 18:00 @viralmasallar
-105-kanal-korkulugu
-# 21:00 @komeditcom (yeni)
-143-mesir-galasi
-# 14.01 Per
-# 12:00 @o.anlatiyor (yeni)
-132-sahte-200
-# 15:00 @viralmasallar
-108-kopek-sikayeti
-# 18:00 @yolcubeg (yeni)
-159-sekerli-pide
+094-fizik-tedavi
 # 21:00 @viralmasallar
-100-osman-aga
+105-kanal-korkulugu
 # 15.01 Cuma
-# 12:00 @magazinvole (yeni)
-147-ayakkabici-35
+# 12:00 @viralmasallar
+108-kopek-sikayeti
 # 15:00 @viralmasallar
+100-osman-aga
+# 18:00 @viralmasallar
 110-tavsan-bolugu
-# 18:00 @24karee (yeni)
-149-bir-paket-sigara
