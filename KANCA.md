@@ -20,7 +20,9 @@ Kullanıcı isteği (2026-12-23): her şeyden önce izletecek bir kanca sistemi.
 ## Kaynak seçimi
 - Fıkrayı anlatan **gerçek insan** olacak. Stand-up gösterisi yok, yapay ses yok.
 - Yapay ses kontrolü: kelime araları tam dijital sessizlikse (-85 dB altı) ve bir hesabın bütün videolarında ses perdesi aynıysa
-  yapay sestir, alma. @hergun1fikra bu yüzden elendi (2,1 milyon izlenen videosu dahil). @can.halil25 #stendup etiketli, alma.
+  yapay sestir, alma. @hergun1fikra bu yüzden elendi (2,1 milyon izlenen videosu dahil).
+- İyi kaynak: @sarilarinmehmet (Radyo Durak Ankara programında fıkra anlatıyor, 150 video). @can.halil25 kendi telefonuna
+  anlatıyor; bazı videolarına #stendup yazsa da sahne ya da seyirci yok, kullanmadan önce görüntüye bak.
 
 ## Ölçüm
 Hedef: ortalama izleme / süre ≥ %57 (bizde erişimi açan eşik). İlk 3 sn'de düşüş varsa kartı ve ilk kareyi, ortada varsa sahne temposunu değiştir.
