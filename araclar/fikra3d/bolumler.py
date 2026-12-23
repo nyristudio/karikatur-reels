@@ -14,7 +14,7 @@ neyse birkaç | oda | dursun isaret 0 | +gazete@-.7,1.75,.42
 ardından telefonu | oda | dursun telefon 0 * | yakin
 ve demiş ki | oda | dursun telefon -.5 * ; kadin yat .75 | +yatak@.75,.62,1.2
 gezeriz yemek | oda | kadin yat -.35 | +yatak@0,.62,1.5 "NE?!"
-derken daha sonra | sokak | dursun yuru -.9..1.1 | +anahtar@.0,2.6,.4
+derken daha sonra | sokak | dursun yuru -.9..1.1 | +anahtar@.0,3.05,.4
 kadın arabanın | oda | kadin uzgun 0 | yakin
 yatağın altından | oda | kadin uzgun .4 ; | +yatak@-.6,.62,1.2
 ve adamın ne | oda | kadin dusun 0 | +gazete@.62,1.7,.42
@@ -47,7 +47,7 @@ inek binmekte | yol | inek dur 0 * | yakin "MÖÖ!"
 neyse adam | yol | dede yuru -1.5..-.75 ; inek dur .5 < |
 şöyle sağ eliyle | yol | dede isaret -.6 ; inek dur .5 < | 
 inek sakinleşmiş | yol | inek dur 0 | yakin
-adamlar hemen | yol | dursun sevinc -.7 ; inek dur .5 | +araba@.2,.55,1.4
+adamlar hemen | yol | dursun sevinc -.7 ; inek dur .5 | +araba@0,0,.9 genis
 adam gururlanmış | yol | dede sevinc 0 | yakin
 sabah namazının | yol | dede isaret 0 * | yakin
 neyse gururla | sokak | dede yuru -1.0..1.0 |
@@ -64,11 +64,11 @@ b('121-baskul', '7572665893885463815', (0, 59.0), ('KARISINA BİR HEDİYE ALDI�
 birincisi demiş | dukkan | patron anlat 0 * | yakin
 altı saniyede | dukkan | patron anlat2 0 * | "0-100"
 diğerleri | dukkan | dursun dusun ; temel dusun | "?"
-beyaz bir | yol | patron sevinc 0 * | +araba@.2,.55,1.5
+beyaz bir | yol | patron sevinc 0 * | +araba_beyaz@0,0,.9 genis
 ikinci adam | dukkan | dursun isaret 0 * | yakin
 hemen anlamışlar | dukkan | patron sasir ; temel sasir |
 yoksa ferrari | dukkan | patron sasir 0 * | yakin
-evet demiş | yol | dursun sevinc 0 * | +araba@.2,.55,1.5
+evet demiş | yol | dursun sevinc 0 * | +araba_kirmizi@0,0,.9 genis
 bu sefer | dukkan | patron dur ; temel dur 0 ; dursun dur |
 peki sen | dukkan | patron isaret * ; temel dusun |
 ben de öyle | dukkan | temel isaret 0 * | yakin
@@ -90,7 +90,7 @@ ama huylu | ev | nine kizgin 0 | yakin
 neyse bir gün | yayla | dursun yuru -1.6..-.55 ; patron yuru -.4..0.68 |
 küçük gelin | ev | kadin anlat * ; dursun dur |
 herkes gittikten | ev | kadin isaret ; nine sasir |
-bir o duvara | ev | nine sasir -1.1..1.1 | 
+bir o duvara | ev | nine sasir -.75..0.75 | 
 yanına gelince | ev | kadin kizgin ; nine sasir |
 akşam olunca | gece | dursun yuru -1.6..-.55 ; patron yuru -.4..0.68 |
 kaynana yattığı | ev | nine isaret 0 |
@@ -100,7 +100,7 @@ anama ne | ev | dursun anlat * ; kadin dur |
 küçük gelin cevap | ev | kadin dur 0 | yakin
 aman canım | ev | kadin anlat2 0 * | yakin
 sağdaki | yayla | kadin isaret 0 * |
-boynumdaki | ev | nine sasir 0 | yakin +para@.0,2.6,.4
+boynumdaki | ev | nine sasir 0 | yakin +para@.62,2.0,.35
 küçük gelinin | ev | kadin sevinc * ; nine kizgin |
 ''', {'çok çadı bir': 'Çok cadı bir', 'kaynanayı salıncağı': 'kaynanayı salıncağa', 'çocuklardan biri': 'çocuklarından biri', "kaynana'ya": 'kaynanaya'})
 
@@ -126,7 +126,7 @@ SON | kisla | asker sasir 0 | "!!!"
 b('124-sarhos-koca', '7579266421453032711', (.9, 85.4), ('KADIN BU SEFER KIZMADI…', 'ADAM NE DEDİ?'), '''
 0 | gece | dursun yuru -1.2..1.0 |
 orada tüm | dukkan | dursun otur 0 | +sise@.6,1.2,.45
-her gece yarısı | gece | dursun yuru -1.0..1.0 | +sise@0,2.6,.4
+her gece yarısı | gece | dursun yuru -1.0..1.0 | +sise@0,3.05,.4
 kapının kilidini | gece | dursun dusun 0 | +anahtar@.55,1.6,.4
 karısı da | ev | fadime kizgin ; dursun uzgun |
 sonra da her | ev | fadime kizgin 0 * | yakin
@@ -150,7 +150,7 @@ o aptal | ev | fadime kizgin 0 | yakin "!!!"
 
 b('125-nafaka', '7529564183080242450', (0, 53.2), ('HAKİM SON KEZ UYARDI…', 'ADAMIN HESABI BAŞKA!'), '''
 0 | sokak | genc sevinc ; kadin sevinc |
-aradan birkaç | sokak | kadin yuru -1.2..1.1 | +para@0,2.6,.45
+aradan birkaç | sokak | kadin yuru -1.2..1.1 | +para@0,3.05,.45
 her gün para | dukkan | kadin sevinc 0 | +para@.8,2.0,.45
 kocası kaç | ev | genc uzgun * ; kadin dur |
 bizi batıracaksın | ev | genc kizgin 0 * | yakin
@@ -255,7 +255,7 @@ binme raydan | tren | patron sasir 0 | yakin "BİNME!"
 trene binmemiş | ev | patron dusun 0 | +gazete@.7,1.8,.42
 tüyleri | ev | patron sasir 0 | yakin
 allaha şükür | ev | patron sevinc 0 |
-tam binerken yine | yol | patron isaret -.7 | +araba@.6,.55,1.4
+tam binerken yine | yol | patron isaret -.7 | +araba@0,0,.9 genis
 bu otobüse | yol | patron sasir 0 | yakin "BİNME!"
 adam dayanamamış | yol | patron kizgin 0 * | yakin
 ben senin | gokyuzu | hoca isaret 0 * | yakin
@@ -267,7 +267,7 @@ evlenirken | ev | patron kizgin * ; fadime kizgin | "!!!"
 b('131-uc-sarhos-taksi', '7688737869384420629', (0, 27.8), ('TAKSİ HİÇ GİTMEDİ…', 'LAZ TOKADI ÇAKTI!'), '''
 0 | gece | patron sevinc ; dursun dusun ; temel sevinc |
 şoför bakmış | gece | genc dusun 0 | yakin
-çalıştırmış | gece | genc isaret -.9 | +araba@.35,.55,1.4
+çalıştırmış | gece | genc isaret -.9 | +araba@0,0,.9 genis
 tamam geldik | gece | genc anlat 0 * | yakin
 birinci sarhoş | gece | patron anlat -.6 ; genc sevinc .6 | +para@0,2.3,.4
 ikincisi | gece | dursun sevinc -.6 ; genc dur .6 |
@@ -356,7 +356,7 @@ SON | ev | nine sasir ; dede sasir | "!!!"
 ''', {'iş kim yok sigaram': '"İçkim yok, sigaram', 'kahveye gismem': 'Kahveye gitmem.', 'o vardalık yapmam': 'Hovardalık yapmam,'})
 
 b('136-supermen', '7660880697787272466', (.9, 44.2), ('KARISI “SÜPERMEN” DEDİ…', 'SEBEBİNE BAK!'), '''
-0 | gece | dursun yuru -1.2..1.0 | +sise@0,2.6,.42
+0 | gece | dursun yuru -1.2..1.0 |
 üstelik | gece | dursun dusun 0 | yakin
 karısı son | ev | fadime kizgin 0 | yakin
 kocasını | ev | dursun uzgun ; fadime kizgin |
@@ -406,11 +406,11 @@ SON | cehennem | temel sasir 0 | "!!!"
 ''', {'fıçığa değdiriyorlar': 'fıçıya değdiriyorlar,', 'canlı diri diri': 'canlı canlı, diri diri', 'abi etermiş demiş': 'yaşanmaz, demiş.', 'zevani seslenmiş': 'Zebani seslenmiş:', 'bir pokun içinde': 'bir b*kun içinde', 'pokmok olabilir': 'b*k m*k olabilir', 'bitti pok yemeye': 'bitti! B*k yemeye'})
 
 b('138-turk-cehennemi', '7564773892972186887', (0, 69.8), ('İKİ CEHENNEMDEN BİRİ…', 'UYANIK YANLIŞ SEÇTİ!'), '''
-0 | yol | patron sevinc -.8 ; temel sevinc .7 | +araba@0,.55,1.5
-azrail türk | cehennem | zebani isaret 0 * | yakin
+0 | yol | patron sevinc -.8 ; temel sevinc .7 | +araba@0,0,.9 genis
+azrail türk | cehennem | hakim isaret 0 * | yakin
 fark nedir | cehennem | temel dusun ; patron dusun ; dursun dusun | "?"
-azrail avrupa | cehennem | zebani anlat 0 * | yakin
-türk cehenneminde | cehennem | zebani anlat2 0 * | +kazan@.95,.5,.7
+azrail avrupa | cehennem | hakim anlat 0 * | yakin
+türk cehenneminde | cehennem | hakim anlat2 0 * | +kazan@.95,.5,.7
 üç tanesi | cehennem | temel anlat * ; dursun sevinc ; genc sevinc |
 bir tanesi | cehennem | patron isaret 0 | yakin
 ve aradan | cehennem | patron uzgun 0 |
@@ -437,7 +437,7 @@ davetkar | dukkan | temel isaret -.7 ; kadin sevinc .7 |
 hatun gelip | dukkan | temel otur ; kadin otur |
 ancak ikisi | dukkan | temel dusun ; kadin dusun | "?"
 hatun çantasından | dukkan | kadin isaret 0 | +kagit@.75,1.9,.42
-sigara | dukkan | kadin dur 0 | +kagit@.0,2.15,.62 "SİGARA"
+sigara | dukkan | kadin dur 0 | +kagit@.72,2.0,.6
 bizim laz | dukkan | temel anlat ; kadin sevinc |
 hatun daha | dukkan | kadin isaret 0 | +sise@.75,1.9,.45
 bizimki hemen | dukkan | temel isaret 0 * | yakin
@@ -516,16 +516,16 @@ hadi hocaya | sokak | genc yuru -1.6..-.55 ; patron yuru -.4..0.68 |
 hocaya olayı | ev | genc anlat * ; hoca dur |
 hoca der | ev | hoca isaret 0 * | yakin
 hoca rüyada | gokyuzu | hoca dusun 0 | yakin
-bu adam neden | gokyuzu | hoca anlat * ; zebani dur |
-azrail der | gokyuzu | zebani anlat 0 * | yakin
+bu adam neden | gokyuzu | hoca anlat * ; hakim dur |
+azrail der | gokyuzu | hakim anlat 0 * | yakin
 hoca der | gokyuzu | hoca dusun 0 * | "?"
 allahım bana | dukkan | dede sevinc 0 * | yakin +para@.75,2.1,.4
-ve duası | gokyuzu | zebani dur ; hoca dur .7 |
+ve duası | gokyuzu | hakim dur ; hoca dur .7 |
 hoca der | gokyuzu | hoca isaret 0 * | yakin
 neden çıkmıyor | gokyuzu | hoca anlat2 0 * | "?"
 madem | gokyuzu | hoca dusun 0 * |
-azrail allahın | gokyuzu | zebani uzgun 0 * | yakin
-bilet almıyor | gokyuzu | zebani kizgin 0 * | yakin "BİLET YOK"
+azrail allahın | gokyuzu | hakim dusun 0 * | yakin
+bilet almıyor | gokyuzu | hakim anlat2 0 * | yakin "BİLET YOK"
 ölmeyim | dukkan | dede sevinc 0 | yakin
 ''', {'meçsup zanneder': 'meczup zanneder,', 'işlerinden biri': 'İçlerinden biri', "azrail'e konuşur": 'Azrail’le konuşur,', "allah'tan bir dilektir": 'Allahtan bir dilek', "allah'ım bana": 'Allahım bana', "azail allah'ın": 'Azrail, Allahın', 'ki şerefsizden ölmeyim': 'ki ş*refsiz, ölmeyim'})
 
@@ -535,14 +535,14 @@ karısının | oda | dursun kizgin -.7 ; fadime sasir .7 |
 kocaman dolabı | oda | dursun sevinc 0 | +dolap@.0,2.9,.75
 pencereden aşağı | sokak | patron sasir -.5 | +dolap@.5,2.9,.8 "!!!"
 ancak dolapla | sokak | dursun sasir 0 | +dolap@.75,2.0,.8
-öteki dünyada | gokyuzu | hoca dur 0 | 
+öteki dünyada | gokyuzu | hakim dur 0 | 
 üç tane | gokyuzu | dursun dur ; patron dur ; genc dur |
 birinci adam | gokyuzu | dursun anlat 0 | yakin
 dolabı atan | gokyuzu | dursun isaret 0 * | yakin
 ikincisi | gokyuzu | patron dur 0 | yakin
 dolabın altında | gokyuzu | patron uzgun 0 * | +dolap@.85,2.2,.5
-melek | gokyuzu | hoca dusun ; genc uzgun |
-peki sen | gokyuzu | hoca isaret 0 * | yakin
+melek | gokyuzu | hakim dusun ; genc uzgun |
+peki sen | gokyuzu | hakim isaret 0 * | yakin
 adam çekinerek | gokyuzu | genc uzgun 0 | yakin
 dolabın içindeki | gokyuzu | genc uzgun 0 * | yakin
 SON | gokyuzu | dursun kizgin ; genc sasir | "SEN MİYDİN!"
@@ -608,14 +608,14 @@ ben ilk | mahkeme | genc sevinc 0 * | yakin
 SON | mahkeme | patron sasir ; genc sevinc | "!!!"
 ''', {"atm'ye kartını takmış ve": 'ATMye kartını takmış ve', 'eksik parayı atmış': 'eksik para yatmış.', '2 ay fazla yatınca sessiz sıkmirde': 'geçen ay fazla yatınca sesiniz çıkmir de', 'figan edirsiz': 'figan edirsiz?'})
 
-b('148-yabanci-dil', '7583806742710979858', (1.2, 51.2), ('TURİST ADRES SORDU…', 'ERZURUMLU NE DEDİ?'), '''
+b('148-yabanci-dil', '7583806742710979858', (1.2, 50.28), ('TURİST ADRES SORDU…', 'ERZURUMLU NE DEDİ?'), '''
 0 | sokak | dursun dur ; genc dur |
 istanbula iş | sokak | dursun yuru -1.6..-.55 ; genc yuru -.4..0.68 |
 biraz dolaştıktan | sokak | dursun uzgun ; genc uzgun |
 ve dilenmeye | sokak | dursun dusun 0 | yakin
 bir caminin | sokak | dursun otur ; genc otur |
 dilenmeye başlamışlar | sokak | dursun otur 0 | yakin
-tam o | sokak | patron yuru -1.3..0 | +gazete@0,2.7,.35
+tam o | sokak | patron yuru -1.3..0 | +gazete@0,3.05,.35
 bir adres | sokak | patron isaret 0 * | yakin "WHERE?"
 bizim erzurumlular | sokak | dursun dusun ; genc dusun | "?"
 turist gitmiş | sokak | patron yuru -.2..1.4 |
