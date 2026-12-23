@@ -36,6 +36,13 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - **Otomatik hikâye paylaşımı KAPALI** (`araclar/instagram_yukle.py` → `HIKAYE_OTOMATIK = False`). Kullanıcı hikâyeyi
   Instagram'dan elle atar (Reels > paylaş > Hikâyene ekle) ki izleyici dokunup Reels'e gidebilsin. Açma.
 
+## Yeni çizim kiti (2026-12-23, "Stokları güncelle +50 video")
+- 118–168 arası bölümler `araclar/yeni_kit.py` ile çizildi: bölüm başına tek `animasyon.py`, sahneler `S(sn, mekân, kişiler, …)` satırları.
+  Bölüm klasöründe: `python3 animasyon.py on` (ön izleme sayfası, /tmp/on_<bölüm>.jpg), `yazi` (altyazı dökümü),
+  `paket` (video + kapak + kaynak.md + aciklama.txt + ONAYLANDI), `kapak` (yalnız kapak ve metinler).
+  `kes='oto'` uzun susmaları kısaltır; sahne ve düzeltme saniyeleri hep ORİJİNAL videoya göre yazılır.
+- Yeni bölüm yaparken bu kiti kullan; numara vermeden önce `git pull` yap (başka sohbet de bölüm ekleyebiliyor).
+
 ## YouTube Shorts (kullanıcı isteği, 2026-12-05)
 - Videolar YouTube'a **kullanıcı tarafından elle** yüklenir (API yüklemeleri denetimsiz projede gizliye kilitlenir).
 - Instagram'a çıkan her bölüm için `python3 araclar/youtube_metni.py videolar/<bölüm>` → `youtube.txt`; sonra
