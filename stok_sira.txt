@@ -1,122 +1,118 @@
 # Stok yayın sırası (kullanıcı isteği 2026-12-23 15:30: yeni 51 bölüm (118–168) ÖN SIRALARDA, eskiler sonra).
 # KURAL: 118–168 bitmeden eski bölümleri araya/öne ALMA. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
 # araclar/stok_sec.py bu listedeki ilk uygun bölümü yayınlar. Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4).
-# 23.12 Çar
-# 18:00 @midoburak
-119-askerlik-aliskanlik
-# 21:00 @yolcubeg
-158-yanlis-araba
+# Büyüme Şefi 24.12 sabah: 118–168 kendi içinde yeniden dizildi — kısa (≤57 sn) bölümler önce, 58–75 sn sonra, >75 sn en sona (158 106 sn %28 tuttu).
 # 24.12 Per
-# 12:00 @komeditcom
-125-sampuan-ucak
-# 15:00 @swift.hoteltr
-161-truva-kurultay
-# 18:00 @o.anlatiyor
+# 12:00 @swift.hoteltr — 38 sn aile; 113 (swift, 37 sn) patladı → güçlü kısa swift öğle yuvasında
+122-sort-sivrihisar
+# 15:00 @o.anlatiyor — 38 sn (15:00 medyan %54 tutma)
 121-pasaport-izmir
-# 21:00 @midoburak
+# 18:00 @komeditcom — 55 sn mahalle
+126-kola-kamyonu
+# 21:00 @midoburak — 48 sn erkeklerin hâli (21:00 en zayıf yuva: orta güçte kısa bölüm)
 150-sakal-kesme
 # 25.12 Cuma
-# 12:00 @komeditcom
-145-elim-bosta
-# 15:00 @swift.hoteltr
-167-yetis-dede
-# 18:00 @o.anlatiyor
+# 12:00 @komeditcom — mahkeme/kurum anısı (P+K türü)
+134-bosanma-selfie
+# 15:00 @o.anlatiyor
 133-kopek-su
-# 21:00 @swift.hoteltr
-122-sort-sivrihisar
-# 26.12 Cmt
-# 12:00 @o.anlatiyor
-130-isigi-goren
-# 15:00 @swift.hoteltr
-164-sahte-paris-yayini
-# 18:00 @o.anlatiyor
-144-sivasa-taksi
-# 21:00 @gungorcebeci
-124-dedem-cakir
-# 27.12 Pazar
-# 12:00 @ibrahimselim
-151-cerceveyi-asamadi
-# 15:00 @o.anlatiyor
-123-ablam-galada
-# 18:00 @swift.hoteltr
-153-torpidoda-muska
-# 21:00 @o.anlatiyor
-146-kapida-asili
-# 28.12 Pzt
-# 12:00 @swift.hoteltr
-120-pokemon-komsu
-# 15:00 @o.anlatiyor
-135-cicegi-yala
-# 18:00 @gungorcebeci
-162-pizzaci-sivaci
+# 18:00 @ikonvidyo — anne
+128-annem-okuldan-attirdi
 # 21:00 @swift.hoteltr
 127-limon-tiki
-# 29.12 Salı
-# 12:00 @komeditcom
-134-bosanma-selfie
-# 15:00 @swift.hoteltr
-154-yagmurda-yag-yok
-# 18:00 @komeditcom
-126-kola-kamyonu
-# 21:00 @swift.hoteltr
-165-televizyon-elektrigi
-# 30.12 Çar
-# 12:00 @komeditcom
+# 26.12 Cmt (hafta sonu erişim ~2x: en güçlü aile/eş bölümleri)
+# 12:00 @ibrahimselim — karı koca, erkeklerin hâli (113 formülü)
+151-cerceveyi-asamadi
+# 15:00 @o.anlatiyor — baba
+130-isigi-goren
+# 18:00 @swift.hoteltr — komşu
+120-pokemon-komsu
+# 21:00 @komeditcom — aile
 131-cehennem-zebanisi
-# 15:00 @o.anlatiyor
-168-ebe-yuksel
-# 18:00 @komeditcom
-148-reyting-pazarligi
-# 21:00 @yolcubeg
-157-odevle-ev-temizligi
-# 31.12 Per
-# 12:00 @komeditcom
-136-almanya-kofte
-# 15:00 @swift.hoteltr
-141-taksiciyle-eglence
-# 18:00 @ibrahimselim
-152-geri-giy-gomlegi
+# 27.12 Pazar
+# 12:00 @o.anlatiyor — 59/60
+135-cicegi-yala
+# 15:00 @gungorcebeci — dede
+124-dedem-cakir
+# 18:00 @o.anlatiyor — DENEME: 71 sn, 60/60; uzun ama akışlı bölüm hafta sonu tutuyor mu
+144-sivasa-taksi
 # 21:00 @swift.hoteltr
 129-laptop-temizlik
-# 01.01 Cuma
-# 12:00 @gungorcebeci
-163-muska-sandilar
-# 15:00 @komeditcom
-142-hurrem-borc
-# 18:00 @24karee
-118-ucakta-isot
-# 21:00 @yolcubeg
-166-karizma-yerle-bir
-# 02.01 Cmt
-# 12:00 @o.anlatiyor
-137-perran-otel
-# 15:00 @yolcubeg
-155-metalci-neset-baba
-# 18:00 @o.anlatiyor
-139-satirli-ev
+# 28.12 Pzt
+# 12:00 @o.anlatiyor — abla
+123-ablam-galada
+# 15:00 @swift.hoteltr
+141-taksiciyle-eglence
+# 18:00 @komeditcom
+136-almanya-kofte
 # 21:00 @ikonvidyo
 140-piril-kizancik
-# 03.01 Pazar
-# 12:00 @swift.hoteltr
-160-matador-kaybetti
-# 15:00 @ikonvidyo
-128-annem-okuldan-attirdi
-# 18:00 @o.anlatiyor
-138-esek-maasi
-# 21:00 @gungorcebeci
-156-dissiz-borekci
-# 04.01 Pzt
+# 29.12 Salı
 # 12:00 @komeditcom
-143-mesir-galasi
+148-reyting-pazarligi
 # 15:00 @o.anlatiyor
 132-sahte-200
-# 18:00 @yolcubeg
-159-sekerli-pide
-# 21:00 @magazinvole
+# 18:00 @ibrahimselim
+152-geri-giy-gomlegi
+# 21:00 @24karee
+118-ucakta-isot
+# 30.12 Çar
+# 12:00 @o.anlatiyor
+168-ebe-yuksel
+# 15:00 @magazinvole
 147-ayakkabici-35
-# 05.01 Salı
-# 12:00 @24karee
+# 18:00 @o.anlatiyor
+137-perran-otel
+# 21:00 @24karee
 149-bir-paket-sigara
+# 31.12 Per
+# 12:00 @o.anlatiyor
+138-esek-maasi
+# 15:00 @komeditcom — 62 sn (58–75 sn grubu başlıyor)
+125-sampuan-ucak
+# 18:00 @o.anlatiyor
+139-satirli-ev
+# 21:00 @komeditcom — 73 sn eş
+145-elim-bosta
+# 01.01 Cuma
+# 12:00 @komeditcom — 61 sn
+142-hurrem-borc
+# 15:00 @o.anlatiyor — 75 sn
+146-kapida-asili
+# 18:00 @komeditcom — 61 sn
+143-mesir-galasi
+# 21:00 @swift.hoteltr — >75 sn grubu başlıyor (158, 106 sn: %28 tutma)
+153-torpidoda-muska
+# 02.01 Cmt
+# 12:00 @gungorcebeci
+156-dissiz-borekci
+# 15:00 @swift.hoteltr — anne
+154-yagmurda-yag-yok
+# 18:00 @gungorcebeci
+163-muska-sandilar
+# 21:00 @yolcubeg
+157-odevle-ev-temizligi
+# 03.01 Pazar
+# 12:00 @swift.hoteltr
+167-yetis-dede
+# 15:00 @gungorcebeci — askerlik
+162-pizzaci-sivaci
+# 18:00 @swift.hoteltr
+161-truva-kurultay
+# 21:00 @yolcubeg
+155-metalci-neset-baba
+# 04.01 Pzt
+# 12:00 @swift.hoteltr
+160-matador-kaybetti
+# 15:00 @yolcubeg
+159-sekerli-pide
+# 18:00 @swift.hoteltr
+164-sahte-paris-yayini
+# 21:00 @yolcubeg
+166-karizma-yerle-bir
+# 05.01 Salı
+# 12:00 @swift.hoteltr
+165-televizyon-elektrigi
 # ===== eski stok =====
 # 15:00 @hasanardakasikci
 117-at-ile-koyun

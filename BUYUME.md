@@ -64,45 +64,42 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   (@anlatanadam gibi aile hikâyeleri), 4) tartışma içeren yayıncı/sokak anları.
 
 ## Güncel dersler
-_(Büyüme Şefi, 2026-12-23 sabah — veri: 56 ölçülen Reels, @cizgikesitai **623 takipçi** (22.12'de 616, +7). İzin hatası yok, insights tam.
-Hesaplar 116 (016 tekrarı) ve < 12 saatlik 057 hariç yapıldı. Yeni üretim zamanlanmış görevlerde kapalı; dersler **stok sırasını** ve ana sohbetteki üretimi yönlendirir.
-Gruplar küçük, konu/kaynak/saat birbirine karışıyor: **eğilim, kesin yasa değil**. 22.12 bölümleri < 24 saatlik.)_
+_(Büyüme Şefi, 2026-12-24 sabah — veri: 59 ölçülen Reels (116 tekrarı, 001 ve < 12 saatlik 057 hariç), @cizgikesitai **626 takipçi** (23.12'de 623, +3). İzin hatası yok, insights tam.
+Tutma = ort. izleme / video süresi. Yeni üretim zamanlanmış görevlerde kapalı; dersler **stok sırasını** ve ana sohbetteki üretimi yönlendirir.
+Gruplar küçük ve konu/kaynak/saat birbirine karışıyor: **eğilim, kesin yasa değil**. 23.12 bölümleri < 24 saatlik.)_
 
-**22 Aralık'ın 4 bölümü (Salı):**
+**23 Aralık'ın 4 bölümü (Çarşamba):**
 
 | Bölüm | Kaynak / konu | Süre | Tutma | Erişim | P+K / erişim | Yayın (İst.) |
 |---|---|---|---|---|---|---|
-| 076-navigasyon-kahpe-v | @swift.hoteltr **vektör**, babam + navigasyon | 52 | %41 | 1.840 | %0,38 | 12:05 |
-| **027-on-koltuk-ayrilik** | Konuşanlar, araç yüzünden ayrılık | 39 | **%53** | **6.047** | %0,25 | 15:05 |
-| 095-fasulyesiz-fasulye | @viralmasallar, anne/yemek | 32 | %28 | 1.253 | %0,64 | 18:04 |
-| 057-falci-tahmin | Konuşanlar, falcı | 36 | %30 | 194 (< 12 sa) | %0 | 21:05 |
+| **113-hanimcilik** | @swift.hoteltr, eski usul, karı koca / "dizi izleyelim" | 37 | %47 | **40.682** | **%2,1** (773 paylaşım) | 12:04 |
+| 055-unluyle-foto | Konuşanlar, ünlüyle fotoğraf | 35 | %46 | 1.312 | %0 | 15:06 |
+| 119-askerlik-aliskanlik | @midoburak, **yeni kit**, erkeklerin hâli | 51 | %29 | 1.370 | %0,29 | 18:06 |
+| 158-yanlis-araba | @yolcubeg, **yeni kit**, halktan anı | **106** | %28 | 1.159 | %0,26 | 21:05 |
 
-1. **Kaynak hesabı en güçlü belirleyici (n=56).** Konuşanlar (@konusanyuzler n=23 medyan %54 tutma / 2,4 bin erişim; @konusanlarklip n=4 %58 / 12 bin)
-   > @tuzbiberstandup (n=7, %49 / 4,0 bin) > @swift.hoteltr (n=6, %41,5 / 2,2 bin; 040 ve 072 %57–58, diğer 4'ü %27–42) > **@viralmasallar (n=4, %27,5 / 1,7 bin)**.
-   → **Kullanıcı isteği 23.12: önce 118–168 (yeni bölümler), eski stok onlar bitince.** Eski stok kendi içinde bu sıralamayı izler; V'ler en sona.
-2. **@viralmasallar ölçümü (b) bitti: 18:00'de de tutmadı (095 %28, ort. izleme 9 sn).** Hesabın 4 bölümünün hiçbiri %40'ı geçmedi; 089/090 (@erzurumairlines, aynı tarz) %32/%40.
-   Sorun anlatım hızı: olay 10. saniyeden sonra geliyor. → Stoktaki 14 V **30.12'den sonra**, kısalar önce. Üretimde bu tarzı alırsan ilk cümle olayın ortasından başlamalı; 5 sn içinde vuruş yoksa alma.
-3. **Vektör tarzı tek başına kurtarmıyor (ölçüm (a) yarı yarıya):** 072 (hastane, tek mekân) %57 / 13,7 bin; 076 (navigasyon, aynı tarz) %41 / 1,8 bin.
-   Fark konuda: 072'de ilk cümle olayın içinden ("Yeşili getirin"), 076'da kurulum uzun. → 079 (24.12) ve 073 (25.12) üçüncü/dördüncü ölçüm; ikisi de %50 altıysa vektör artık öncelik değil, eşit seçenek.
-4. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 bölümlerin medyan erişimi **8,7 bin** (n=17), %50–57 **2,9 bin** (n=12), < %50 **1,8 bin** (n=27).
-   Paylaşım+kaydetme ise konuya bağlı: meslek/kurum içinden anılar (047 %3,7, 069 %4,0, 020 %3,2, 089 %2,8) paylaşılıyor; Konuşanlar izleniyor ama paylaşılmıyor (%0,1–0,4).
-5. **İlk 3 saniye ve ilk cümle kuralı geçerli:** temiz açılış (yalnız kanca + altyazı) %58 / 5,7 bin; kalabalık açılış %40 / 1,9 bin (21.12, n=49).
-   Kısa olmak kurtarmıyor (095 32 sn %28, 096 37 sn %25); 45–57 sn ve ilk cümlesi olay olan bölümler tutuyor.
-6. **Süre 40–57 sn.** 60 sn+ bölümler medyan %38; tek istisna akışı her 5 sn'de vuruş veren 024 (71 sn, %60). → Stoktaki 60 sn+ bölümler (075, 028, 041, 077, 048, 074, 098, 062 ve uzun V'ler) 28.12'den sonra.
-7. **Saat: Konuşanlar her yuvada ~%52–56 tutuyor** (12:00 032 %56, 15:00 025/027 %55/%53, 18:00 039/058 %52); yuvalar arası farkı kaynak yaratıyor (18:00 ve 21:00'de V'ler vardı).
-   21:00'de K ölçümü (057) henüz 12 saatlik ve 194 erişimde: yarın kesinleşir. **Hafta sonu erişim ~2 kat** (medyan 4,0 bin / 2,1 bin) → en güçlü akraba/araç bölümleri 26–27.12'de.
+1. **113 hesabın 3. büyük patlaması (17,5x): ev içi karı koca hâli paylaşılıyor.** Tutma yalnız %47 iken 773 paylaşım erişimi 40 bine taşıdı: izleyici eşini/arkadaşını etiketlemek için gönderiyor.
+   Paylaşılan iki tür artık net: **"herkesin evinde olan" eş/aile hâli** (113 %2,1) ve **meslek/kurum içinden anı** (047 %3,7, 069 %4,0, 020 %3,2, 089 %2,8).
+   → Stokta karı koca/erkeklerin hâli bölümü (151) hafta sonu öğle yuvasına kondu. Bu bölümlerin açıklamasında yorum sorusu etiketletsin: "Bunu eşine/kocana gönder 😅".
+2. **Süre en net ayrıştırıcı (n=59):** 40–57 sn medyan %50 tutma / **4,1 bin** erişim; < 40 sn %54 / 1,6 bin; 58–75 sn %40 / 2,1 bin; > 75 sn **%27** (001 ve 158).
+   → 118–168 içinde ≤ 57 sn olan 29 bölüm önce (24–31.12), 58–75 sn 6 bölüm 31.12–01.01, **> 75 sn 14 bölüm (153–167, 81–124 sn) 1–5 Ocak'a**.
+   Ana sohbet üretimi yeniden açarsa bu 14 bölümü yayından önce en güçlü 45–57 sn'ye kırpmak en ucuz kazançtır.
+3. **Yeni kit (118–168) ilk iki ölçümde zayıf: 119 %29, 158 %28** (ikisi de < 15 saatlik). 158'in sorunu süre; 119 ise 51 sn ve 58/60 jüriye rağmen ort. 15 sn izlendi: kanca "Askerlik bitti ama…" yavaş açılıyor.
+   → Bugün ve yarın 8 kısa yeni kit bölümü (122, 121, 126, 150, 134, 133, 128, 127) kararı verir: medyanları %45'in altındaysa sorun kit/çizim temposunda, ana sohbete bildir.
+4. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 bölümlerin medyan erişimi **8,7 bin** (n=17), %50–57 **2,9 bin** (n=12), < %50 **1,8 bin** (n=30). Tek istisna paylaşım: 113 (%47) ve 069 (%45) paylaşımla açıldı.
+   → Üretimde iki yoldan biri şart: ya ilk cümlesi olayın içinden başlayıp %57+ tutacak, ya da paylaşılacak (eş/aile hâli, meslek içi).
+5. **Saat:** 12:00 ve 15:00 medyan **%54** tutma (n=15 / 11), 18:00 %47 (n=14), **21:00 %38** (n=6, en zayıf). **Hafta sonu** erişim ~2x (medyan 4,0 bin / 2,0 bin), tutma %55 / %47.
+   → Güçlü kısa bölümler 12:00/15:00 ve 26–27.12'de; 21:00'e orta güçte kısa bölüm.
+6. **Kaynak ve kanca:** Konuşanlar (soru-cevap ritmi, ilk cümle olay) medyan %54; eski usul halktan anılar (@viralmasallar, @swift.hoteltr) %34, "Sonuç ipucu kancası" (… ALTINDA DEV CİN!) ile açılanlar çoğunlukla %40 altı.
+   Kalıcı kural geçerli: ilk 3 sn yalnız kanca + altyazı (temiz açılış %58 / kalabalık %40). Kancada sonucu ima etmek yetmiyor; **ilk konuşulan cümle olayın ortasından** başlamalı.
+7. **Stok:** 91 onaylı bölüm (49 yeni + 42 eski). Günde 4 ile yeni blok 05.01 12:00'de, tüm stok ~16 Ocak'ta biter. Eski stok sırası değişmedi (kullanıcı kuralı 23.12).
 
-**Bu hafta ölçülecek:** (a) vektör 079 (24.12 12:00) ve 073 (25.12 12:00) %50'yi geçiyor mu; (b) 21:00'deki K'ler (046, 033, 037, 051) %50 tutuyor mu (057'nin düşüklüğü saat mi, konu mu);
-(c) stand-up bölümleri (084, 080, 061) 18:00'de %49 hesap medyanını tutturuyor mu (V yuvasının yerine geçtiler).
-**Not:** Stokta 43 onaylı bölüm var (bugünkü 113 dahil); günde 4 ile **2 Ocak 18:00'de biter**. Üretim kapalı kaldıkça 3 Ocak'tan itibaren yayın durur: kullanıcı ana sohbette yeni üretim açmalı
-(tercihen Konuşanlar-benzeri soru-cevap ritminde ama farklı hesaplardan, birinci ağız, 45–57 sn). 113, 3D sürüm onayı beklendiği için 23.12 12:00'de bırakıldı.
+**Bu hafta ölçülecek:** (a) yeni kitin kısa bölümleri (24–25.12) %45'i geçiyor mu; (b) 151 (karı koca, 26.12 12:00) 113'ü tekrarlayıp P+K %1'i geçiyor mu;
+(c) **deneme:** 144-sivasa-taksi (71 sn, 60/60) 27.12 18:00'de: akışlı uzun bölüm hafta sonu %45 tutarsa 58–75 sn grubu öne alınabilir.
 
 ### Av listesi (Trend Avcısı — üretim ana sohbette açılırsa)
 _Kural (CLAUDE.md 18.12): stand-up YOK, Konuşanlar sürekli değil, polis/memur tartışması YOK; halktan kişinin birinci ağızdan, kısa, absürt sonlu gerçek anısı; kaynaklar farklı hesaplardan. Hedef 45–57 sn, giriş ≤ 3 sn; ilk cümlesi olayın ortasından başlayan kaynakları seç:_
-- **Akraba/aile/köy rezaletleri (kullanıcı önceliği; 066 köy hikâyesi 23 bin erişim):** TikTok "köyde başıma gelen", "ineği satarken", "eniştem", "kayınpederim", "kaynanam başıma gelen", "bayram ziyareti rezalet", "akraba düğünü olay"; @anlatanadam benzeri aile anlatıcıları.
-- **Sokakta "başınıza gelen en komik olay" soran röportajlar:** soruyu sunucu sorar, halktan kişi birinci ağızdan anlatır (Konuşanlar'ın tuttuğu soru-cevap ritmi, ama farklı hesaplar): "sokak röportajı başıma gelen", "mikrofon uzattık anı".
-- **Askerlik birinci ağız (016, 024 formülü):** "acemi birlikte başıma gelen", "nöbette olan olay", "komutan beni yakaladı"; TikTok @asker.kolisi ve tek tek askerlik anısı anlatan hesaplar. 60 sn'yi geçenleri kırp.
-- **Araç/ehliyet/yol (035, 040, 030, 025 formülü):** "ehliyet sınavında başıma gelen", "babam araba satarken", "otostop anısı", "dolmuş şoförü anısı"; kaza görüntüsü yok.
-- **Vektör tarzına uygun, tek mekânlı birinci ağız anılar (072 formülü, %58 / 11 bin):** hastane, otel, uçak, düğün salonu gibi tek mekânda geçen, ilk cümlesi olayın içinden başlayan anılar; TikTok "hastanede başıma gelen", "refakatçiyken", "otelde başıma gelen olay". @swift.hoteltr derlemelerinde 3x üstü olanlar.
-- **Mesleğin içinden (047, 020, 069 formülü):** "kuryeyken başıma gelen", "garsonken müşteri", "hemşire nöbet anısı", "berber anısı", "banka gişesinde"; P+K en yüksek tür.
-- **Kurum/hizmet hattı ses kayıtları (047 çağrı merkezi %3,7 P+K, 069 türbülans anonsu %4,0):** "müşteri hizmetleri komik konuşma", "operatörle kavga ses kaydı", "pilot anonsu komik", "kargo şubesi tartışma"; polis/memur hariç. En çok paylaşılan tür; 45–57 sn kes.
+- **Karı koca / erkeklerin hâli (113 formülü, 773 paylaşım):** TikTok "kocam dizi izlerken", "eşimle market alışverişi", "kocam hasta olunca", "karım alışverişe çıkınca", "erkekler evde"; çiftlerin kendi anlattığı kısa ev içi anılar.
+- **Akraba/aile/köy rezaletleri (kullanıcı önceliği; 066 23 bin erişim):** "kaynanam başıma gelen", "eniştem", "bayram ziyareti rezalet", "akraba düğünü olay", "köyde başıma gelen".
+- **Mesleğin içinden + kurum/hizmet hattı (047, 069, 020: P+K %3–4):** "kuryeyken başıma gelen", "garsonken müşteri", "hemşire nöbet anısı", "müşteri hizmetleri komik konuşma", "pilot anonsu komik"; polis/memur hariç.
+- **Sokakta "başınıza gelen en komik olay" röportajları:** Konuşanlar'ın tutan soru-cevap ritmi ama farklı hesaplar: "sokak röportajı başıma gelen", "mikrofon uzattık anı".
+- **Askerlik birinci ağız (016, 024 formülü):** "acemi birlikte başıma gelen", "nöbette olan olay"; TikTok @asker.kolisi ve tek tek anlatan hesaplar; 60 sn'yi geçenleri kırp.
