@@ -9,6 +9,21 @@ IST = timezone(timedelta(hours=3))
 SLOTS = [12, 15, 18, 21]
 now = datetime.now(IST)
 today = now.strftime("%Y-%m-%d")
+# Tek günlük istisnalar (yayin_istisna.txt): "2026-12-24 21 ATLA" o yuvayı kaldırır, "2026-12-25 10 EK <bölüm>" o güne yuva ekler
+# ve o bölümü öne alır. Günü geçen satırların etkisi yoktur.
+EK = []
+if os.path.exists("yayin_istisna.txt"):
+    for l in open("yayin_istisna.txt", encoding="utf-8"):
+        m = re.match(r"^(\d{4}-\d{2}-\d{2})\s+(\d{1,2})\s+(ATLA|EK)(?:\s+(\S+))?\s*$", l.strip())
+        if not m or m.group(1) != today:
+            continue
+        h = int(m.group(2))
+        if m.group(3) == "ATLA":
+            SLOTS = [x for x in SLOTS if x != h]
+        else:
+            SLOTS = sorted(set(SLOTS) | {h})
+            if m.group(4):
+                EK.append(f"videolar/{m.group(4)}/")
 due = sum(1 for h in SLOTS if now.hour >= h)
 
 done, last = 0, None
@@ -54,6 +69,7 @@ def _oncelikli(d):
     m = re.match(r"videolar/(\d+)", d)
     return bool(m) and any(x <= int(m.group(1)) <= y for x, y in ARALIK)
 sira.sort(key=lambda d: not _oncelikli(d))  # sort kararlı: iç sıra bozulmaz
+sira.sort(key=lambda d: d not in EK)  # bugüne özel eklenen bölüm en önde
 
 # --- Aynı hikâye kontrolü (kullanıcı isteği 2026-12-22: 027 ön koltuk, 015'in tekrarıydı) ---
 # Daha önce yayınlanmış ya da reddedilmiş bir bölümle aynı hikâye stoktan yayınlanmaz.

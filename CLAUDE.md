@@ -34,6 +34,10 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - **2026-12-24 13:09 ("bunları da depoya at, öne çek"):** 169–177 (halktan sesli 3D bölümler) `stok_sira.txt`'nin en başında; 118–168 onlardan sonra gelir.
   Büyüme Şefi 169–177 bitmeden araya bölüm almaz. 3D bölüm kapağı: `araclar/kapak3d.py` (yazı düzeni 2D afişlerle aynı); `kapaklar.py` bu bölümlerde çalıştırılmaz.
 
+## Tek günlük yayın değişikliği (2026-12-24)
+- Kullanıcı "bu akşamkini yayınlama, yarın sabah yayınla" gibi bir şey derse `yayin_istisna.txt`'ye satır ekle:
+  `2026-12-24 21 ATLA` (yuvayı atla), `2026-12-25 10 EK 176-tiklim-tiklim` (o güne yuva ekle, 10:00'dan erken olmasın). Atlanan yuvayı telafi etme.
+
 ## Aynı hikâye engeli (kullanıcı isteği 2026-12-22)
 - `araclar/stok_sec.py`, yayınlanmış/reddedilmiş bir bölümle aynı kaynak ID'sini ya da neredeyse aynı kanca yazısını taşıyan
   stok bölümünü atlar (027 = 015 tekrarı yaşandı). Bilerek yeniden yayın için klasöre `TEKRAR_IZNI` koy. Kaldırma.

@@ -3,6 +3,7 @@ name: Yayın bekçisi
 # Claude'dan ve GitHub'ın geciken zamanlayıcısından bağımsız yayın (kullanıcı isteği 2026-12-13:
 # "limit dolsa bile videolar atılmaya devam etsin").
 # Bekçi ~5,5 saat çalışır; İstanbul 12:00–21:59 arasında her 20 dakikada bir yayinla.yml'i tetikler
+# (10:00–12:00 arası yalnız yayin_istisna.txt'deki sabah yuvaları için; stok_sec.py saati gelmemişse bir şey yapmaz)
 # (araclar/stok_sec.py aynı yuvayı iki kez yayınlamaz), süresi dolunca kendini yeniden başlatır.
 # GITHUB_TOKEN ile yapılan workflow_dispatch yeni çalışma başlatabilir (GitHub'ın tanımlı istisnası).
 # Zincir koparsa aşağıdaki zamanlayıcılar (gecikse bile) bekçiyi yeniden başlatır.
@@ -56,7 +57,7 @@ jobs:
           while [ $(( $(date +%s) - bas )) -lt $sure ]; do
             sleep 60
             h=$((10#$(TZ=Europe/Istanbul date +%H))); m=$((10#$(TZ=Europe/Istanbul date +%M)))
-            if [ $h -ge 12 ] && [ $h -le 21 ] && { [ $m -eq 1 ] || [ $m -eq 21 ] || [ $m -eq 41 ]; }; then
+            if [ $h -ge 10 ] && [ $h -le 21 ] && { [ $m -eq 1 ] || [ $m -eq 21 ] || [ $m -eq 41 ]; }; then
               tetikle
               sleep 60
             fi

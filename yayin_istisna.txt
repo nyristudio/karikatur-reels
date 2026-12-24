@@ -1,0 +1,4 @@
+# Tek günlük yayın istisnaları (araclar/stok_sec.py okur; günü geçen satırın etkisi yoktur)
+# Kullanıcı isteği 2026-12-24 19:10: "Saat 9'da yayınlanacak videoyu bugün yayına alma, onu yarın sabah al. Ben kendim başka bir video paylaştırdım."
+2026-12-24 21 ATLA
+2026-12-25 10 EK 176-tiklim-tiklim
