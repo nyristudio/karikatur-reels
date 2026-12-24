@@ -1,7 +1,27 @@
 # Stok yayın sırası (kullanıcı isteği 2026-12-23 15:30: yeni 51 bölüm (118–168) ÖN SIRALARDA, eskiler sonra).
-# KURAL: 118–168 bitmeden eski bölümleri araya/öne ALMA. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
+# KURAL (2026-12-24): önce 169–177, sonra 118–168. İkisi bitmeden eski bölümleri araya/öne ALMA. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
 # araclar/stok_sec.py bu listedeki ilk uygun bölümü yayınlar. Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4).
 # Büyüme Şefi 24.12 sabah: 118–168 kendi içinde yeniden dizildi — kısa (≤57 sn) bölümler önce, 58–75 sn sonra, >75 sn en sona (158 106 sn %28 tuttu).
+# ===== EN ÖN (kullanıcı isteği 2026-12-24 13:09: halktan sesli 3D bölümler 169–177 öne) =====
+# 24.12 15:00
+174-gobeksiz-ev
+# 24.12 18:00
+171-selamunaleykum-ayi
+# 24.12 21:00
+176-tiklim-tiklim
+# 25.12 12:00
+173-fazla-deterjan
+# 25.12 15:00
+177-kinali-keklik
+# 25.12 18:00
+169-dolmuscu-dayak
+# 25.12 21:00
+172-hepsi-turkun
+# 26.12 12:00
+170-kurbaga-cin
+# 26.12 15:00
+175-iki-liralik-fis
+# ===== 118–168 (aşağıdaki tarihler 9 yuva ileri kaydı) =====
 # 24.12 Per
 # 12:00 @swift.hoteltr — 38 sn aile; 113 (swift, 37 sn) patladı → güçlü kısa swift öğle yuvasında
 122-sort-sivrihisar

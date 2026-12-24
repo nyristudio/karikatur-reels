@@ -1,2 +1,4 @@
 # Kullanıcı isteği 2026-12-23: bu numara aralığındaki bölümler stokta hep önce yayınlanır.
 118-168
+# Kullanıcı isteği 2026-12-24 13:09: halktan sesli 3D bölümler (sırada en önde, stok_sira.txt)
+169-177

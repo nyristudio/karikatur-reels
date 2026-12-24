@@ -31,6 +31,9 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - `stok_sira.txt`'de **118–168 arası yeni bölümler önce**, eski stok ancak onlar bitince. Büyüme Şefi sırayı güncellerken yeni bölümleri
   yalnız kendi içinde dizebilir; eski bölümü araya ya da öne almaz. Kodda da zorunlu: `stok_oncelik.txt` (118-168) → `araclar/stok_sec.py`.
 
+- **2026-12-24 13:09 ("bunları da depoya at, öne çek"):** 169–177 (halktan sesli 3D bölümler) `stok_sira.txt`'nin en başında; 118–168 onlardan sonra gelir.
+  Büyüme Şefi 169–177 bitmeden araya bölüm almaz. 3D bölüm kapağı: `araclar/kapak3d.py` (yazı düzeni 2D afişlerle aynı); `kapaklar.py` bu bölümlerde çalıştırılmaz.
+
 ## Aynı hikâye engeli (kullanıcı isteği 2026-12-22)
 - `araclar/stok_sec.py`, yayınlanmış/reddedilmiş bir bölümle aynı kaynak ID'sini ya da neredeyse aynı kanca yazısını taşıyan
   stok bölümünü atlar (027 = 015 tekrarı yaşandı). Bilerek yeniden yayın için klasöre `TEKRAR_IZNI` koy. Kaldırma.
