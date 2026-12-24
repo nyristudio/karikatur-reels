@@ -53,10 +53,12 @@ def publish(folder, sha, uid):
             print("  açıklama:", n)
     except Exception as e:  # noqa - denetim hatası yayını durdurmaz
         print("  açıklama denetimi atlandı:", e)
+    # Gerçekçi yapay zekâ görüntüsü olan bölümde (klasörde YAPAY_ZEKA dosyası) Instagram'ın etiketi açılır; yalnız yüklerken verilebilir.
+    etiket = {"is_ai_generated": "true"} if os.path.exists(os.path.join(folder, "YAPAY_ZEKA")) else {}
     box = call("POST", f"{uid}/media", media_type="REELS",
                video_url=public_url(f"{folder}/video.mp4", sha),
                cover_url=public_url(f"{folder}/kapak.jpg", sha),
-               caption=caption, share_to_feed="true")
+               caption=caption, share_to_feed="true", **etiket)
     cid = box["id"]
     print(folder, "→ kapsayıcı", cid)
     for _ in range(90):
