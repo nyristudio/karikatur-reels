@@ -1,4 +1,3 @@
 # Kullanıcı isteği 2026-12-23: bu numara aralığındaki bölümler stokta hep önce yayınlanır.
 118-168
-# Kullanıcı isteği 2026-12-24 13:09: halktan sesli 3D bölümler (sırada en önde, stok_sira.txt)
-169-177
+# 169–177 (3D) kaldırıldı: kullanıcı isteği 2026-12-25 18:18 "3D bölümleri en arka sıraya al" (stok_sira.txt'de en sonda).

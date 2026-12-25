@@ -31,8 +31,8 @@ Kullanıcı başında değildir: soru sorma, makul kararı ver, sonucu sonda kı
 - `stok_sira.txt`'de **118–168 arası yeni bölümler önce**, eski stok ancak onlar bitince. Büyüme Şefi sırayı güncellerken yeni bölümleri
   yalnız kendi içinde dizebilir; eski bölümü araya ya da öne almaz. Kodda da zorunlu: `stok_oncelik.txt` (118-168) → `araclar/stok_sec.py`.
 
-- **2026-12-24 13:09 ("bunları da depoya at, öne çek"):** 169–177 (halktan sesli 3D bölümler) `stok_sira.txt`'nin en başında; 118–168 onlardan sonra gelir.
-  Büyüme Şefi 169–177 bitmeden araya bölüm almaz. 3D bölüm kapağı: `araclar/kapak3d.py` (yazı düzeni 2D afişlerle aynı); `kapaklar.py` bu bölümlerde çalıştırılmaz.
+- **2026-12-25 18:18 ("3D bölümleri en arka sıraya al"):** 169–177 (halktan sesli 3D bölümler) `stok_sira.txt`'nin **en sonunda**, eski stoktan da sonra.
+  Sıra: 118–168 → eski stok → 3D. Büyüme Şefi 3D'leri öne almaz (önceki 24.12 "öne çek" kuralı geçersiz). 3D bölüm kapağı: `araclar/kapak3d.py`; `kapaklar.py` bu bölümlerde çalıştırılmaz.
 
 ## Tek günlük yayın değişikliği (2026-12-24)
 - Kullanıcı "bu akşamkini yayınlama, yarın sabah yayınla" gibi bir şey derse `yayin_istisna.txt`'ye satır ekle:

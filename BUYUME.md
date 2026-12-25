@@ -79,8 +79,8 @@ Gruplar küçük, konu/kaynak/saat birbirine karışıyor: **eğilim, kesin yasa
 
 1. **Yeni kit çalışabiliyor: 122 %68 tutma ile son 10 günün en iyisi, 15 saatte 8,3 bin erişim (4x).** Ortak noktası: 39 sn, kanca yazısı tırnaklı bir **alıntı + olay** ("Oğlun delirdi, acil gel!"… ŞORT GİYMİŞ!), ilk cümle olayın içinden. 119 (51 sn, "Askerlik bitti ama…") ve 158 (106 sn) %28'de kaldı.
    → Fark kit değil **süre + kanca**: ≤ 45 sn ve alıntılı/olay kancalı yeni kit bölümleri (121, 124, 151, 130, 123) hafta sonu ve 12:00/15:00'e kondu.
-2. **3D halktan ses bölümleri zayıf başladı: 174 %38, 171 %17 (ort. 8 sn izlendi), ikisi de ~1,2 bin erişim, P+K ~%0,1.** Kullanıcı kuralı gereği 169–177 önde kalıyor; içeride en kısa olan önce (176 21 sn, 177 34 sn), en uzun 169 (68 sn) 21:00'e.
-   → Ana sohbete not: 3D bölümlerin ilk 3 sn'si (abartılı benzetme kancası "AYIYLA O KADAR İÇ İÇELER Kİ…") izleyiciyi tutmuyor. Bugünkü 4 bölüm de < %35 kalırsa 3D'yi yeni kit/eski usul seviyesine almadan yeni 3D üretme; üretilecekse 40 sn altı ve olay kancalı olsun.
+2. **3D halktan ses bölümleri zayıf başladı: 174 %38, 171 %17 (ort. 8 sn izlendi), ikisi de ~1,2 bin erişim, P+K ~%0,1.** **Kullanıcı isteği 25.12 18:18: kalan 3D bölümler (169, 175, 172) stokun en sonunda**, eski stoktan da sonra.
+   → Ana sohbete not: 3D bölümlerin ilk 3 sn'si (abartılı benzetme kancası "AYIYLA O KADAR İÇ İÇELER Kİ…") izleyiciyi tutmuyor. 176/177/170/173 de < %35 kaldıysa 3D'yi yeni kit/eski usul seviyesine almadan yeni 3D üretme; üretilecekse 40 sn altı ve olay kancalı olsun.
 3. **Paylaşım hâlâ iki türden geliyor:** "herkesin evinde olan" eş/aile hâli (113 %2,2, 1.033 paylaşım, şimdi 52 bin erişim) ve **meslek/kurum içinden anı** (047 %3,7, 069 %4,0, 020 %3,2, 089 %2,8). Diğer her şey < %1,5.
    → 151 (karı koca) 26.12 18:00'de, 134 (boşanma-hâkim) 28.12 15:00'te: bu ikisi P+K %1'i geçerse aynı tür üretim önceliği olur. Açıklamada etiketleten soru: "Bunu eşine/kocana gönder 😅".
 4. **Süre (n=63, ≥ 12 saat):** 40–57 sn medyan %48 tutma / **4,0 bin** erişim (n=38); < 40 sn %54 / 1,6 bin (n=21; 122 istisna); 58–75 sn n=2; > 75 sn **%28** (001, 158).
@@ -88,9 +88,9 @@ Gruplar küçük, konu/kaynak/saat birbirine karışıyor: **eğilim, kesin yasa
 5. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 medyan erişim **8,3 bin** (n=19), %50–57 2,9 bin (n=12), < %50 1,8 bin (n=32). İstisna yalnız paylaşılan bölümler (113, 069).
 6. **Saat ve gün:** 12:00 medyan %55 tutma / 3,4 bin erişim (n=16), 15:00 %52 (n=12), 18:00 %45 (n=15), **21:00 %38 / 1,6 bin** (n=6, en zayıf). **Hafta sonu** erişim ~2x (4,2 bin / 2,0 bin), tutma %54 / %47.
    → En güçlü kısa bölümler 26–27.12 ve 01.01 (tatil) ile hafta içi 12:00'de; 21:00'e kısa/orta bölüm. 144 (71 sn, 60/60) denemesi hafta sonundan 28.12 12:00'ye alındı (adil ölçüm, güçlü yuva).
-7. **Stok:** 97 onaylı bölüm (7 3D + 48 yeni kit + 42 eski). Günde 4 ile 3D blok 26.12 15:00'te, yeni kit 07.01 15:00'te, tüm stok ~17 Ocak'ta biter. Eski stok sırası değişmedi (kullanıcı kuralı 23.12).
+7. **Stok:** 97 onaylı bölüm (7 3D + 48 yeni kit + 42 eski). 25.12 akşamı 93 kaldı: sıra 118–168 → eski stok → 3D (169, 175, 172 en sonda, ~17 Ocak). Eski stok sırası değişmedi (kullanıcı kuralı 23.12).
 
-**Bu hafta ölçülecek:** (a) 25–26.12'deki 6 3D bölümün medyan tutması %35'i geçiyor mu (geçmezse 3D üretimi durdurma önerisi); (b) kısa yeni kit bölümleri (121, 124, 120, 135) 122'yi tekrarlayıp %55'i geçiyor mu; (c) 151 ve 134 P+K %1'i geçiyor mu; (d) 144 (71 sn) 28.12 12:00'de %45 tutuyor mu.
+**Bu hafta ölçülecek:** (a) 25.12'deki 4 3D bölümün (176, 177, 170, 173) medyan tutması %35'i geçiyor mu (geçmezse 3D üretimi durdurma önerisi); (b) kısa yeni kit bölümleri (121, 124, 120, 135) 122'yi tekrarlayıp %55'i geçiyor mu; (c) 151 ve 134 P+K %1'i geçiyor mu; (d) 144 (71 sn) 28.12 12:00'de %45 tutuyor mu.
 
 ### Av listesi (Trend Avcısı — üretim ana sohbette açılırsa)
 _Kural (CLAUDE.md 18.12): stand-up YOK, Konuşanlar sürekli değil, polis/memur tartışması YOK; halktan kişinin birinci ağızdan, kısa, absürt sonlu gerçek anısı; kaynaklar farklı hesaplardan. Hedef 35–57 sn, giriş ≤ 3 sn; ilk cümlesi olayın ortasından ya da bir alıntıyla ("Oğlun delirdi, acil gel!") başlayan kaynakları seç:_
