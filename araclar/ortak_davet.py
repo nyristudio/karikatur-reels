@@ -22,6 +22,11 @@ def call(method, path, **p):
 def main():
     if not TOKEN or TOKEN.startswith("IG"):
         sys.exit("Bu anahtarla davet kabul edilemiyor.")
+    r = call("GET", f"{UID}/collaborative_media", fields="id,permalink,username,timestamp", limit=25)   # kabul edilmiş ortak gönderiler
+    ortak = [m for m in r.get("data", []) if m.get("username") in IZINLI or "komutasende" in str(m)]
+    print("ortak gönderi listesi:", r.get("error") or f"{len(r.get('data', []))} gönderi", ortak[:3])
+    if ortak and not os.environ.get("VIDEO_NO"):
+        print("Komuta Sende videosu bu sayfada zaten ortak."); return
     no = re.sub(r"\D", "", os.environ.get("VIDEO_NO", ""))   # kendi yayın kaydımızdaki video numarası (davet listesi boş dönerse)
     for deneme in range(3):   # davet yayından birkaç saniye sonra düşebilir
         r = call("GET", f"{UID}/collaboration_invites", limit=50)
