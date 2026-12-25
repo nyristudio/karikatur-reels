@@ -2,6 +2,10 @@ name: Ortak davetini kabul et
 # Yalnız elle çalışır. Yalnız kendi sayfamız @komutasende.tr'den gelen ortak gönderi davetini kabul eder; yeni gönderi atmaz.
 on:
   workflow_dispatch:
+    inputs:
+      video_no:
+        description: "Komuta Sende yayın kaydındaki media_id (davet listesi boşsa)"
+        required: false
 permissions:
   contents: read
 jobs:
@@ -13,4 +17,5 @@ jobs:
           sparse-checkout: araclar
       - env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          VIDEO_NO: ${{ inputs.video_no }}
         run: python3 araclar/ortak_davet.py

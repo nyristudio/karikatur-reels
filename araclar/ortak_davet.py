@@ -22,15 +22,19 @@ def call(method, path, **p):
 def main():
     if not TOKEN or TOKEN.startswith("IG"):
         sys.exit("Bu anahtarla davet kabul edilemiyor.")
-    for deneme in range(6):   # davet yayından birkaç saniye sonra düşebilir
+    no = re.sub(r"\D", "", os.environ.get("VIDEO_NO", ""))   # kendi yayın kaydımızdaki video numarası (davet listesi boş dönerse)
+    for deneme in range(3):   # davet yayından birkaç saniye sonra düşebilir
         r = call("GET", f"{UID}/collaboration_invites", limit=50)
         if "error" in r:
-            sys.exit("Davetler okunamadı: " + r["error"])
+            print("Davet listesi okunamadı:", r["error"]); r = {}
         bizden = [d for d in r.get("data", []) if d.get("media_owner_username") in IZINLI]
+        print("listede", len(r.get("data", [])), "davet, bizden", len(bizden))
         if bizden:
             break
-        print("Davet henüz yok, bekleniyor"); time.sleep(20)
-    else:
+        time.sleep(10)
+    if not bizden and no:
+        bizden = [{"media_owner_username": "komutasende.tr", "media_id": no}]
+    if not bizden:
         sys.exit("Kabul edilecek davet bulunamadı.")
     for d in bizden:
         s = call("POST", f"{UID}/collaboration_invites", media_id=d["media_id"], accept="true")
