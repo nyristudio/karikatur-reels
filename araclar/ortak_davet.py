@@ -25,9 +25,9 @@ def main():
     r = call("GET", f"{UID}/collaborative_media", fields="id,permalink,username,timestamp", limit=25)   # kabul edilmiş ortak gönderiler
     ortak = [m for m in r.get("data", []) if m.get("username") in IZINLI or "komutasende" in str(m)]
     print("ortak gönderi listesi:", r.get("error") or f"{len(r.get('data', []))} gönderi", ortak[:3])
-    if ortak and not os.environ.get("VIDEO_NO"):
-        print("Komuta Sende videosu bu sayfada zaten ortak."); return
-    no = re.sub(r"\D", "", os.environ.get("VIDEO_NO", ""))   # kendi yayın kaydımızdaki video numarası (davet listesi boş dönerse)
+    no = re.sub(r"\D", "", os.environ.get("VIDEO_NO", ""))
+    if no and any(m.get("id") == no for m in ortak):
+        print("Bu video bu sayfada zaten ortak."); return   # kendi yayın kaydımızdaki video numarası (davet listesi boş dönerse)
     for deneme in range(3):   # davet yayından birkaç saniye sonra düşebilir
         r = call("GET", f"{UID}/collaboration_invites", limit=50)
         if "error" in r:
@@ -40,7 +40,7 @@ def main():
     if not bizden and no:
         bizden = [{"media_owner_username": "komutasende.tr", "media_id": no}]
     if not bizden:
-        sys.exit("Kabul edilecek davet bulunamadı.")
+        sys.exit("Kabul edilecek davet bulunamadı. Zaten ortak olanlar: " + (", ".join(m.get("permalink", "?") for m in ortak) or "yok"))
     for d in bizden:
         s = call("POST", f"{UID}/collaboration_invites", media_id=d["media_id"], accept="true")
         print("@" + d["media_owner_username"], d["media_id"], "→", "kabul edildi" if s.get("success") else s)
