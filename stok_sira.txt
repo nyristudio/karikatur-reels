@@ -2,55 +2,53 @@
 # KURAL (kullanıcı isteği 2026-12-25 18:18: "3D bölümleri en arka sıraya al"): 169–177 (3D halktan ses) EN SONDA, eski stoktan da sonra.
 # Önce 118–168 (kullanıcı isteği 2026-12-23), sonra eski stok, en son 3D. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
 # araclar/stok_sec.py bu listedeki ilk uygun bölümü yayınlar. Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4).
+# Büyüme Şefi 26.12: alıntı+olay kancalı kısa bölümler öne; aynı hesap art arda yok; 144 denemesi 28.12 12:00.
 # ===== 118–168 =====
-# 25.12 Cuma
-# 21:00 @ibrahimselim — 37 sn, 57/60; karı koca, erkeklerin hâli (113 formülü, %2,2 P+K) — hafta sonu
-151-cerceveyi-asamadi
 # 26.12 Cmt
+# 12:00 @o.anlatiyor — 51 sn, 59/60; alıntı+olay kancası (122 formülü %68), 59/60 — hafta sonu en güçlü yuva
+135-cicegi-yala
+# 15:00 @gungorcebeci — 37 sn, 58/60; dede/akraba (kullanıcı önceliği), alıntı kancası
+124-dedem-cakir
+# 18:00 @o.anlatiyor — 38 sn, 58/60; 38 sn, 58/60 (122 gibi kısa ünlü/halk anısı)
+121-pasaport-izmir
+# 21:00 @ikonvidyo — 31 sn, 57/60; 31 sn, alıntı kancası; 21:00'e kısa bölüm
+140-piril-kizancik
+# 27.12 Pazar
 # 12:00 @komeditcom — 55 sn, 58/60; mahalle, 58/60
 126-kola-kamyonu
-# 15:00 @o.anlatiyor — 38 sn, 58/60; 38 sn, 58/60 (122 gibi kısa ünlü/halk anısı)
-121-pasaport-izmir
-# 18:00 @gungorcebeci — 37 sn, 58/60; dede/akraba (kullanıcı önceliği), 37 sn
-124-dedem-cakir
+# 15:00 @o.anlatiyor — 43 sn, 58/60; alıntı kancası, 58/60
+130-isigi-goren
+# 18:00 @komeditcom — 51 sn, 57/60; kurum/mahkeme anısı — P+K testi (151 karı koca %0 kaldı)
+134-bosanma-selfie
 # 21:00 @swift.hoteltr — 50 sn, 57/60; komşu; swift 122 %68 tuttu
 120-pokemon-komsu
-# 27.12 Pazar
-# 12:00 @o.anlatiyor — 51 sn, 59/60; 59/60, 51 sn
-135-cicegi-yala
-# 15:00 @o.anlatiyor — 71 sn, 60/60; DENEME: 71 sn, 60/60 — hafta içi en güçlü yuvada uzun-akışlı bölüm %45 tutuyor mu
-144-sivasa-taksi
-# 18:00 @komeditcom — 51 sn, 57/60; kurum/mahkeme anısı (P+K türü)
-134-bosanma-selfie
-# 21:00 @ikonvidyo — 53 sn, 56/60; anne/aile
-128-annem-okuldan-attirdi
 # 28.12 Pzt
-# 12:00 @24karee — 32 sn, 54/60; 32 sn
-118-ucakta-isot
-# 15:00 @o.anlatiyor — 48 sn, 57/60
+# 12:00 @o.anlatiyor — 71 sn, 60/60; DENEME: 71 sn, 60/60 — hafta içi 12:00'de uzun akış %45 tutuyor mu
+144-sivasa-taksi
+# 15:00 @ikonvidyo — 53 sn, 56/60; anne/aile
+128-annem-okuldan-attirdi
+# 18:00 @o.anlatiyor — 48 sn, 57/60
 133-kopek-su
-# 18:00 @swift.hoteltr — 51 sn, 57/60
-127-limon-tiki
-# 21:00 @komeditcom — 44 sn, 57/60; aile
-131-cehennem-zebanisi
+# 21:00 @24karee — 32 sn, 54/60; 32 sn
+118-ucakta-isot
 # 29.12 Salı
-# 12:00 @midoburak — 48 sn, 57/60; 119 (midoburak) %28 tuttu → zayıf yuva
-150-sakal-kesme
+# 12:00 @swift.hoteltr — 51 sn, 57/60
+127-limon-tiki
 # 15:00 @o.anlatiyor — 43 sn, 57/60; abla/akraba
 123-ablam-galada
-# 18:00 @swift.hoteltr — 57 sn, 57/60
+# 18:00 @komeditcom — 44 sn, 57/60; aile
+131-cehennem-zebanisi
+# 21:00 @swift.hoteltr — 57 sn, 57/60
 141-taksiciyle-eglence
+# 30.12 Çar
+# 12:00 @komeditcom — 42 sn, 55/60
+148-reyting-pazarligi
+# 15:00 @midoburak — 48 sn, 57/60; 119 (midoburak) %28 → 12:00 dışında
+150-sakal-kesme
+# 18:00 @swift.hoteltr — 56 sn, 56/60
+129-laptop-temizlik
 # 21:00 @komeditcom — 50 sn, 56/60; akraba/gurbet
 136-almanya-kofte
-# 30.12 Çar
-# 12:00 @ikonvidyo — 31 sn, 57/60; 31 sn
-140-piril-kizancik
-# 15:00 @o.anlatiyor — 43 sn, 58/60; baba, 58/60
-130-isigi-goren
-# 18:00 @komeditcom — 42 sn, 55/60
-148-reyting-pazarligi
-# 21:00 @swift.hoteltr — 56 sn, 56/60
-129-laptop-temizlik
 # 31.12 Per
 # 12:00 @magazinvole — 32 sn, 56/60; yılbaşı gecesi: kısa bölüm
 147-ayakkabici-35

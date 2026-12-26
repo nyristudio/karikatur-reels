@@ -64,38 +64,39 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   (@anlatanadam gibi aile hikâyeleri), 4) tartışma içeren yayıncı/sokak anları.
 
 ## Güncel dersler
-_(Büyüme Şefi, 2026-12-25 sabah — veri: 63 ölçülen Reels (001, 057 ve < 12 saatlik bölümler gruplamada hariç), @cizgikesitai **636 takipçi** (24.12'de 626, +10). İzin hatası yok, insights tam.
+_(Büyüme Şefi, 2026-12-26 sabah — veri: 68 ölçülen Reels (001, 057 ve < 12 saatlik bölümler gruplamada hariç), @cizgikesitai **640 takipçi** (25.12'de 636, +4). İzin hatası yok, insights tam.
 Tutma = ort. izleme / video süresi. Yeni üretim zamanlanmış görevlerde kapalı; dersler **stok sırasını** ve ana sohbetteki üretimi yönlendirir.
-Gruplar küçük, konu/kaynak/saat birbirine karışıyor: **eğilim, kesin yasa değil**. 24.12 bölümleri 15–21 saatlik.)_
+Gruplar küçük, konu/kaynak/saat birbirine karışıyor: **eğilim, kesin yasa değil**. 25.12 bölümleri 12–23 saatlik.)_
 
-**24 Aralık'ın bölümleri (Perşembe):**
+**25 Aralık'ın bölümleri (Cuma):**
 
 | Bölüm | Kaynak / tarz | Süre | Tutma | Erişim | P+K / erişim | Yayın (İst.) |
 |---|---|---|---|---|---|---|
-| **122-sort-sivrihisar** | @swift.hoteltr, **yeni kit**, aile ("Oğlun delirdi, acil gel!") | 39 | **%68** | **8.254** | %0,18 | 12:06 |
-| 174-gobeksiz-ev | **3D halktan ses**, kız isteme | 26 | %38 | 1.420 | %0,07 | 15:03 |
-| 171-selamunaleykum-ayi | **3D halktan ses**, köy/ayı | 47 | **%17** | 1.098 | %0,09 | 18:04 |
-| 178-komuta-sende-1-bolum | kullanıcının kendi paylaşımı (anında) | – | henüz veri yok | | | 19:07 |
+| 176-tiklim-tiklim | 3D halktan ses (EK yuva) | 22 | %45 | 1.528 | %0,07 | 10:05 |
+| 177-kinali-keklik | 3D halktan ses | 35 | %23 | 1.203 | %0,91 | 12:06 |
+| 170-kurbaga-cin | 3D halktan ses | 50 | %23 | 1.480 | **%1,01** | 15:03 |
+| 173-fazla-deterjan | 3D halktan ses | 50 | **%15** | 1.189 | %0,25 | 18:07 |
+| 151-cerceveyi-asamadi | yeni kit, karı koca (@ibrahimselim) | 37 | %37 | 1.138 | %0 | 21:05 (12 saatlik) |
 
-1. **Yeni kit çalışabiliyor: 122 %68 tutma ile son 10 günün en iyisi, 15 saatte 8,3 bin erişim (4x).** Ortak noktası: 39 sn, kanca yazısı tırnaklı bir **alıntı + olay** ("Oğlun delirdi, acil gel!"… ŞORT GİYMİŞ!), ilk cümle olayın içinden. 119 (51 sn, "Askerlik bitti ama…") ve 158 (106 sn) %28'de kaldı.
-   → Fark kit değil **süre + kanca**: ≤ 45 sn ve alıntılı/olay kancalı yeni kit bölümleri (121, 124, 151, 130, 123) hafta sonu ve 12:00/15:00'e kondu.
-2. **3D halktan ses bölümleri zayıf başladı: 174 %38, 171 %17 (ort. 8 sn izlendi), ikisi de ~1,2 bin erişim, P+K ~%0,1.** **Kullanıcı isteği 25.12 18:18: kalan 3D bölümler (169, 175, 172) stokun en sonunda**, eski stoktan da sonra.
-   → Ana sohbete not: 3D bölümlerin ilk 3 sn'si (abartılı benzetme kancası "AYIYLA O KADAR İÇ İÇELER Kİ…") izleyiciyi tutmuyor. 176/177/170/173 de < %35 kaldıysa 3D'yi yeni kit/eski usul seviyesine almadan yeni 3D üretme; üretilecekse 40 sn altı ve olay kancalı olsun.
-3. **Paylaşım hâlâ iki türden geliyor:** "herkesin evinde olan" eş/aile hâli (113 %2,2, 1.033 paylaşım, şimdi 52 bin erişim) ve **meslek/kurum içinden anı** (047 %3,7, 069 %4,0, 020 %3,2, 089 %2,8). Diğer her şey < %1,5.
-   → 151 (karı koca) 26.12 18:00'de, 134 (boşanma-hâkim) 28.12 15:00'te: bu ikisi P+K %1'i geçerse aynı tür üretim önceliği olur. Açıklamada etiketleten soru: "Bunu eşine/kocana gönder 😅".
-4. **Süre (n=63, ≥ 12 saat):** 40–57 sn medyan %48 tutma / **4,0 bin** erişim (n=38); < 40 sn %54 / 1,6 bin (n=21; 122 istisna); 58–75 sn n=2; > 75 sn **%28** (001, 158).
-   → 14 adet > 75 sn bölüm (153–167) yeni bloğun sonunda (04–07.01). Ana sohbet üretimi açarsa bunları 45–57 sn'ye kırpmak hâlâ en ucuz kazanç.
-5. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 medyan erişim **8,3 bin** (n=19), %50–57 2,9 bin (n=12), < %50 1,8 bin (n=32). İstisna yalnız paylaşılan bölümler (113, 069).
-6. **Saat ve gün:** 12:00 medyan %55 tutma / 3,4 bin erişim (n=16), 15:00 %52 (n=12), 18:00 %45 (n=15), **21:00 %38 / 1,6 bin** (n=6, en zayıf). **Hafta sonu** erişim ~2x (4,2 bin / 2,0 bin), tutma %54 / %47.
-   → En güçlü kısa bölümler 26–27.12 ve 01.01 (tatil) ile hafta içi 12:00'de; 21:00'e kısa/orta bölüm. 144 (71 sn, 60/60) denemesi hafta sonundan 28.12 12:00'ye alındı (adil ölçüm, güçlü yuva).
-7. **Stok:** 97 onaylı bölüm (7 3D + 48 yeni kit + 42 eski). 25.12 akşamı 93 kaldı: sıra 118–168 → eski stok → 3D (169, 175, 172 en sonda, ~17 Ocak). Eski stok sırası değişmedi (kullanıcı kuralı 23.12).
+1. **3D ölçümü bitti: 6 bölümde medyan %23 tutma, 1,3 bin erişim (hesap medyanının yarısı).** 25.12 hedefi (%35) tutmadı; yalnız 22 sn'lik 176 %45'e çıktı.
+   → **Yeni 3D üretme önerisi** (ana sohbete not). Kalan 3 3D (169, 175, 172) kullanıcı kuralıyla zaten en sonda (~17.01). İlginç yan sinyal: 170 ve 177 düşük tutmaya rağmen ~%1 P+K aldı (hayvanlı/köy absürtlüğü paylaşılıyor), tutma sorunu çizim/kanca tarafında.
+2. **Yeni kit karışık: 4 bölümde medyan %32 tutma** (122 %68 / 8,8 bin erişim; 151 %37, 119 %28, 158 %28). Kazanan tek fark **kanca**: 122'de tırnaklı alıntı + olay ("Oğlun delirdi, acil gel!"); 151 "SONUCU GÖRÜNCE PİŞMAN OLDU!", 119 "Askerlik bitti ama…" gibi genel/sonuç vaat eden kancalar tutmadı.
+   → Stokta alıntı+olay kancalı bölümler öne alındı: 135 "çiçeği yala geç", 124 "Çakır ölmez", 140 "PÖRSÜMÜŞSÜN", 130 "oğlun oldu" (26–27.12 hafta sonu). Yeni üretimde kanca = **birinin söylediği somut cümle + beklenmedik olay**; "sonuca bak / pişman oldu" kalıbı yok.
+3. **Paylaşım hâlâ iki türden:** "herkesin evinde olan" eş/aile hâli (113 %2,2, şimdi **54 bin erişim**, 1.066 paylaşım) ve **meslek/kurum içinden anı** (047 %3,7, 069 %4,0, 020 %3,2, 089 %2,8). Ama 151 (karı koca) %0 P+K: eş teması tek başına yetmiyor, 113'teki "her erkek böyle" genellemesi/tanınırlık gerekiyor.
+   → 134 (boşanma-hâkim, kurum) 27.12 18:00'de P+K testi. Açıklamada etiketleten soru: "Bunu eşine/kocana gönder 😅".
+4. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 medyan erişim **8,8 bin** (n=19), %50–57 3,0 bin (n=12), < %50 1,8 bin (n=37). İstisna yalnız çok paylaşılanlar (113, 069).
+5. **Süre:** < 40 sn medyan %52 tutma ama 1,5 bin erişim (n=24); 40–57 sn %46,5 / **3,7 bin** (n=40); > 75 sn %28 (n=2). Kısa bölüm tutuyor ama keşfete daha az çıkıyor.
+   → 14 adet > 75 sn bölüm (153–167) yeni bloğun sonunda (03–06.01). Ana sohbet üretimi açarsa bunları 45–57 sn'ye kırpmak hâlâ en ucuz kazanç.
+6. **Saat ve gün:** 12:00 medyan %55 tutma / 3,4 bin erişim (n=18, en iyi), 15:00 %52 / 1,9 bin, 18:00 %45 / 2,0 bin, 21:00 %43 tutma (en zayıf). **Hafta sonu** erişim 2,3x (4,2 bin / 1,8 bin), tutma %54 / %47.
+   → En güçlü bölümler 26–27.12 ve 01.01 (tatil) ile hafta içi 12:00'de; 21:00'e kısa bölüm (140, 118). 144 (71 sn, 60/60) denemesi 28.12 Pzt 12:00'de.
+7. **Stok:** 92 onaylı bölüm (47 yeni kit + 42 eski + 3 3D) → günde 4 ile ~17.01'e kadar yetiyor. Sıra 118–168 → eski stok → 3D (kullanıcı kuralları 23.12 ve 25.12); eski stok ve 3D sırası değişmedi.
 
-**Bu hafta ölçülecek:** (a) 25.12'deki 4 3D bölümün (176, 177, 170, 173) medyan tutması %35'i geçiyor mu (geçmezse 3D üretimi durdurma önerisi); (b) kısa yeni kit bölümleri (121, 124, 120, 135) 122'yi tekrarlayıp %55'i geçiyor mu; (c) 151 ve 134 P+K %1'i geçiyor mu; (d) 144 (71 sn) 28.12 12:00'de %45 tutuyor mu.
+**Bu hafta ölçülecek:** (a) alıntı kancalı 135/124/140/130 medyan tutması %50'yi geçiyor mu (geçerse kanca dersi kesinleşir); (b) 134 P+K %1'i geçiyor mu; (c) 144 (71 sn) 28.12 12:00'de %45 tutuyor mu; (d) hafta sonu 26–27.12 bölümleri 3 bin erişimi geçiyor mu.
 
 ### Av listesi (Trend Avcısı — üretim ana sohbette açılırsa)
-_Kural (CLAUDE.md 18.12): stand-up YOK, Konuşanlar sürekli değil, polis/memur tartışması YOK; halktan kişinin birinci ağızdan, kısa, absürt sonlu gerçek anısı; kaynaklar farklı hesaplardan. Hedef 35–57 sn, giriş ≤ 3 sn; ilk cümlesi olayın ortasından ya da bir alıntıyla ("Oğlun delirdi, acil gel!") başlayan kaynakları seç:_
+_Kural (CLAUDE.md 18.12): stand-up YOK, Konuşanlar sürekli değil, polis/memur tartışması YOK; halktan kişinin birinci ağızdan, kısa, absürt sonlu gerçek anısı; kaynaklar farklı hesaplardan. Hedef 40–57 sn, giriş ≤ 3 sn; ilk cümlesi bir alıntıyla ("Oğlun delirdi, acil gel!") ya da olayın ortasından başlayan kaynakları seç. 3D tarzı şimdilik yok:_
 - **Aileden gelen panik telefonu / alıntıyla başlayan anılar (122 formülü, %68):** TikTok "annem aradı acil gel", "babam beni aradı", "köyden telefon geldi", "dayım aradı"; @swift.hoteltr derlemelerinde aile anıları.
-- **Karı koca / erkeklerin hâli (113 formülü, 1.033 paylaşım):** "kocam dizi izlerken", "eşimle market alışverişi", "kocam hasta olunca", "karım alışverişe çıkınca"; çiftlerin kendi anlattığı kısa ev içi anılar.
-- **Akraba/aile/köy rezaletleri (kullanıcı önceliği; 066 23 bin erişim):** "kaynanam başıma gelen", "eniştem", "bayram ziyareti rezalet", "akraba düğünü olay", "yılbaşında akrabalar".
+- **"Her erkek böyle" eş/aile hâli (113 formülü, 1.066 paylaşım):** "kocam hasta olunca", "erkekler markette", "kocam dizi izlerken", "karım alışverişe çıkınca"; genellenebilir, etiketlenebilir ev içi anılar.
+- **Akraba/aile/köy rezaletleri (kullanıcı önceliği; 066 23 bin erişim):** "kaynanam başıma gelen", "eniştem", "bayram ziyareti rezalet", "yılbaşında akrabalar", "akraba düğünü olay".
 - **Mesleğin içinden + kurum/hizmet hattı (047, 069, 020: P+K %3–4):** "kuryeyken başıma gelen", "garsonken müşteri", "hemşire nöbet anısı", "müşteri hizmetleri komik konuşma", "kabin memuru anısı"; polis/memur hariç.
-- **Askerlik birinci ağız (016, 024 formülü):** "acemi birlikte başıma gelen", "nöbette olan olay"; tek tek anlatan halktan hesaplar; 60 sn'yi geçenleri kırp.
+- **Köy/hayvan absürtlüğü (170, 177 düşük tutmada bile ~%1 P+K):** "köyde inek kaçtı", "çobanlık anısı", "keçi başıma gelen"; eski usul/yeni kit çizimle, kısa ve alıntı kancalı.
