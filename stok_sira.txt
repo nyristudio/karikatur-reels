@@ -2,106 +2,97 @@
 # KURAL (kullanıcı isteği 2026-12-25 18:18: "3D bölümleri en arka sıraya al"): 169–177 (3D halktan ses) EN SONDA, eski stoktan da sonra.
 # Önce 118–168 (kullanıcı isteği 2026-12-23), sonra eski stok, en son 3D. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
 # araclar/stok_sec.py bu listedeki ilk uygun bölümü yayınlar. Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4).
-# Büyüme Şefi 27.12: kazanan kanca = somut, görselleşen çelişki (121 %71, 122 %68); alıntı tek başına yetmedi (135/124/140 medyan %47).
-#   Çelişki kancalı 40–60 sn bölümler öne, muğlak "…BAK / SONUÇ BAŞKA" kancalar geriye; >75 sn bloğu sonda; aynı hesap art arda yok.
+# Büyüme Şefi 28.12: yeni kitte < 40 sn %50 tutma / 2,6 bin erişim, 40–57 sn %35 / 1,6 bin (118 32 sn → 21 bin). Somut (rakam/nesne/yer) sonuçlu kısa
+#   bölümler öne ve her gün 21:00'de; ilişki/muğlak kancalar geriye; >75 sn bloğu sonda; aynı hesap art arda yok.
 # ===== 118–168 =====
-# 27.12 Pazar
-# 12:00 @swift.hoteltr — 50 sn, 57/60; hafta sonu 12:00; çelişki kancası ("polisi çağırdı… SEBEP: POKÉMON") 121/122 kalıbı
-120-pokemon-komsu
-# 15:00 @ikonvidyo — 53 sn, 56/60; aile + ters köşe kanca
-128-annem-okuldan-attirdi
-# 18:00 @komeditcom — 51 sn, 57/60; kurum/mahkeme P+K testi (hafta sonu)
-134-bosanma-selfie
-# 21:00 @24karee — 32 sn, 54/60; 21:00'e kısa bölüm
-118-ucakta-isot
 # 28.12 Pzt
-# 12:00 @o.anlatiyor — 71 sn, 60/60; DENEME: 71 sn, 60/60, "Sivas dedi… BOLU'DA UYANDI" (121 yer çelişkisi)
-144-sivasa-taksi
-# 15:00 @komeditcom — 55 sn, 58/60
-126-kola-kamyonu
+# 12:00 @komeditcom — 42 sn, 55/60; para/rakam sonucu (118 kalıbı)
+148-reyting-pazarligi
+# 15:00 @o.anlatiyor — 29 sn, 56/60; 29 sn, somut nesne
+139-satirli-ev
 # 18:00 @swift.hoteltr — 51 sn, 57/60
 127-limon-tiki
-# 21:00 @o.anlatiyor — 43 sn, 58/60; alıntı kancası
-130-isigi-goren
+# 21:00 @24karee — 32 sn, 53/60; 32 sn; 21:00 kısa (118 kalıbı)
+149-bir-paket-sigara
 # 29.12 Salı
-# 12:00 @komeditcom — 62 sn, 59/60; 62 sn, 59/60; somut ters köşe
-125-sampuan-ucak
-# 15:00 @o.anlatiyor — 28 sn, 56/60; 28 sn
-138-esek-maasi
-# 18:00 @swift.hoteltr — 57 sn, 57/60
+# 12:00 @swift.hoteltr — 57 sn, 57/60; somut eylem sonu
 141-taksiciyle-eglence
-# 21:00 @magazinvole — 32 sn, 56/60; 32 sn
+# 15:00 @o.anlatiyor — 43 sn, 58/60
+130-isigi-goren
+# 18:00 @komeditcom — 55 sn, 58/60
+126-kola-kamyonu
+# 21:00 @magazinvole — 32 sn, 56/60; 32 sn; 21:00 kısa
 147-ayakkabici-35
 # 30.12 Çar
-# 12:00 @swift.hoteltr — 56 sn, 56/60; ters köşe "SUÇLU BEN ÇIKTIM"
-129-laptop-temizlik
-# 15:00 @komeditcom — 42 sn, 55/60
-148-reyting-pazarligi
-# 18:00 @midoburak — 48 sn, 57/60; 119 (midoburak) %28 → 12:00 dışında
-150-sakal-kesme
-# 21:00 @o.anlatiyor — 29 sn, 56/60; 29 sn
-139-satirli-ev
-# 31.12 Per (yılbaşı gecesi)
-# 12:00 @komeditcom — 61 sn, 56/60; "gidecekti… MESİR ŞENLİĞİNDE BULDU" (121 kalıbı)
-143-mesir-galasi
-# 15:00 @o.anlatiyor — 29 sn, 56/60; karı koca
+# 12:00 @komeditcom — 62 sn, 59/60; somut nesne sonu
+125-sampuan-ucak
+# 15:00 @o.anlatiyor — 29 sn, 56/60; 29 sn; 21:00 kısa
 137-perran-otel
-# 18:00 @ibrahimselim — 46 sn, 56/60
+# 18:00 @swift.hoteltr — 56 sn, 56/60
+129-laptop-temizlik
+# 21:00 @ibrahimselim — 46 sn, 56/60
 152-geri-giy-gomlegi
-# 21:00 @24karee — 32 sn, 53/60; kısa
-149-bir-paket-sigara
-# 01.01 Cuma (tatil)
-# 12:00 @komeditcom — 50 sn, 56/60
-136-almanya-kofte
-# 15:00 @o.anlatiyor — 43 sn, 57/60; muğlak kanca → geride
-123-ablam-galada
-# 18:00 @komeditcom — 44 sn, 57/60; muğlak kanca
-131-cehennem-zebanisi
-# 21:00 @o.anlatiyor — 48 sn, 57/60; muğlak kanca
-133-kopek-su
-# 02.01 Cmt
-# 12:00 @komeditcom — 61 sn, 57/60
-142-hurrem-borc
-# 15:00 @o.anlatiyor — 75 sn, 58/60
-146-kapida-asili
-# 18:00 @komeditcom — 73 sn, 58/60
-145-elim-bosta
-# 21:00 @swift.hoteltr — 81 sn, 58/60; >75 sn bloğu başlıyor
-153-torpidoda-muska
-# 03.01 Pazar
-# 12:00 @o.anlatiyor — 44 sn, 55/60
+# 31.12 Per (yılbaşı gecesi)
+# 12:00 @o.anlatiyor — 28 sn, 56/60; 28 sn, "EŞEK 20 KAT FAZLA KAZANDI": en güçlü kısa somut kanca, yılbaşı 12:00
+138-esek-maasi
+# 15:00 @komeditcom — 61 sn, 56/60
+143-mesir-galasi
+# 18:00 @o.anlatiyor — 44 sn, 55/60; 44 sn, somut sahne
 168-ebe-yuksel
-# 15:00 @gungorcebeci — 81 sn, 56/60; >75 sn
-156-dissiz-borekci
-# 18:00 @o.anlatiyor — 46 sn, 54/60; muğlak kanca ("ÇÖZÜMÜNE BAK")
+# 21:00 @midoburak — 48 sn, 57/60
+150-sakal-kesme
+# 01.01 Cuma (tatil)
+# 12:00 @o.anlatiyor — 71 sn, 60/60; TEST: 71 sn, 60/60, yer çelişkisi (121 kalıbı), tatil 12:00
+144-sivasa-taksi
+# 15:00 @komeditcom — 61 sn, 57/60
+142-hurrem-borc
+# 18:00 @o.anlatiyor — 75 sn, 58/60
+146-kapida-asili
+# 21:00 @komeditcom — 50 sn, 56/60
+136-almanya-kofte
+# 02.01 Cmt
+# 12:00 @o.anlatiyor — 43 sn, 57/60; muğlak kanca → geride
+123-ablam-galada
+# 15:00 @komeditcom — 44 sn, 57/60; muğlak kanca → geride
+131-cehennem-zebanisi
+# 18:00 @o.anlatiyor — 46 sn, 54/60; muğlak kanca → geride
 132-sahte-200
-# 21:00 @yolcubeg — 100 sn, 57/60; >75 sn
-157-odevle-ev-temizligi
-# 04.01 Pzt
-# 12:00 @swift.hoteltr — 120 sn, 59/60; 120 sn ama en güçlü çelişki kancası ("Paris'ten… KADIKÖY'DEYDİ"), 59/60
+# 21:00 @komeditcom — 73 sn, 58/60
+145-elim-bosta
+# 03.01 Pazar
+# 12:00 @swift.hoteltr — 120 sn, 59/60; 120 sn ama en güçlü çelişki kancası, hafta sonu 12:00
 164-sahte-paris-yayini
-# 15:00 @gungorcebeci — 100 sn, 58/60; çelişki kancası
+# 15:00 @o.anlatiyor — 48 sn, 57/60; muğlak kanca → geride
+133-kopek-su
+# 18:00 @gungorcebeci — 100 sn, 58/60
 162-pizzaci-sivaci
-# 18:00 @swift.hoteltr — 89 sn, 57/60
+# 21:00 @swift.hoteltr — 81 sn, 58/60
+153-torpidoda-muska
+# 04.01 Pzt
+# 12:00 @gungorcebeci — 81 sn, 56/60
+156-dissiz-borekci
+# 15:00 @swift.hoteltr — 89 sn, 57/60
 154-yagmurda-yag-yok
-# 21:00 @yolcubeg — 101 sn, 57/60
+# 18:00 @yolcubeg — 101 sn, 57/60
 155-metalci-neset-baba
-# 05.01 Salı
-# 12:00 @gungorcebeci — 85 sn, 56/60
-163-muska-sandilar
-# 15:00 @swift.hoteltr — 115 sn, 58/60
-161-truva-kurultay
-# 18:00 @yolcubeg — 116 sn, 57/60
-166-karizma-yerle-bir
 # 21:00 @swift.hoteltr — 116 sn, 57/60
 160-matador-kaybetti
+# 05.01 Salı
+# 12:00 @yolcubeg — 100 sn, 57/60
+157-odevle-ev-temizligi
+# 15:00 @swift.hoteltr — 115 sn, 58/60
+161-truva-kurultay
+# 18:00 @gungorcebeci — 85 sn, 56/60
+163-muska-sandilar
+# 21:00 @swift.hoteltr — 124 sn, 58/60
+165-televizyon-elektrigi
 # 06.01 Çar
-# 12:00 @yolcubeg — 108 sn, 56/60
-159-sekerli-pide
+# 12:00 @yolcubeg — 116 sn, 57/60
+166-karizma-yerle-bir
 # 15:00 @swift.hoteltr — 99 sn, 58/60
 167-yetis-dede
-# 18:00 @swift.hoteltr — 124 sn, 58/60
-165-televizyon-elektrigi
+# 18:00 @yolcubeg — 108 sn, 56/60
+159-sekerli-pide
 # ===== eski stok =====
 # 21:00 @viralmasallar — 47 sn, 50/60
 117-at-ile-koyun
