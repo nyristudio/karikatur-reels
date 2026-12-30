@@ -2,57 +2,48 @@
 # KURAL (kullanıcı isteği 2026-12-25 18:18: "3D bölümleri en arka sıraya al"): 169–177 (3D halktan ses) EN SONDA, eski stoktan da sonra.
 # Önce 118–168 (kullanıcı isteği 2026-12-23), sonra eski stok, en son 3D. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
 # araclar/stok_sec.py bu listedeki ilk uygun bölümü yayınlar. Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4).
-# Büyüme Şefi 29.12: yeni kitte iki büyük çıkış da RAKAMLI sonuçlu ve 12:00/21:00: 148 (43 sn, "6 KAT FAZLA", %68, 18 bin, 12:00) ve 118 (32 sn, "200 MARKA", %63, 29 bin).
-#   Kısa ama rakamsız 139 (30 sn) %41 / 1,2 bin. Yeni kit 12:00 medyan %60 tutma / 6,2 bin erişim, diğer yuvalar 1,3–1,6 bin → rakam/somut sonuçlu kanca her gün 12:00'de;
-#   muğlak kancalar geride; >75 sn blok sonda; aynı hesap art arda yok.
+# Büyüme Şefi 30.12: rakam tek başına yetmedi: 138 "EŞEK 20 KAT" 12:00'de %40 / 1,2 bin (ünlü/set anısı, sonuç kancada bitmiş).
+#   Kazananlar yer/kimlik çelişkili sıradan durumlar: 137 "BEYE ODA YOK" (29 sn, 21:00) %59 / 3,2 bin (12 sa), 121 %70, 122 %68, 118 %63.
+#   → 12:00'de kısa + yer/kimlik çelişkili bölüm; ünlü/set rakamları 15:00'e; muğlak kancalar geride; >75 sn blok sonda; aynı hesap art arda yok.
 # ===== 118–168 =====
-# 29.12 Salı
-# 12:00 @o.anlatiyor — 29 sn, 56/60; 12:00 en güçlü rakamlı kanca (148/118 kalıbı: 43 ve 32 sn, %68/%63, 18–29 bin)
-138-esek-maasi
-# 15:00 @magazinvole — 32 sn, 56/60; 32 sn, somut
-147-ayakkabici-35
-# 18:00 @komeditcom — 56 sn, 58/60
-126-kola-kamyonu
-# 21:00 @o.anlatiyor — 29 sn, 56/60; 29 sn; 21:00 kısa
-137-perran-otel
 # 30.12 Çar
-# 12:00 @komeditcom — 62 sn, 57/60; rakamlı sonuç (10.000 €), 12:00
-142-hurrem-borc
-# 15:00 @o.anlatiyor — 43 sn, 58/60; 43 sn, rakamlı sonuç (20 DAKİKA)
+# 12:00 @o.anlatiyor — 43 sn, 58/60; kısa, somut sonuç ("20 DAKİKA SONRA BİR DAHA"), 12:00
 130-isigi-goren
-# 18:00 @swift.hoteltr — 58 sn, 57/60
+# 15:00 @komeditcom — 62 sn, 57/60; ünlü/set + rakam (10.000 €) → 15:00 (138 dersi)
+142-hurrem-borc
+# 18:00 @swift.hoteltr — 58 sn, 57/60; rol değişimi (taksiyi kendi sürdü)
 141-taksiciyle-eglence
 # 21:00 @ibrahimselim — 47 sn, 56/60
 152-geri-giy-gomlegi
 # 31.12 Per (yılbaşı gecesi)
-# 12:00 @komeditcom — 63 sn, 59/60; somut nesne sonu, 12:00
-125-sampuan-ucak
+# 12:00 @komeditcom — 50 sn, 56/60; gurbet/yemek (118 kalıbı: yurt dışı + somut nesne)
+136-almanya-kofte
 # 15:00 @o.anlatiyor — 44 sn, 55/60
 168-ebe-yuksel
 # 18:00 @swift.hoteltr — 56 sn, 56/60
 129-laptop-temizlik
-# 21:00 @midoburak — 48 sn, 57/60
-150-sakal-kesme
+# 21:00 @komeditcom — 45 sn, 57/60; kısa, yılbaşı gecesi düşük erişim beklenir → muğlak kanca burada
+131-cehennem-zebanisi
 # 01.01 Cuma (tatil)
-# 12:00 @o.anlatiyor — 72 sn, 60/60; TEST: 71 sn, 60/60, yer çelişkisi (121 kalıbı), tatil 12:00
+# 12:00 @o.anlatiyor — 72 sn, 60/60; TEST: en güçlü yer çelişkisi (Sivas→Bolu, 121 kalıbı), tatil 12:00
 144-sivasa-taksi
-# 15:00 @komeditcom — 61 sn, 56/60
+# 15:00 @komeditcom — 61 sn, 56/60; yer çelişkisi (Londra galası → Mesir şenliği)
 143-mesir-galasi
 # 18:00 @o.anlatiyor — 46 sn, 54/60; muğlak kanca → geride
 132-sahte-200
-# 21:00 @komeditcom — 50 sn, 56/60
-136-almanya-kofte
+# 21:00 @midoburak — 48 sn, 57/60; kısa, kimlik çelişkisi (aynadaki kim)
+150-sakal-kesme
 # 02.01 Cmt
-# 12:00 @o.anlatiyor — 75 sn, 58/60; hafta sonu 12:00, somut yer
+# 12:00 @komeditcom — 63 sn, 59/60; uçak + somut nesne (118 kalıbı), hafta sonu 12:00
+125-sampuan-ucak
+# 15:00 @o.anlatiyor — 75 sn, 58/60; somut yer
 146-kapida-asili
-# 15:00 @komeditcom — 73 sn, 58/60
+# 18:00 @komeditcom — 73 sn, 58/60
 145-elim-bosta
-# 18:00 @o.anlatiyor — 49 sn, 57/60; muğlak kanca → geride
+# 21:00 @o.anlatiyor — 49 sn, 57/60; muğlak kanca → geride
 133-kopek-su
-# 21:00 @komeditcom — 45 sn, 57/60; muğlak kanca → geride
-131-cehennem-zebanisi
 # 03.01 Pazar
-# 12:00 @swift.hoteltr — 121 sn, 59/60; 120 sn ama en güçlü yer çelişkisi, Pazar 12:00
+# 12:00 @swift.hoteltr — 121 sn, 59/60; uzun ama en güçlü yer çelişkisi (Paris → Kadıköy), Pazar 12:00
 164-sahte-paris-yayini
 # 15:00 @o.anlatiyor — 43 sn, 57/60; muğlak kanca → geride
 123-ablam-galada
