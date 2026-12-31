@@ -1,4 +1,4 @@
-# İstatistik (2026-12-30 21:32 UTC)
+# İstatistik (2026-12-31 02:55 UTC)
 
 @cizgikesitai — takipçi: 657, gönderi: 126
 
@@ -6,53 +6,53 @@ Kat = izlenme / hesabın medyan izlenmesi (3x üstü gerçek sıçrama, 1,5x alt
 
 | Bölüm | İzlenme | Kat | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme | P+K/Erişim | Jüri |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [016-agaca-selam](https://www.instagram.com/reel/DgmnrssByrY/) | 649672 | 239.2x | 428834 | 32.1 | 11905 | 54 | 18614 | 1456 | %4.68 | 53/60 |
-| [020-ambulans-kahve](https://www.instagram.com/reel/DgnAF8kBC7T/) | 81764 | 30.1x | 51465 | 33.8 | 600 | 4 | 1283 | 343 | %3.16 | 48/60 |
-| [113-hanimcilik](https://www.instagram.com/reel/DhSQzd3Swm8/) | 81364 | 30.0x | 58583 | 17.5 | 780 | 1 | 1169 | 111 | %2.18 | 54/60 |
-| [118-ucakta-isot](https://www.instagram.com/reel/Dhdhpq8NoHA/) | 43357 | 16.0x | 29370 | 20.5 | 187 | 0 | 14 | 15 | %0.1 | 54/60 |
-| [066-iki-kere-olmek](https://www.instagram.com/reel/DhDdDDyh-QL/) | 35002 | 12.9x | 23576 | 34.5 | 845 | 0 | 212 | 132 | %1.46 | 48/60 |
+| [016-agaca-selam](https://www.instagram.com/reel/DgmnrssByrY/) | 649721 | 239.2x | 428834 | 32.1 | 11906 | 54 | 18614 | 1456 | %4.68 | 53/60 |
+| [020-ambulans-kahve](https://www.instagram.com/reel/DgnAF8kBC7T/) | 81822 | 30.1x | 51513 | 33.8 | 600 | 4 | 1283 | 343 | %3.16 | 48/60 |
+| [113-hanimcilik](https://www.instagram.com/reel/DhSQzd3Swm8/) | 81378 | 30.0x | 58583 | 17.5 | 780 | 1 | 1169 | 111 | %2.18 | 54/60 |
+| [118-ucakta-isot](https://www.instagram.com/reel/Dhdhpq8NoHA/) | 43369 | 16.0x | 29380 | 20.5 | 187 | 0 | 14 | 15 | %0.1 | 54/60 |
+| [066-iki-kere-olmek](https://www.instagram.com/reel/DhDdDDyh-QL/) | 35007 | 12.9x | 23576 | 34.5 | 845 | 0 | 212 | 132 | %1.46 | 48/60 |
 | [047-cagri-merkezi](https://www.instagram.com/reel/DgzXGtYgFJZ/) | 30979 | 11.4x | 20764 | 31.7 | 198 | 3 | 706 | 61 | %3.69 | 53/60 |
 | [148-reyting-pazarligi](https://www.instagram.com/reel/DhfIuK5Bnj-/) | 29916 | 11.0x | 18133 | 28.9 | 131 | 1 | 0 | 15 | %0.08 | 55/60 |
-| [024-karinca-cezasi](https://www.instagram.com/reel/Dg2QjU9ySJf/) | 24403 | 9.0x | 16238 | 42.4 | 488 | 0 | 63 | 54 | %0.72 | 54/60 |
-| [040-ehliyet-sinavi](https://www.instagram.com/reel/Dg9qexehhua/) | 22068 | 8.1x | 14073 | 33.3 | 67 | 0 | 29 | 10 | %0.28 | 47/60 |
-| [072-yesili-getirin-v](https://www.instagram.com/reel/DhNb0m0h-7m/) | 20571 | 7.6x | 14604 | 27.0 | 334 | 1 | 125 | 62 | %1.28 | 52/60 |
-| [116-agaca-selam-tekrar](https://www.instagram.com/reel/DhLfku3TO6I/) | 18463 | 6.8x | 13600 | 25.3 | 161 | 1 | 72 | 29 | %0.74 | 53/60 |
+| [024-karinca-cezasi](https://www.instagram.com/reel/Dg2QjU9ySJf/) | 24404 | 9.0x | 16239 | 42.4 | 488 | 0 | 63 | 54 | %0.72 | 54/60 |
+| [040-ehliyet-sinavi](https://www.instagram.com/reel/Dg9qexehhua/) | 22070 | 8.1x | 14073 | 33.3 | 67 | 0 | 29 | 10 | %0.28 | 47/60 |
+| [072-yesili-getirin-v](https://www.instagram.com/reel/DhNb0m0h-7m/) | 20586 | 7.6x | 14607 | 27.0 | 334 | 1 | 125 | 62 | %1.28 | 52/60 |
+| [116-agaca-selam-tekrar](https://www.instagram.com/reel/DhLfku3TO6I/) | 18466 | 6.8x | 13604 | 25.3 | 161 | 1 | 72 | 29 | %0.74 | 53/60 |
 | [035-sirnak-araba](https://www.instagram.com/reel/DhBGJlcBL_P/) | 15533 | 5.7x | 11301 | 33.1 | 112 | 0 | 0 | 11 | %0.1 | 50/60 |
 | [018-orijinal-egzoz](https://www.instagram.com/reel/DgnXdxvyODp/) | 14600 | 5.4x | 10964 | 22.5 | 118 | 5 | 28 | 9 | %0.34 | 46/60 |
-| [030-kirmizi-araba](https://www.instagram.com/reel/DhDPYwIB_WE/) | 13787 | 5.1x | 10400 | 24.9 | 131 | 1 | 19 | 18 | %0.36 | 49/60 |
-| [122-sort-sivrihisar](https://www.instagram.com/reel/DhU1yrJuP4t/) | 13729 | 5.1x | 8922 | 26.5 | 71 | 0 | 11 | 5 | %0.18 | 58/60 |
+| [030-kirmizi-araba](https://www.instagram.com/reel/DhDPYwIB_WE/) | 13795 | 5.1x | 10408 | 24.9 | 131 | 1 | 19 | 18 | %0.36 | 49/60 |
+| [122-sort-sivrihisar](https://www.instagram.com/reel/DhU1yrJuP4t/) | 13732 | 5.1x | 8924 | 26.5 | 71 | 0 | 11 | 5 | %0.18 | 58/60 |
 | [022-dugunde-tanisma](https://www.instagram.com/reel/Dgxbs1VTb_a/) | 13341 | 4.9x | 8818 | 28.5 | 34 | 1 | 31 | 14 | %0.51 | 48/60 |
 | [042-spor-salonu](https://www.instagram.com/reel/DhFYxiSh_AN/) | 12732 | 4.7x | 8377 | 27.0 | 81 | 0 | 36 | 29 | %0.78 | 51/60 |
 | [064-isik-hizi](https://www.instagram.com/reel/Dg2lOlVhqtZ/) | 12561 | 4.6x | 8171 | 34.9 | 286 | 0 | 73 | 38 | %1.36 | 50/60 |
 | [070-gizli-telefon](https://www.instagram.com/reel/Dg4gxoVOsKR/) | 11779 | 4.3x | 8127 | 19.7 | 80 | 0 | 30 | 22 | %0.64 | 48/60 |
 | [023-cam-komandosu](https://www.instagram.com/reel/DgxpIWus4fH/) | 11430 | 4.2x | 7461 | 22.9 | 38 | 0 | 9 | 3 | %0.16 | 47/60 |
 | [043-askerdeki-sevgili](https://www.instagram.com/reel/Dg78gFhBhex/) | 10517 | 3.9x | 7103 | 20.8 | 68 | 1 | 10 | 5 | %0.21 | 50/60 |
-| [027-on-koltuk-ayrilik](https://www.instagram.com/reel/DhQAq3VxiXf/) | 9334 | 3.4x | 6443 | 21.2 | 52 | 0 | 10 | 5 | %0.23 | 49/60 |
-| [025-gerizekali-davasi](https://www.instagram.com/reel/DhISAXgBoeT/) | 8614 | 3.2x | 6032 | 23.6 | 115 | 0 | 4 | 11 | %0.25 | 49/60 |
-| [032-tirda-unuttuk](https://www.instagram.com/reel/DhKiQaZBjjv/) | 8538 | 3.1x | 5798 | 25.4 | 102 | 0 | 3 | 8 | %0.19 | 49/60 |
+| [027-on-koltuk-ayrilik](https://www.instagram.com/reel/DhQAq3VxiXf/) | 9335 | 3.4x | 6443 | 21.2 | 52 | 0 | 10 | 5 | %0.23 | 49/60 |
+| [025-gerizekali-davasi](https://www.instagram.com/reel/DhISAXgBoeT/) | 8622 | 3.2x | 6032 | 23.6 | 115 | 0 | 4 | 11 | %0.25 | 49/60 |
+| [032-tirda-unuttuk](https://www.instagram.com/reel/DhKiQaZBjjv/) | 8540 | 3.1x | 5798 | 25.4 | 103 | 0 | 3 | 8 | %0.19 | 49/60 |
 | [012-kirmizi-oje](https://www.instagram.com/reel/Dgk321eBJLY/) | 8017 | 3.0x | 5441 | 31.4 | 80 | 0 | 5 | 5 | %0.18 | 53/60 |
 | [013-bayram-sekeri](https://www.instagram.com/reel/Dgj8YyKtw_V/) | 6687 | 2.5x | 4478 | 18.7 | 75 | 0 | 9 | 5 | %0.31 | 49/60 |
-| [137-perran-otel](https://www.instagram.com/reel/DhirqEjsawV/) | 6380 | 2.3x | 4471 | 18.2 | 17 | 0 | 2 | 2 | %0.09 | 56/60 |
+| [137-perran-otel](https://www.instagram.com/reel/DhirqEjsawV/) | 6384 | 2.4x | 4475 | 18.2 | 17 | 0 | 2 | 2 | %0.09 | 56/60 |
 | [069-turbulans-anonsu](https://www.instagram.com/reel/Dg7u089h64O/) | 5531 | 2.0x | 4211 | 23.2 | 94 | 1 | 152 | 16 | %3.99 | 48/60 |
 | [039-cimri-eniste](https://www.instagram.com/reel/DhLL7NDCSdM/) | 5462 | 2.0x | 3538 | 28.6 | 59 | 0 | 13 | 4 | %0.48 | 51/60 |
 | [135-cicegi-yala](https://www.instagram.com/reel/DhZ_Ep6hDl8/) | 5065 | 1.9x | 3466 | 24.2 | 46 | 0 | 5 | 3 | %0.23 | 59/60 |
 | [067-devlet-hastanesi](https://www.instagram.com/reel/Dg5XvMFIuTI/) | 4982 | 1.8x | 3968 | 19.6 | 48 | 0 | 24 | 3 | %0.68 | 46/60 |
 | [017-aksam-aksam](https://www.instagram.com/reel/Dgmzn55h5-r/) | 4891 | 1.8x | 3245 | 22.5 | 29 | 0 | 6 | 1 | %0.22 | 47/60 |
-| [107-mulk-allahin](https://www.instagram.com/reel/DhI7Ra6TwhL/) | 4715 | 1.7x | 3970 | 20.4 | 61 | 0 | 14 | 16 | %0.76 | 55/60 |
+| [107-mulk-allahin](https://www.instagram.com/reel/DhI7Ra6TwhL/) | 4716 | 1.7x | 3971 | 20.4 | 61 | 0 | 14 | 16 | %0.76 | 55/60 |
 | [121-pasaport-izmir](https://www.instagram.com/reel/DhaofWoMPIl/) | 3958 | 1.5x | 2765 | 27.0 | 31 | 0 | 5 | 2 | %0.25 | 58/60 |
-| [140-piril-kizancik](https://www.instagram.com/reel/Dha86UHvxlk/) | 3421 | 1.3x | 2601 | 14.8 | 13 | 0 | 0 | 1 | %0.04 | 57/60 |
-| [060-otobuste-bayildi](https://www.instagram.com/reel/DhAPQhYPurQ/) | 3416 | 1.3x | 2341 | 23.4 | 20 | 0 | 0 | 2 | %0.09 | 51/60 |
-| [058-silmisimdir](https://www.instagram.com/reel/DhNwdMABLHW/) | 3376 | 1.2x | 2243 | 21.6 | 19 | 1 | 3 | 1 | %0.18 | 51/60 |
+| [140-piril-kizancik](https://www.instagram.com/reel/Dha86UHvxlk/) | 3425 | 1.3x | 2605 | 14.8 | 13 | 0 | 0 | 1 | %0.04 | 57/60 |
+| [060-otobuste-bayildi](https://www.instagram.com/reel/DhAPQhYPurQ/) | 3417 | 1.3x | 2342 | 23.4 | 20 | 0 | 0 | 2 | %0.09 | 51/60 |
+| [058-silmisimdir](https://www.instagram.com/reel/DhNwdMABLHW/) | 3377 | 1.2x | 2244 | 21.6 | 19 | 1 | 3 | 1 | %0.18 | 51/60 |
 | [031-adim-askim](https://www.instagram.com/reel/Dg179kPTTmV/) | 3297 | 1.2x | 2182 | 19.7 | 21 | 0 | 8 | 4 | %0.55 | 50/60 |
-| [056-miami-oglan](https://www.instagram.com/reel/DhNHBXsMdj1/) | 3243 | 1.2x | 2338 | 20.0 | 19 | 0 | 4 | 5 | %0.38 | 51/60 |
+| [056-miami-oglan](https://www.instagram.com/reel/DhNHBXsMdj1/) | 3243 | 1.2x | 2339 | 20.0 | 19 | 0 | 4 | 5 | %0.38 | 51/60 |
 | [053-inek-esek](https://www.instagram.com/reel/DhCz-rMtwdx/) | 3187 | 1.2x | 2377 | 13.9 | 20 | 0 | 8 | 3 | %0.46 | 50/60 |
-| [097-tekten-gelmissin](https://www.instagram.com/reel/DhImpyZRjqR/) | 3091 | 1.1x | 2461 | 21.9 | 35 | 0 | 21 | 3 | %0.98 | 55/60 |
-| [147-ayakkabici-35](https://www.instagram.com/reel/DhiB_jfp2YW/) | 3065 | 1.1x | 2197 | 18.4 | 12 | 0 | 0 | 2 | %0.09 | 56/60 |
+| [097-tekten-gelmissin](https://www.instagram.com/reel/DhImpyZRjqR/) | 3092 | 1.1x | 2462 | 21.9 | 35 | 0 | 21 | 3 | %0.97 | 55/60 |
+| [147-ayakkabici-35](https://www.instagram.com/reel/DhiB_jfp2YW/) | 3070 | 1.1x | 2200 | 18.4 | 12 | 0 | 0 | 2 | %0.09 | 56/60 |
 | [001-portakalci](https://www.instagram.com/reel/DghyghyJbBp/) | 2947 | 1.1x | 2117 | 50.7 | 38 | 0 | 18 | 8 | %1.23 | 47/60 |
 | [076-navigasyon-kahpe-v](https://www.instagram.com/reel/DhPsD2vB36j/) | 2764 | 1.0x | 2001 | 21.6 | 28 | 0 | 4 | 4 | %0.4 | 51/60 |
 | [092-susuz-tiras](https://www.instagram.com/reel/DhH9g0FhYWK/) | 2751 | 1.0x | 2110 | 13.9 | 21 | 0 | 2 | 5 | %0.33 | 55/60 |
 | [081-ayni-otel](https://www.instagram.com/reel/DhFtWaWi-M-/) | 2682 | 1.0x | 1967 | 16.7 | 23 | 0 | 0 | 2 | %0.1 | 52/60 |
-| [002-evtasima](https://www.instagram.com/reel/Dgh7lpXBUGA/) | 2656 | 1.0x | 2013 | 20.6 | 32 | 0 | 10 | 6 | %0.79 | 47/60 |
+| [002-evtasima](https://www.instagram.com/reel/Dgh7lpXBUGA/) | 2656 | 1.0x | 2014 | 20.6 | 32 | 0 | 10 | 6 | %0.79 | 47/60 |
 | [089-ic-cep](https://www.instagram.com/reel/DhGCBmeo50b/) | 2606 | 1.0x | 2104 | 18.1 | 18 | 0 | 55 | 3 | %2.76 | 54/60 |
 | [052-kertenkele](https://www.instagram.com/reel/Dg0Ak_PhDLS/) | 2512 | 0.9x | 1855 | 22.1 | 9 | 0 | 0 | 0 | %0.0 | 52/60 |
 | [063-kaybolma-dersi](https://www.instagram.com/reel/DgzrseEg055/) | 2483 | 0.9x | 1837 | 21.3 | 28 | 0 | 11 | 2 | %0.71 | 52/60 |
@@ -70,9 +70,9 @@ Kat = izlenme / hesabın medyan izlenmesi (3x üstü gerçek sıçrama, 1,5x alt
 | [044-kopege-hirladi](https://www.instagram.com/reel/Dg0OSF7BVBt/) | 2036 | 0.7x | 1570 | 19.7 | 15 | 0 | 4 | 1 | %0.32 | 52/60 |
 | [054-kaza-ask](https://www.instagram.com/reel/DhDBu-IhyDo/) | 2002 | 0.7x | 1493 | 15.3 | 9 | 0 | 0 | 2 | %0.13 | 50/60 |
 | [055-unluyle-foto](https://www.instagram.com/reel/DhSlk3Fptr2/) | 1959 | 0.7x | 1376 | 16.0 | 11 | 0 | 0 | 0 | %0.0 | 51/60 |
-| [126-kola-kamyonu](https://www.instagram.com/reel/DhiWsdihncO/) | 1957 | 0.7x | 1452 | 22.3 | 7 | 0 | 0 | 1 | %0.07 | 58/60 |
+| [126-kola-kamyonu](https://www.instagram.com/reel/DhiWsdihncO/) | 1958 | 0.7x | 1453 | 22.3 | 7 | 0 | 0 | 1 | %0.07 | 58/60 |
 | [119-askerlik-aliskanlik](https://www.instagram.com/reel/DhS6IvPPLWw/) | 1940 | 0.7x | 1623 | 14.6 | 16 | 0 | 4 | 4 | %0.49 | 58/60 |
-| [149-bir-paket-sigara](https://www.instagram.com/reel/DhgGesqMY2r/) | 1934 | 0.7x | 1380 | 17.7 | 16 | 0 | 0 | 1 | %0.07 | 53/60 |
+| [149-bir-paket-sigara](https://www.instagram.com/reel/DhgGesqMY2r/) | 1935 | 0.7x | 1381 | 17.7 | 16 | 0 | 0 | 1 | %0.07 | 53/60 |
 | [170-kurbaga-cin](https://www.instagram.com/reel/DhXu52NyEgP/) | 1873 | 0.7x | 1545 | 12.1 | 18 | 0 | 17 | 1 | %1.17 | 49/60 |
 | [124-dedem-cakir](https://www.instagram.com/reel/DhaT_HlTHMt/) | 1855 | 0.7x | 1531 | 18.1 | 19 | 0 | 0 | 1 | %0.07 | 58/60 |
 | [068-taksi-degisim](https://www.instagram.com/reel/Dg-hYg2vaHr/) | 1827 | 0.7x | 1417 | 17.0 | 12 | 1 | 1 | 1 | %0.14 | 48/60 |
@@ -80,18 +80,18 @@ Kat = izlenme / hesabın medyan izlenmesi (3x üstü gerçek sıçrama, 1,5x alt
 | [036-sicak-su](https://www.instagram.com/reel/Dg7Fp4lho-p/) | 1813 | 0.7x | 1444 | 13.0 | 6 | 0 | 0 | 1 | %0.07 | 50/60 |
 | [096-yanlis-kombici](https://www.instagram.com/reel/DhOFAoEBGNz/) | 1680 | 0.6x | 1392 | 9.2 | 11 | 0 | 6 | 1 | %0.5 | 52/60 |
 | [134-bosanma-selfie](https://www.instagram.com/reel/DhdNA22Tek5/) | 1680 | 0.6x | 1349 | 17.4 | 13 | 0 | 1 | 0 | %0.07 | 57/60 |
-| [141-taksiciyle-eglence](https://www.instagram.com/reel/Dhk7gnCImdn/) | 1630 | 0.6x | 1234 | 20.8 | 10 | 0 | 0 | 1 | %0.08 | 57/60 |
+| [141-taksiciyle-eglence](https://www.instagram.com/reel/Dhk7gnCImdn/) | 1665 | 0.6x | 1264 | 20.6 | 10 | 0 | 0 | 1 | %0.08 | 57/60 |
 | [050-kampus-ayisi](https://www.instagram.com/reel/Dg2y89vuUtC/) | 1617 | 0.6x | 1284 | 13.6 | 5 | 0 | 0 | 1 | %0.08 | 53/60 |
-| [130-isigi-goren](https://www.instagram.com/reel/DhkSWQPOWqX/) | 1599 | 0.6x | 1133 | 18.2 | 10 | 0 | 1 | 0 | %0.09 | 58/60 |
+| [130-isigi-goren](https://www.instagram.com/reel/DhkSWQPOWqX/) | 1603 | 0.6x | 1134 | 18.2 | 10 | 0 | 1 | 0 | %0.09 | 58/60 |
 | [095-fasulyesiz-fasulye](https://www.instagram.com/reel/DhQVQDUBYoR/) | 1592 | 0.6x | 1328 | 9.3 | 7 | 0 | 8 | 0 | %0.6 | 53/60 |
-| [138-esek-maasi](https://www.instagram.com/reel/DhhtnSKJD8A/) | 1533 | 0.6x | 1232 | 11.5 | 5 | 0 | 0 | 1 | %0.08 | 56/60 |
-| [139-satirli-ev](https://www.instagram.com/reel/DhfdW4OKJJo/) | 1515 | 0.6x | 1187 | 12.0 | 4 | 0 | 0 | 0 | %0.0 | 56/60 |
-| [142-hurrem-borc](https://www.instagram.com/reel/Dhkm4LytYVp/) | 1506 | 0.6x | 1149 | 21.8 | 5 | 0 | 0 | 0 | %0.0 | 57/60 |
+| [138-esek-maasi](https://www.instagram.com/reel/DhhtnSKJD8A/) | 1534 | 0.6x | 1234 | 11.5 | 5 | 0 | 0 | 1 | %0.08 | 56/60 |
+| [139-satirli-ev](https://www.instagram.com/reel/DhfdW4OKJJo/) | 1516 | 0.6x | 1189 | 12.0 | 4 | 0 | 0 | 0 | %0.0 | 56/60 |
+| [142-hurrem-borc](https://www.instagram.com/reel/Dhkm4LytYVp/) | 1512 | 0.6x | 1153 | 21.8 | 5 | 0 | 0 | 0 | %0.0 | 57/60 |
 | [158-yanlis-araba](https://www.instagram.com/reel/DhTOsESSTm2/) | 1500 | 0.6x | 1200 | 30.0 | 15 | 0 | 2 | 1 | %0.25 | 60/60 |
 | [151-cerceveyi-asamadi](https://www.instagram.com/reel/DhYYSyap6wI/) | 1494 | 0.5x | 1157 | 13.7 | 10 | 0 | 0 | 0 | %0.0 | 57/60 |
 | [003-whatsapp-gruplari](https://www.instagram.com/reel/DgiXI6Ssgq1/) | 1438 | 0.5x | 950 | 24.1 | 12 | 0 | 10 | 1 | %1.16 | 47/60 |
 | [177-kinali-keklik](https://www.instagram.com/reel/DhXaljMt6R_/) | 1398 | 0.5x | 1230 | 8.0 | 10 | 0 | 11 | 0 | %0.89 | 47/60 |
-| [152-geri-giy-gomlegi](https://www.instagram.com/reel/DhlQI5XMlaf/) | 1369 | 0.5x | 1141 | 15.9 | 2 | 0 | 0 | 0 | %0.0 | 56/60 |
+| [152-geri-giy-gomlegi](https://www.instagram.com/reel/DhlQI5XMlaf/) | 1374 | 0.5x | 1147 | 15.8 | 2 | 0 | 0 | 0 | %0.0 | 56/60 |
 | [173-fazla-deterjan](https://www.instagram.com/reel/DhYD61Goq4K/) | 1339 | 0.5x | 1229 | 7.3 | 2 | 0 | 2 | 1 | %0.24 | 48/60 |
 | [171-selamunaleykum-ayi](https://www.instagram.com/reel/DhVeue_hKX8/) | 1309 | 0.5x | 1129 | 8.4 | 3 | 0 | 2 | 0 | %0.18 | 50/60 |
 | [009-sahte-baba](https://www.instagram.com/reel/DgkRPYihPto/) | 1272 | 0.5x | 923 | 20.8 | 10 | 0 | 3 | 1 | %0.43 | 48/60 |
