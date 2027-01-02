@@ -2,62 +2,53 @@
 # KURAL (kullanıcı isteği 2026-12-25 18:18: "3D bölümleri en arka sıraya al"): 169–177 (3D halktan ses) EN SONDA, eski stoktan da sonra.
 # Önce 118–168 (kullanıcı isteği 2026-12-23), sonra eski stok, en son 3D. Büyüme Şefi yalnız 118–168'i kendi içinde yeniden dizebilir.
 # araclar/stok_sec.py bu listedeki ilk uygun bölümü yayınlar. Yuvalar: 12:00 / 15:00 / 18:00 / 21:00 (günde 4).
-# Büyüme Şefi 01.01: 31.12'de 131 (21:00, 45 sn, "SONUÇ BAŞKA ÇIKTI") %69 / 9,3 bin ve 129 (15:00, 56 sn, "SUÇLU BEN ÇIKTIM") %62 / 4,9 bin;
-#   136 (gurbet yemek, 12:00) %37, 168 (ünlü/sahne) %45. Yeni kit 21:00 artık en iyi yuva (n=8, %51 / 2,0 bin); 12:00 %47.
-#   → Beklenti tersine dönen kancalar (yer/kimlik/rol) 12:00 ve 21:00'e; ünlü anıları 15:00/18:00; aynı hesap art arda yok.
+# Büyüme Şefi 02.01: 01.01'de 144 (72 sn, yer çelişkisi) %50 / 2,7 bin; 143 (61 sn, yer çelişkisi) %38; 123 (ünlü) %44; 150 (soru kancası "AYNADAKİ KİM?!") %25.
+#   Yeni kit 12:00 artık en iyi yuva (n=8, %49 / 2,2 bin); 21:00 %47 / 1,4 bin; 15:00 en zayıf (%41). Kaynak: @swift.hoteltr %52, @o.anlatiyor %47, @komeditcom %38.
+#   → Düz (soru olmayan) yer/kimlik/rol ters köşeleri 12:00'ye, hafta sonu önce; soru kancalı ("NE GELDİ?!") ve ünlü bölümler 15:00/18:00; aynı hesap art arda yok.
 # ===== 118–168 =====
-# 01.01 Cuma (yılbaşı tatili = hafta sonu gibi)
-# 12:00 @o.anlatiyor — 71 sn, 60/60; TEST: en güçlü yer çelişkisi (Sivas → Bolu, 121 kalıbı), tatil 12:00
-144-sivasa-taksi
-# 15:00 @komeditcom — 61 sn, 56/60; yer çelişkisi (Londra galası → Mesir şenliği)
-143-mesir-galasi
-# 18:00 @o.anlatiyor — 43 sn (kalanların en kısası), 57/60; rol tersine ("sonra bana döndü"), ünlü dokunuşu → 18:00
-123-ablam-galada
-# 21:00 @midoburak — 48 sn, 57/60; kimlik çelişkisi (aynadaki kim), en iyi yuva
-150-sakal-kesme
 # 02.01 Cmt
-# 12:00 @komeditcom — 62 sn, 59/60; uçak + somut nesne (118 kalıbı), hafta sonu 12:00
+# 12:00 @komeditcom — 62 sn (kalanların 3. en kısası), 59/60; uçak + somut nesne (118 kalıbı, 43 bin), hafta sonu 12:00
 125-sampuan-ucak
 # 15:00 @o.anlatiyor — 75 sn, 58/60; ünlü/set anısı → 15:00
 146-kapida-asili
-# 18:00 @komeditcom — 73 sn, 58/60; eş/ilişki hâli (129 gibi ev içi ters köşe)
-145-elim-bosta
-# 21:00 @o.anlatiyor — 48 sn, 57/60; muğlak "ne dedi bak" kancası (131 21:00'te muğlakla %69 yaptı)
-133-kopek-su
-# 03.01 Pazar
-# 12:00 @swift.hoteltr — 120 sn, 59/60; uzun ama en güçlü yer çelişkisi (Paris → Kadıköy), Pazar 12:00
-164-sahte-paris-yayini
-# 15:00 @o.anlatiyor — 46 sn, 54/60; muğlak kanca
-132-sahte-200
-# 18:00 @gungorcebeci — 100 sn, 58/60; kimlik çelişkisi (pizzacı → sıvacı)
-162-pizzaci-sivaci
-# 21:00 @swift.hoteltr — 89 sn, 57/60; anne/aile (kullanıcı önceliği akraba anıları), 21:00
-154-yagmurda-yag-yok
-# 04.01 Pzt
-# 12:00 @yolcubeg — 100 sn, 57/60; aile/ev, rol tersine ("ödev" diye kızlara yaptırdı; 129 kalıbı)
+# 18:00 @yolcubeg — 100 sn, 57/60; aile/ev, rol tersine ("ödev" diye kızlara yaptırdı; 129 kalıbı)
 157-odevle-ev-temizligi
-# 15:00 @swift.hoteltr — 116 sn, 57/60; yurt dışı + yemek (136 gurbet-yemek 12:00'te düştü → 15:00)
-160-matador-kaybetti
+# 21:00 @o.anlatiyor — 46 sn (kısa), 54/60
+132-sahte-200
+# 03.01 Pazar
+# 12:00 @swift.hoteltr — 120 sn, 59/60; en net yer çelişkisi (Paris → Kadıköy), en iyi kaynak, Pazar 12:00
+164-sahte-paris-yayini
+# 15:00 @o.anlatiyor — 48 sn, 57/60; muğlak "ne dedi bak" kancası → 15:00
+133-kopek-su
+# 18:00 @komeditcom — 73 sn, 58/60; eş/ilişki hâli
+145-elim-bosta
+# 21:00 @gungorcebeci — 100 sn, 58/60; düz kimlik/rol çelişkisi (pizzacı → sıvacı)
+162-pizzaci-sivaci
+# 04.01 Pzt
+# 12:00 @swift.hoteltr — 115 sn, 58/60; düz rol ters köşesi ("DEDESİ GERÇEK SANDI")
+161-truva-kurultay
+# 15:00 @yolcubeg — 101 sn, 57/60; kimlik ters köşe (sert metalci → tek şarkı)
+155-metalci-neset-baba
+# 18:00 @gungorcebeci — 85 sn, 56/60; muğlak kanca
+163-muska-sandilar
+# 21:00 @swift.hoteltr — 81 sn, 58/60; "İÇİNİ AÇINCA ŞOK"
+153-torpidoda-muska
+# 05.01 Salı
+# 12:00 @yolcubeg — 116 sn, 57/60; karizma → rezil (düz ters köşe)
+166-karizma-yerle-bir
+# 15:00 @swift.hoteltr — 89 sn, 57/60; soru kancası + anne/aile → 15:00
+154-yagmurda-yag-yok
 # 18:00 @gungorcebeci — 81 sn, 56/60
 156-dissiz-borekci
-# 21:00 @yolcubeg — 101 sn, 57/60; kimlik ters köşe (sert metalci → tek şarkı)
-155-metalci-neset-baba
-# 05.01 Salı
-# 12:00 @swift.hoteltr — 81 sn, 58/60
-153-torpidoda-muska
-# 15:00 @gungorcebeci — 85 sn, 56/60
-163-muska-sandilar
-# 18:00 @swift.hoteltr — 124 sn, 58/60
-165-televizyon-elektrigi
-# 21:00 @yolcubeg — 116 sn, 57/60; karizma → rezil (ters köşe)
-166-karizma-yerle-bir
+# 21:00 @swift.hoteltr — 99 sn, 58/60; dede (161'den 7 yuva sonra)
+167-yetis-dede
 # 06.01 Çar
-# 12:00 @swift.hoteltr — 115 sn, 58/60; dede gerçek sandı (ters köşe)
-161-truva-kurultay
+# 12:00 @swift.hoteltr — 124 sn, 58/60
+165-televizyon-elektrigi
 # 15:00 @yolcubeg — 108 sn, 56/60
 159-sekerli-pide
-# 18:00 @swift.hoteltr — 99 sn, 58/60; dede (161'den bir bölüm arayla)
-167-yetis-dede
+# 18:00 @swift.hoteltr — 116 sn, 57/60; soru kancası + yurt dışı yemek (136 gibi) → 18:00
+160-matador-kaybetti
 # ===== eski stok =====
 # 21:00 @viralmasallar — 47 sn, 50/60
 117-at-ile-koyun

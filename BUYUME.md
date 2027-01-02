@@ -21,7 +21,7 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
 8. **Döngü sonu:** son kare ilk kareye görsel olarak bağlansın (aynı sahne / aynı karakter),
    video bittiğinde baştan izleniyormuş gibi aksın. Sona "Takip et, devamı geliyor" yazısı koyma;
    döngüyü bozar. Bunun yerine son 1 sn'de küçük bir "@cizgikesitai" imzası.
-9. **Süre:** 45–57 sn ideal (veri 18.12: < 40 sn bölümlerin medyan erişimi ~1,6 bin, 45–75 sn olanlarınki ~5,4 bin; patlayanlar 53–57 sn, %59–62 tutma). 40 sn altına ancak hikâye gerçekten bitiyorsa in. **Güncelleme 01.01 (yeni kit n=28):** ≤ 40 sn %55 tutma, 40–58 sn %42, > 58 sn %32. Hedef 30–50 sn ve kancada **yer/kimlik/rol terse dönüşü** (121, 122, 137, 118, 129, 131: %62–70); kısalık ya da rakam tek başına yetmiyor (139 30 sn %41, 138 "20 KAT" 29 sn %40). 60 sn'yi geçen hikâyeyi en güçlü
+9. **Süre:** 45–57 sn ideal (veri 18.12: < 40 sn bölümlerin medyan erişimi ~1,6 bin, 45–75 sn olanlarınki ~5,4 bin; patlayanlar 53–57 sn, %59–62 tutma). 40 sn altına ancak hikâye gerçekten bitiyorsa in. **Güncelleme 01.01 (yeni kit n=28):** ≤ 40 sn %55 tutma, 40–58 sn %42, > 58 sn %32. Hedef 30–50 sn ve kancada **yer/kimlik/rol terse dönüşü** (121, 122, 137, 118, 129, 131: %62–70); kısalık ya da rakam tek başına yetmiyor (139 30 sn %41, 138 "20 KAT" 29 sn %40). **Güncelleme 02.01 (n=32):** > 58 sn n=4 medyan %37 (143 61 sn %38); 60 sn'yi geçen hikâyeyi en güçlü
    bölüme kırp; kahkaha/alkış aralarını kes. **İstisna:** akışı her 5 sn'de yeni vuruş veren güçlü hikâye 75 sn'ye kadar kalabilir
    (024, 71 sn, %58 tutma). Tutmayı süre değil konu+kanca belirliyor (050, 47 sn, %27).
 10. **Kapak:** kanca yazısıyla aynı cümle, büyük yazı, şaşkın yüz; ortadaki 3:4 alanda.
@@ -64,34 +64,35 @@ Her bölümü üreten çalışma bu dosyayı **CLAUDE.md'den sonra okur ve uygul
   (@anlatanadam gibi aile hikâyeleri), 4) tartışma içeren yayıncı/sokak anları.
 
 ## Güncel dersler
-_(Büyüme Şefi, 2027-01-01 sabah — veri: 94 ölçülen Reels (silinmiş 178 hariç), @cizgikesitai **662 takipçi** (31.12'de 658, +4). İzin hatası yok, insights tam.
+_(Büyüme Şefi, 2027-01-02 sabah — veri: 98 ölçülen Reels (silinmiş 178 hariç), @cizgikesitai **666 takipçi** (01.01'de 662, +4). İzin hatası yok, insights tam.
 Tutma = ort. izleme / video süresi. Yeni üretim zamanlanmış görevlerde kapalı; dersler **stok sırasını** ve ana sohbetteki üretimi yönlendirir.
-Yeni kit n=28: **eğilim, kesin yasa değil**. 31.12 bölümleri 9–18 saatlik.)_
+Yeni kit n=32: **eğilim, kesin yasa değil**. 01.01 bölümleri 9–18 saatlik.)_
 
-**31 Aralık'ın bölümleri (Perşembe, yılbaşı):**
+**1 Ocak'ın bölümleri (Cuma, yılbaşı tatili):**
 
 | Bölüm | Kaynak / kanca | Süre | Tutma | Erişim | P+K / erişim | Yayın (İst.) |
 |---|---|---|---|---|---|---|
-| 136-almanya-kofte | @komeditcom, "Almanya'da yemeğe çağırdılar… "KAÇ KÖFTE YERSİN?"" | 50 | %37 | 1.326 | %0,08 | 12:03 |
-| 129-laptop-temizlik | @swift.hoteltr, "Bilgisayarımı düşürüp kırdı… SUÇLU BEN ÇIKTIM!" | 56 | %62 | 4.902 | %0,02 | 15:06 |
-| 168-ebe-yuksel | @o.anlatiyor, "Konserin ortasında kâğıt uzattılar… SAHNEYE EBE ÇAĞIRDI!" | 44 | %45 | 1.796 | %0,22 | 18:03 |
-| 131-cehennem-zebanisi | @komeditcom, "Adını "cennet bahçesi" diye koydular… SONUÇ BAŞKA ÇIKTI!" | 45 | %69 | 9.271 | %0,25 | 21:04 |
+| 144-sivasa-taksi | @o.anlatiyor, "Taksiciye kızgınlıkla "Sivas" dedi… BOLU'DA UYANDI!" | 72 | %50 | 2.730 | %0,11 | 12:04 |
+| 143-mesir-galasi | @komeditcom, "Londra'daki galaya gidecekti… KENDİNİ MESİR ŞENLİĞİNDE BULDU!" | 61 | %38 | 1.379 | %0,07 | 15:03 |
+| 123-ablam-galada | @o.anlatiyor, "Ablamı hayran olduğu ünlüyle tanıştırdım… SONRA BANA DÖNDÜ!" | 43 | %44 | 1.676 | %0,06 | 18:07 |
+| 150-sakal-kesme | @midoburak, "Askerlik için sakalını kesti… AYNADAKİ KİM?!" | 48 | %25 | 1.279 | %0,16 | 21:03 |
 
-1. **Kazanan kalıp genişledi: "beklenti tersine döndü".** 129 (kırılan bilgisayar → suçlu ben) ve 131 (cennet bahçesi → tersi) 45–56 sn olmalarına rağmen %62–69 tuttu.
-   Yeni kitte sıradan kişi + yer/kimlik/rol terse dönüşü (118, 121, 122, 129, 131, 137) medyan **%65 tutma / ~7,1 bin erişim**; ünlü/set/sahne anıları (124, 130, 135, 138–140, 142, 148, 149, 152, 168) **%45 / ~1,4 bin**.
-   Gurbet-yemek (136) ve "X yaptı… Y oldu" düz sonuçlar (126, 141, 151) %36–40. → Kanca formülü: [sıradan niyet/beklenti] … [tam tersi: yer, kimlik ya da suçlu/kurban yer değiştirir]; nasıl/neden videoda kalır. Ünlü/set anısı en fazla 3 bölümde 1.
-2. **Süre hâlâ güçlü sinyal ama konu baskın:** yeni kit ≤ 40 sn n=11 medyan **%55 / 2,2 bin**, 40–58 sn n=15 %42 / 1,6 bin, > 58 sn n=2 %32. 129 ve 131 gösterdi ki 45–56 sn'lik ters köşe de %60'ı geçer; çelişkisiz kısa bölümler (138, 139, 151) %37–40'ta kaldı.
-   **Sorun sürüyor:** kalan 23 yeni kit bölümünün hepsi ≥ 43 sn, 14'ü > 80 sn. → Ana sohbet açılırsa ilk iş bunları `kes='oto'` + en güçlü 30–50 sn'ye kırpmak (Sabit kural 9).
-3. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 medyan erişim **8,9 bin** (n=24), %50–57 2,2 bin (n=15), < %50 1,6 bin (n=55). Kanca ve ilk 3 sn'nin tek görevi tutmayı %57'ye taşımak.
-4. **Yuvalar değişti: 21:00 yeni kitin en iyisi.** Yeni kit 21:00 n=8 **%51 / 2,0 bin**, 12:00 n=7 %47 / 1,6 bin, 15:00 %44 / 1,6 bin, 18:00 %40 / 1,6 bin. Tüm hesap 12:00 %48 / 2,3 bin.
-   Hafta sonu n=30 %50 / 3,5 bin, hafta içi n=64 %45 / 1,8 bin. → En güçlü ters köşe 12:00 ve 21:00'e (hafta sonu önce); ünlü ve uzun-muğlak bölümler 15:00/18:00'e.
-5. **Paylaşım hâlâ yeni kitte yok:** 28 yeni kit bölümünün hiçbiri P+K %0,5'i geçmedi (131 9 bin erişimde 8 paylaşım). Paylaşılanlar halktan eş/aile hâli (113 %2,2) ve meslek/hizmet hattı içi (047 %3,7, 069 %4,0, 020 %3,2).
+1. **Kazanan kalıp aynı: düz cümleyle "beklenti tersine döndü".** 131 (%68, 14,2 bin erişime çıktı, hesabın 9. en iyisi) ve 129 (%62) gibi; 144 72 sn olmasına rağmen %50 tuttu.
+   Ama **soru biten kanca çöktü:** 150 "AYNADAKİ KİM?!" %25 (yeni kitin en kötüsü). Sabit kural 2 doğrulandı. → Kanca [sıradan niyet] … [tam tersi, DÜZ cümle, büyük harf]; "?!", "NE GELDİ?", "BAK!" ile bitirme.
+   Stokta soru kancalı bölümler (154, 160, 133) 15:00/18:00'e kondu.
+2. **60 sn üstü artık kural: kırp.** Yeni kit > 58 sn n=4 medyan **%37 / 1,3 bin**; 40–58 sn n=17 %42 / 1,6 bin; ≤ 40 sn n=11 **%55 / 2,2 bin**. 143 (61 sn, aynı yer çelişkisi kalıbı) %38'de kaldı.
+   **Sorun büyüdü:** kalan 19 yeni kit bölümünden 17'si > 60 sn, 12'si > 95 sn. → Ana sohbet açılırsa ilk iş bu 17 bölümü `kes='oto'` + en güçlü 30–50 sn'ye kırpmak; öncelik 164, 162, 161, 166 (en net ters köşeler).
+3. **Tutma erişimi açıyor, eşik ~%57:** ≥ %57 medyan erişim **8,9 bin** (n=24), %50–57 2,2 bin (n=15), < %50 1,6 bin (n=59). Kanca ve ilk 3 sn'nin tek görevi tutmayı %57'ye taşımak.
+4. **Yuvalar yine değişti: 12:00 en iyi, 15:00 en zayıf.** Yeni kit 12:00 n=8 **%49 / 2,2 bin**, 21:00 n=9 %47 / 1,4 bin, 18:00 %42 / 1,7 bin, 15:00 %41 / 1,5 bin. Tüm hesap 12:00 %49 / 2,4 bin.
+   Hafta sonu n=30 %50 / 3,5 bin, hafta içi n=68 %45 / 1,7 bin. Yılbaşı tatili (01.01) hafta sonu gibi gitmedi (medyan ~1,5 bin). → En güçlü düz ters köşe 12:00'ye (hafta sonu önce), ikincisi 21:00'e.
+5. **Kaynak hesabı da sinyal:** yeni kitte @swift.hoteltr n=5 %52, @o.anlatiyor n=9 %47, @komeditcom n=7 **%38**, @midoburak n=2 %27. Kalan stokta 7 swift bölümü var → iyi yuvalara onlar.
+   Üretim açılırsa @komeditcom'dan yalnız 131 gibi net ters köşe alınır.
+6. **Paylaşım yeni kitte hâlâ yok:** 32 yeni kit bölümünün hiçbiri P+K %0,5'i geçmedi. Paylaşılanlar halktan eş/aile hâli (113 %2,2) ve meslek/hizmet hattı içi (047 %3,7, 069 %4,0, 020 %3,1).
    → Üretim açılırsa her 3 bölümden biri halktan meslek/aile anısı; açıklamada etiketleten soru ("Bunu o arkadaşına gönder 😅").
-6. **Takipçi kıpırdadı (658 → 662):** 131'in 9 bin erişimi tek başına +4 getirdi; takipçi yalnız %60+ tutan bölümle artıyor. Bu hafta şans: 144 (tatil 12:00), 150 ve 133 (21:00), 164 (Pazar 12:00).
-7. **Stok:** 68 onaylı bölüm (23 yeni kit + 42 eski + 3 3D) → günde 4 ile ~17.01'e kadar. Sıra 118–168 → eski stok → 3D (kullanıcı kuralları 23.12 ve 25.12); eski stok ve 3D sırası değişmedi. 3D kapalı (6 bölüm medyan %23,5).
+7. **Takipçi yavaş ama artıyor (662 → 666).** Stok: 64 onaylı (19 yeni kit + 42 eski + 3 3D) → günde 4 ile ~17.01'e kadar. Sıra 118–168 → eski stok → 3D (kullanıcı kuralları 23.12 ve 25.12); eski stok ve 3D sırası değişmedi.
 
-**Bu hafta ölçülecek:** (a) 144 (71 sn) ve 164 (120 sn) uzun olmalarına rağmen yer çelişkisiyle %50'yi geçiyor mu (geçmezse "> 60 sn = kırp" kural olur); (b) 01.01 tatil erişimi hafta sonu düzeyinde (≥ 3 bin) mi;
-(c) 21:00 yuvası (150, 133, 154, 155, 166) %51 medyanını tutuyor mu; (d) 153–167 uzun blok %35'in altına düşerse ana sohbette kullanıcıya kısaltma önerilir.
+**Bu hafta ölçülecek:** (a) 164 (120 sn, Pazar 12:00) ve 162/161 uzun ama net ters köşe %45'i geçiyor mu (geçmezse ana sohbette kırpma önerisi zorunlu);
+(b) hafta sonu 02–03.01 erişimi ≥ 3 bin mi; (c) 12:00 yuvası (125, 164, 161, 166, 165) %49 medyanını tutuyor mu; (d) soru kancalı 133/154/160 %35'in altına düşerse kural 2 "soru kancası yasak" olur.
 
 ### Av listesi (Trend Avcısı — üretim ana sohbette açılırsa)
 _Kural (CLAUDE.md 18.12): stand-up YOK, Konuşanlar sürekli değil, polis/memur tartışması YOK; halktan kişinin birinci ağızdan, kısa, absürt sonlu gerçek anısı; kaynaklar farklı hesaplardan. Hedef 30–45 sn, giriş ≤ 3 sn. **Seçim testi:** anının özeti "X yapacaktı… ama kendini Y yerde / Y kişi olarak buldu" diye tek, çizilebilir yer/kimlik çelişkisine iniyor mu ve 45 sn içinde bitiyor mu? İnmiyorsa alma. Ünlü/set anısı en fazla 3 bölümde 1. 3D tarzı yok:_
